@@ -1,7 +1,7 @@
 #ifndef AMBIENT_CONFIG_H
 #define AMBIENT_CONFIG_H
 /*
- * $Id: config.h,v 1.44 2026/05/14 22:40:54 geit Exp $
+ * $Id: config.h,v 1.44.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 /*  comment out to compile on 1.5 systems. Do *NOT* do
@@ -146,6 +146,8 @@
 #define STACKSIZE_THREAD 16384 /* stacksize of the threads */
 #define STATUSBARTEXTSIZE 1024 /* max lenght of the text in statusbar */
 #define MINIMUM_TRANSITIONS_VMEM (96 * 1024 * 1024) /* do NOT set this to 64 or lower, just don't */
+#define BG_TRANSITION_DURATION 2500 /* ms, length of the background crossfade */
+#define BG_TRANSITION_INTERVAL 20   /* ms, fastest crossfade frame rate; slower machines drop frames */
 /*
  * I/O buffers for copy
  */

@@ -1,0 +1,5531 @@
+## version $VER: Ambient.catalog 7.45 (01.05.2026)
+## language türkçe
+## codeset 0
+;
+## chunk AUTH "Serkan Dursun" ?brahim Alper Sönmez "Guido Mersmann"
+;
+;$Id: ambient.türkçe.ct,v 1.12 2026/05/02 03:30:05 moats Exp $
+;
+; *** Please do not use these strings anymore.
+;
+MSG_OK
+Tamam
+; Ok
+;
+MSG_CANCEL
+Vazgeç
+; Cancel
+;
+MSG_NO
+Hayýr
+; No
+;
+MSG_YES
+Evet
+; Yes
+;
+MSG_SAVE
+Kaydet
+; Save
+;
+MSG_USE
+Kullan
+; Use
+;
+MSG_TEST
+Sýna
+; Test
+;
+MSG_UNKNOWN
+Bilinmiyor
+; Unknown
+;
+MSG_CLOSE
+Kapat
+; Close
+;
+MSG_OK_REQ
+*TAMAM
+; *OK
+;
+MSG_YES_NO_REQ
+*Evet|Hayýr
+; *Yes|No
+;
+MSG_YESNO
+_Evet|_Hayýr
+; _Yes|_No
+;
+MSG_SELECT
+Seç
+; Select
+;
+MSG_ADD
+Ekle
+; Add
+;
+MSG_REMOVE
+Kaldýr
+; Remove
+;
+MSG_REVERT
+Geri döndür
+; Revert
+;
+MSG_PERMSAVE
+Ayarlarý kalýcý olarak kaydet
+; Save settings permanently
+;
+; Menus.c (menus.c)
+;
+MSG_MENU_WB_DEVICELIST
+MorphOS'um...
+; My MorphOS...
+;
+MSG_MENU_WB_EXECUTE
+Komut Çalýþtýr...
+; Execute Command...
+;
+MSG_MENU_WB_NEWSHELL
+Yeni Shell...
+; New Shell...
+;
+MSG_MENU_WB_LASTMESSAGE
+Son Mesaj
+; Last Message
+;
+MSG_MENU_WB_ABOUT
+Hakkýnda...
+; About...
+;
+MSG_MENU_WB_ABOUTMOS
+MorphOS Hakkýnda...
+; About MorphOS...
+;
+MSG_MENU_WB_QUIT
+Çýkýþ
+; Quit
+;
+MSG_MENU_SHUTDOWN
+Sistemi Kapat...
+; Shut Down...
+;
+MSG_MENU_EDIT
+Düzen
+; Edit
+;
+MSG_MENU_EDIT_CUT
+Kes
+; Cut
+;
+MSG_MENU_EDIT_COPY
+Kopyala
+; Copy
+;
+MSG_MENU_EDIT_PASTE
+Yapýþtýr
+; Paste
+;
+MSG_MENU_EDIT_PASTEINTO
+Ýçerisine Yapýþtýr...
+; Paste Into...
+;
+MSG_MENU_EDIT_SELECTALL
+Tümünü Seç
+; Select All
+;
+MSG_MENU_EDIT_INVERT
+Ters çevir
+; Invert
+;
+MSG_MENU_VIEW
+Göster
+; View
+;
+MSG_MENU_VIEW_NEWDRAWER
+Yeni Çekmece...
+; New Drawer...
+;
+MSG_MENU_VIEW_LIST
+Liste Kipi
+; List Mode
+;
+MSG_MENU_VIEW_SORT
+Sýrala
+; Sort By
+;
+MSG_MENU_VIEW_SORTBYNAME
+Ad
+; Name
+;
+MSG_MENU_VIEW_SORTBYTYPE
+Tür
+; Type
+;
+MSG_MENU_VIEW_SORTBYSIZE
+Boyut
+; Size
+;
+MSG_MENU_VIEW_SORTBYDATE
+Tarih
+; Date
+;
+MSG_MENU_ICONS
+Simge
+; Icons
+;
+MSG_MENU_ICONS_INFORMATION
+Bilgi...
+; Information...
+;
+MSG_MENU_ICONS_PUTAWAY
+Yerine Gönder
+; Put Away
+;
+MSG_MENU_ICONS_EJECT
+Dýþarý Býrak
+; Eject
+;
+MSG_MENU_ICONS_RENAME
+Yeniden Adlandýr...
+; Rename...
+;
+MSG_MENU_ICONS_DELETE
+Sil
+; Delete
+;
+MSG_MENU_ICONS_FORMAT
+Biçimlendir...
+; Format...
+;
+MSG_MENU_ICONS_TRASH
+Çöp Kutusuna Taþý
+; Move to Trashcan
+;
+MSG_MENU_ICONS_RESTORE
+Geri Getir
+; Restore
+;
+MSG_MENU_ICONS_EMPTY
+Çöp Kutusunu Boþalt
+; Empty Trashcan
+;
+MSG_MENU_VIEW_NETWORKSSETTINGS
+Paylaþým Ayarlarý...
+; Share Settings...
+;
+MSG_MENU_VIEW_NETWORKSCONNECT
+Baðlan...
+; Connect...
+;
+MSG_MENU_UTILITIES
+Araçlar
+; Utilities
+;
+MSG_MENU_UTILITIES_FORMAT
+Diski Biçimlendir...
+; Format Disk...
+;
+MSG_MENU_UTILITIES_FIND
+Bul...
+; Find...
+;
+MSG_MENU_UTILITIES_SOUND
+Ses...
+; Sound...
+;
+MSG_MENU_UTILITIES_SYSTEMINFO
+Sistem Monitörü...
+; System Monitor...
+;
+MSG_MENU_UTILITIES_SYSTEMLOG
+Sistem Günlüðü...
+; System Log...
+;
+MSG_MENU_UTILITIES_EXCHANGE
+Exchange...
+; Exchange...
+;
+MSG_MENU_SETTINGS
+Ayarlar
+; Settings
+;
+MSG_MENU_SETTINGS_DESKTOP
+Ambient...
+; Ambient...
+;
+MSG_MENU_SETTINGS_SYSTEM
+Sistem...
+; System...
+;
+MSG_MENU_SETTINGS_MUI
+Ambient MUI...
+; Ambient MUI...
+;
+MSG_MENU_SETTINGS_MUI_GLOBAL
+MUI...
+; MUI...
+;
+MSG_MENU_SETTINGS_SAVE
+Ayarlarý Kaydet
+; Save Settings
+;
+MSG_MENU_TOOLS
+Araçlar
+; Tools
+;
+MSG_MENU_DEBUG
+Hata Ayýklama
+; Debug
+;
+MSG_MENU_DEBUGACTION
+Hata Ayýklama Eylemleri
+; Debug Actions
+;
+MSG_MENU_DEBUGACTION_MEMCHECK
+Bellek Kontrolü
+; Memory Check
+;
+MSG_MENU_DEBUGACTION_MEMSTATS
+Bellek Ýstatistiklerini Dök
+; Dump Memory Stats
+;
+MSG_MENU_DEBUGACTION_MEMSTATS_ALL
+Bellek Ayrýntýlarýný Dök
+; Dump Memory Details
+;
+MSG_MENU_DEBUGACTION_STARTMEMRECORD
+Bellek Kaydýný Baþlat
+; Start Memory Recording
+;
+MSG_MENU_DEBUGACTION_STOPMEMRECORD
+Bellek Kaydýný Durdur
+; Stop Memory Recording
+;
+; PrefsWin_MainClass.c (prefswin_mainclass.c)
+;
+MSG_PREFSWIN_SAVE
+_Kaydet
+; _Save
+;
+MSG_PREFSWIN_SAVE_HELP
+Yapýlan tercihler kayýt edilecek ve pencere kapatýlacaktýr.
+; All changes made in the preferences will be saved and the window will be closed.
+;
+MSG_PREFSWIN_USE
+K_ullan
+; _Use
+;
+MSG_PREFSWIN_USE_HELP
+Tercihler üzerinde yapýlan tüm deðiþiklikler bir sonraki yeniden baþlatmaya kadar etkin kalacak ve pencere kapatýlacaktýr.
+; All changes made in the preferences will stay active until next reboot and the window will be closed.
+;
+MSG_PREFSWIN_TEST
+_Sýna
+; _Test
+;
+MSG_PREFSWIN_TEST_HELP
+Tercihler üzerinde yapýlan tüm deðiþiklikler geçici olarak etkinleþtirilecek ve pencere açýk kalacaktýr.
+; All changes made in the preferences will become temporary active and the window stays open.
+;
+MSG_PREFSWIN_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_PREFSWIN_CANCEL_HELP
+Tercihler üzerinde  yapýlan tüm deðiþiklikler son kaydedilen duruma getirilecek ve pencere kapatýlacaktýr.
+; All changes made in the preferences will reset to last saved state and the window will be closed.
+;
+; *** Preferences Window Tabs
+;
+MSG_PREFSWIN_TAB_BACKGROUNDS
+Art Alanlar
+; Backgrounds
+;
+MSG_PREFSWIN_TAB_ICONDISPLAY
+Simge Görünümü
+; Icon Display
+;
+MSG_PREFSWIN_TAB_BOOKMARKS
+Yer Ýmleri
+; Bookmarks
+;
+MSG_PREFSWIN_TAB_MISCELLANEOUS
+Çeþitli
+; Miscellaneous
+;
+MSG_PREFSWIN_TAB_CLILAUNCHING
+CLI Baþlatma
+; CLI Launching
+;
+MSG_PREFSWIN_TAB_DRAGANDDROP
+Sürekle & Býrak
+; Drag & Drop
+;
+MSG_PREFSWIN_TAB_PANELS
+Paneller
+; Panels
+;
+MSG_PREFSWIN_TAB_LISTER
+Listeleyici
+; Lister
+;
+MSG_PREFSWIN_TAB_MIME
+Mime
+; Mime
+;
+MSG_PREFSWIN_TAB_WINDOW
+Pencere
+; Window
+;
+MSG_PREFSWIN_TAB_KEYBOARD
+Klavye
+; Keyboard
+;
+MSG_PREFSWIN_TAB_ADVANCED
+Geliþmiþ
+; Advanced
+;
+;MSG_PREFSWIN_TAB_TOOLBAR /* needed ???    <- yes, someday. (tokai)*/
+;Toolbar
+;Liîta
+;Dienstprogramm-Leiste  
+;Barre de navigation
+;Barra degli strumenti
+;Eszközsor
+;Pasek narzêdzi
+;Työkalupalkki
+;Verktygsfält
+;Toolbar
+;
+; PrefsWin_IconDisplay.c (prefswin_icondisplayclass.c)
+;
+MSG_PREFSWIN_ICONDISPLAY_MOUSEHOVER
+Simge _fare altýnda parlasýn
+; Icon _glows under mouse
+;
+MSG_PREFSWIN_ICONDISPLAY_MOUSEHOVER_HELP
+Simge'nin üzerinde fare iþaretçisi hareket eder iken vurgulanýr.
+; The icon under the mouse pointer gets highlighted when moving over it.
+;
+MSG_PREFSWIN_ICONDISPLAY_SEPARATEFILES
+Dosyalarý _çekmecelerden ayrý göster
+; Separa_te files from drawers
+;
+;
+MSG_PREFSWIN_ICONDISPLAY_SEPARATEFILES_HELP
+Simge görünümünde iken önce çekmeceler sonrasýnda dosyalar dörüntülenir.
+; Start a new row for files after last drawer icon in icon view.
+;
+MSG_PREFSWIN_ICONDISPLAY_FADEICONSONSTARTUP
+Baþlangýçta simgeleri so_ldur
+; Fade icon on sta_rtup
+;
+MSG_PREFSWIN_ICONDISPLAY_FADEICONSONSTARTUP_HELP
+Ambient baþladýðýnda simgenin solmasýný saðlar.
+; Enables icon fade when Ambient gets started.
+;
+MSG_PREFSWIN_ICONDISPLAY_DEFAULTICONSTRANSPARENT
+Varsayýlan simgeleri _saydam göster
+; _Default icons transparent
+;
+MSG_PREFSWIN_ICONDISPLAY_DEFAULTICONSTRANSPARENT_HELP
+Bu seçenek etkinleþtirilir ise varsayýlan simgeler transparan olarak görüntülenir.
+; Default icons are displayed transparent when this option is enabled.
+;
+MSG_PREFSWIN_ICONDISPLAY_APPICONIDENTIFIER
+Uy_gulama simgesi imi
+; A_ppicon identifier
+;
+MSG_PREFSWIN_ICONDISPLAY_APPICONIDENTIFIER_HELP
+Bu seçenek etkinleþtirildiðinde her uygulama simgesine küçük bir iþaret eklenir.
+; Any application icon gets a little mark when this option is enabled.
+;
+MSG_PREFSWIN_ICONDISPLAY_SHORTCUTIDENTIFIER
+Kýsa_yol imi
+; S_hortcut identifier
+;
+MSG_PREFSWIN_ICONDISPLAY_SHORTCUTIDENTIFIER_HELP
+Bu seçenekle kýsayol olarak dýþarý býrakýlan her simge iþaretlenir.
+; Any icon left out as shortcut will get marked by this option.
+;
+MSG_PREFSWIN_ICONDISPLAY_AUTOMATICSNAPSHOT
+_Otomatik konum kaydet
+; _Automatic snapshot
+;
+MSG_PREFSWIN_ICONDISPLAY_AUTOMATICSNAPSHOT_HELP
+Simgeler mevcut konumlarýna otomatik olarak sabitlenir.
+; Icons will automatically be fixed at their current position.
+;
+MSG_PREFSWIN_ICONDISPLAY_TWOSTATEPNGICONS
+Ýki _durumlu PNG simgeleri
+; T_wo state PNG icons
+;
+MSG_PREFSWIN_ICONDISPLAY_TWOSTATEPNGICONS_HELP
+Bu seçilmiþ ve seçilmemiþ durumlarý için ayrý imgeler içeren ikili PNG simge desteðinin etkinleþtirir.
+; This enables dual PNG icon support, which contain a separate image for unselected and selected state.
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVEINFORMATION
+Sürü_cü bilgisi:
+; Drive _info:
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVEINFORMATION_HELP
+Aygýt simgelerinin sahip olduklarý boþ alaný nasýl görüntüleyeceðini belirler.
+; Specify the way device icons show available disk space.
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_NONE
+Hiçbiri
+; None
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_TEXT
+Metin
+; Text
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_GAUGE
+Ölçüm Çubuðu
+; Gauge
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_TEXTGAUGE
+Metin+Ölçüm Çubuðu
+; Text+Gauge
+;
+MSG_PREFSWIN_ICONDISPLAY_REGTITLE_DESKTOP
+Masaüstü
+; Desktop
+;
+MSG_PREFSWIN_ICONDISPLAY_REGTITLE_WINDOW
+Pencere
+; Window
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_SOLID
+Katý
+; Solid
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_CHECKERED
+Damalý
+; Checkered
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_TRANSPARENT
+Trasparan
+; Transparent
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAY
+Görüntüle
+; Display
+;
+MSG_PREFSWIN_DRAGDROP_DRAGGING_EFFECT
+_Sürükleme efekti:
+; _Dragging effect:
+;
+MSG_PREFSWIN_DRAGDROP_DROPPING_MARK
+Býrakma iþareti:
+; Dropping _mark:
+;
+; *** Progress Window
+;
+MSG_PROGRESS_MOVINGFILE_TITLE
+Ambient · Dosya taþýnýyor...
+; Ambient · Moving file...
+;
+MSG_PROGRESS_MOVINGFILES_TITLE
+Ambient · Dosyalar taþýnýyor...
+; Ambient · Moving files...
+;
+MSG_PROGRESS_COPYINGFILE_TITLE
+Ambient · Dosya kopyalanýyor...
+; Ambient · Copying file...
+;
+MSG_PROGRESS_COPYINGFILES_TITLE
+Ambient · Dosyalar kopyalanýyor...
+; Ambient · Copying files...
+;
+MSG_PROGRESS_DELETINGFILE_TITLE
+Ambient · Dosya Siliniyor...
+; Ambient · Deleting file...
+;
+MSG_PROGRESS_DELETINGFILES_TITLE
+Ambient · Dosyalar Siliniyor...
+; Ambient · Deleting files...
+;
+MSG_PROGRESS_BUFFERING
+Arabelleðe alýnýyor...
+; Buffering...
+;
+MSG_PROGRESS_TIMEREMAINING
+Kalan Süre: %s.  Hýz: %s/s
+; Time remaining: %s.  Speed: %s/s
+;
+MSG_PROGRESS_DAY
+%ld gün
+; %ld day
+;
+MSG_PROGRESS_DAYS
+%ld gün
+; %ld days
+;
+MSG_PROGRESS_HOUR
+%ld saat
+; %ld hour
+;
+MSG_PROGRESS_HOURS
+%ld saat
+; %ld hours
+;
+MSG_PROGRESS_MINUTE
+%ld dakika
+; %ld minute
+;
+MSG_PROGRESS_MINUTES
+%ld dakika
+; %ld minutes
+;
+MSG_PROGRESS_SECOND
+%ld saniye
+; %ld second
+;
+MSG_PROGRESS_SECONDS
+%ld saniye
+; %ld seconds
+;
+MSG_PROGRESS_FILESDONE
+Tamamlanan dosyalar:
+; Files done:
+;
+MSG_PROGRESS_FILESDONE_HELP
+Ayrýntýlý ilerleme bilgilerini gösterir.
+; Shows detailed progress information.
+;
+MSG_PROGRESS_STOP
+_Dur
+; _Stop
+;
+MSG_PROGRESS_STOP_HELP
+Geçerli eylemi iptal eder.
+; Abort current action.
+;
+; *** Format Window
+;
+MSG_FORMAT_WINDOW_TITLE
+%s Veri Birimini Biçimlendir
+; Format Volume %s
+;
+MSG_FORMAT_MENU_PROJECT
+Biçimlendir
+; Format
+;
+MSG_FORMAT_MENU_QUIT
+Çýkýþ
+; Quit
+;
+MSG_FORMAT_ERROR
+Biçimlendirme hatasý
+; Formatting error
+;
+MSG_FORMAT_FORMATING
+Biçimlendiriliyor...
+; Formatting...
+;
+MSG_FORMAT_ERROR_RESERVED
+Bu etiket sistem tarafýna ayrýlmýþ. Lütfen baþka bir ad kullanýn.
+; This label is reserved by the system. Please use another name.
+;
+MSG_FORMAT_ERROR_NOTHING
+Biçimlendireceðiniz aygýt için geçerli bir\netiket girmelisiniz. Hiçbir þey girmediniz.
+; You must supply a valid label name for\nthe device to format. You supplied nothing.
+;
+MSG_FORMAT_ERROR_CANNOT
+Bu aygýt biçimlendirilemez.
+; This device cannot be formatted.
+;
+MSG_FORMAT_REALLY
+%s aygýtýný\ngerçekten biçimlendirmek istiyor musunuz?
+; Do you really want to format\n%s ?
+;
+MSG_FORMAT_LABEL
+_Etiket:
+; _Label:
+;
+MSG_FORMAT_LABEL_HELP
+Bu ad veri birimi tarafýndan kullanýlacaktýr.
+; This name will be used as name for the volume.
+;
+MSG_FORMAT_FILESYSTEM
+Dosya Sistemi:
+; Filesystem:
+;
+MSG_FORMAT_FILESYSTEM_HELP
+Bu dosya sistemi kullanýlacak.
+; This filesystem will be used.
+;
+MSG_FORMAT_STATUS
+Durum:
+; Status:
+;
+MSG_FORMAT_STATUS_HELP
+Veri biriminin mevcut durumudur.
+; This is the current status of the volume.
+;
+MSG_FORMAT_GENERAL_GROUP
+Genel
+; General
+;
+MSG_FORMAT_CREATE_ICON
+_Simge oluþtur
+; Create _icon
+;
+MSG_FORMAT_CREATE_ICON_HELP
+Biçimlendirme iþlemi sýrasýnda sürücü için bir simge oluþturulacaktýr.
+; An icon for the drive will be created during format process.
+;
+MSG_FORMAT_SPECIFIC_GROUP
+Özel
+; Specific
+;
+MSG_FORMAT_CASE_SENSITIVE
+Büyük/küçük harf _duyarlý
+; Case sensiti_ve
+;
+MSG_FORMAT_CASE_SENSITIVE_HELP
+Dosya adlarýný büyük/küçük harf duyarlý yorumla (örn. "Foobar" ve "foobar" farklý iki dosya/dizin adý kabul edilir).
+; Interpret filenames case sensitive (e.g. "Foobar" would be a different file / directory than "foobar").
+;
+MSG_FORMAT_RECYCLED
+_Çöp kutusu koy
+; _Recycled
+;
+MSG_FORMAT_RECYCLED_HELP
+Bir ".recycled" dizini oluþtutur. Bu dizin silinen tüm dosyalarý tutar. Her birim için daha fazla ayarlama MorphOS Sistem Tercihleri'nden yapýlabilir.
+; Create a ".recycled" directory. This directory contains all currently deleted files. Further configuration for each volume is possible in the MorphOS System Preferences.
+;
+MSG_FORMAT_SHOWRECYCLED
+Çöp kutusunu _göster
+; Show rec_ycled
+;
+MSG_FORMAT_SHOWRECYCLED_HELP
+".recycled" dizinini görünür veya görünmez yapar. Görünmez olduðunda yalnýzca komut satýrýnda eriþilebilir.
+; Makes the ".recycled" directory visible or invisible. If its invisible it can only be accessed from command line.
+;
+MSG_FORMAT_FORMATTED
+Biçimlendirilmiþ
+; Formatted
+;
+MSG_FORMAT_UNFORMATTED
+Biçimlendirilmemiþ
+; Unformatted
+;
+MSG_FORMAT_PREPARING
+Hazýrlanýyor...
+; Preparing...
+;
+MSG_FORMAT_QUICK
+_Hýzlý Biçimlendir...
+; _Quick Format...
+;
+MSG_FORMAT_QUICK_HELP
+Medyaya yalnýzca gerekli minimum veriler yazýlacaktýr. DÝKKAT: Özel araçlar biçimlendirilmiþ sürücülerden veri alabilir!
+; Only the minimum required data will be written to media. ATTENTION: Special tools are able to retrieve data from such formatted drives!
+;
+MSG_FORMAT
+_Biçimlendir...
+; _Format...
+;
+MSG_FORMAT_HELP
+Tüm medyanýn üzerine yazýlacak!Bu iþlem uzun zaman alýr ancak tüm veriler yok edilir!
+; The entire media will be overwritten! This will take a lot of time, but destroys all data on drive!
+;
+MSG_FORMAT_AND_VERIFY
+Biçimlendir _ve Doðrula...
+; Format & _Verify...
+;
+MSG_FORMAT_AND_VERIFY_HELP
+Tüm medyanýn üzerine yazýlacak ve eski veri silinecek! Buna ek olarak yazýlan veri medya bütünlüðünü doðrulamak için geri okunacak.
+; The entire media will be overwritten and old data will be wiped out! In addition to that the written data will be read back to check media integrity.
+;
+MSG_FORMAT_CLOSE
+_Kapat
+; _Close
+;
+MSG_FORMAT_CLOSE_HELP
+Pencere herhangi bir eylem yapýlmadan kapanýr.
+; Window gets closed without any action.
+;
+; *** Rename Window
+;
+MSG_RENAME_WINDOW_TITLE
+Yeniden adlandýr
+; Rename
+;
+MSG_RENAME_NEW_NAME
+\033c\033bYeni adý:
+; \033c\033bNew name:
+;
+MSG_RENAME_NEW_NAME_HELP
+Yeni adý buraya girin.
+; Enter the new name here.
+;
+MSG_RENAME_RENAME
+_Yeniden adlandýr
+; _Rename
+;
+MSG_RENAME_RENAME_HELP
+Bu pencerede içerisindeki metin alanýnda bulunan ad yeni ad olarak kullanýlacaktýr.
+; The name specified within the text field in this window will be used as new name.
+;
+MSG_RENAME_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_RENAME_CANCEL_HELP
+Yeniden adlandýrma iþlemini iptal eder. Pencere kapatýlýr.
+; Aborts the rename operation. The window will be closed.
+;
+; *** Appclass
+;
+MSG_DELETE_TITLE
+Siliniyor...
+; Deleting...
+;
+MSG_DELETE_CONFIRM
+%s öðesini\ngerçekten silmek istiyor musunuz?
+; Do you really want to delete\n%s ?
+;
+MSG_DELETE_CONFIRM_MULTIPLE
+Seçili öðeleri (%lu) gerçekten silmek istiyor musunuz ?
+; Do you really want to delete\nselected items (%lu) ?
+;
+MSG_TRASH_TITLE
+Çöp Kutusuna Taþýnýyor...
+; Moving to Trashcan...
+;
+MSG_TRASH_CONFIRM
+Gerçekten %s'i\nçöpe atmak istiyor musun?
+; Do you really want to trash\n%s ?
+;
+MSG_TRASH_CONFIRM_MULTIPLE
+Seçili öðeleri gerçekten çöpe\natmak istiyor musunuz (%lu)?
+; Do you really want to trash\nselected items (%lu) ?
+;
+; *** Icon Information Window
+;
+MSG_INFOWIN_OLD_AMIGA_ICON
+\033cKlasik Amiga Simgesi
+; \033cClassic Amiga icon
+;
+MSG_INFOWIN_NEWICON
+\033cNewicon
+; \033cNewicon
+;
+MSG_INFOWIN_GLOWICON
+\033cGlowicon
+; \033cGlowicon
+;
+MSG_INFOWIN_PNGICON
+\033cPNG simgesi
+; \033cPNG icon
+;
+MSG_INFOWIN_DATATYPEICON
+\33cVeri türü simgesi
+; \033cDatatype icon
+;
+MSG_INFOWIN_SVGICON
+\033cSVG simgesi
+; \033cSVG icon
+;
+MSG_INFOWIN_TYPE_TOOL_PROJECT
+_Tür:
+; _Type:
+;
+MSG_INFOWIN_TYPE_TOOL_PROJECT_HELP
+Araç bir programdýr. Proje ise yeniden açýlabilmesi için kendini oluþturan aracýn yol ve adýný simgesinde bulunduran bir dosyadýr.
+; A Tool is a program. A Project is a file created by a tool, whose path or name is embedded within the icon so it can be opened again.
+;
+MSG_INFOWIN_SCRIPT
+_Betik
+; Scr_ipt
+;
+MSG_INFOWIN_SCRIPT_HELP
+MorphOS betiði sýralý komutlar içeren bir dosyadýr. Ýlgili bit ayarlandýðýnda doðrudan çalýþtýrýlabilir.
+; A MorphOS script is a file containing batch commands. It is directly executable if that bit is set.
+;
+MSG_INFOWIN_ARCHIVED
+_Arþivlenmiþ
+; _Archived
+;
+MSG_INFOWIN_ARCHIVED_HELP
+Arþiv biti arþiv ve yedekleme programlarýnca bir dosyanýn iþleme konduðunu belirlemek için ayarlanýr. Dosyada deðiþiklik yapýldýðýnda bu bit otomatik olarak kaldýrýlýr. Böylece deðiþikliðe uðrayan dosyalar hýzlýca ayýrt edilebilir.
+; The archived bit is set by archiving and backup programs to tell the file has been processed. It is automatically cleared when the file is modified so one can quickly know which files changed.
+;
+MSG_INFOWIN_READABLE
+_Okunabilir
+; _Readable
+;
+MSG_INFOWIN_READABLE_HELP
+Okunabilir biti bir dosyanýn okunmasýna izin verir. Bunu kapalý tutmanýn pek bir yararý yoktur.
+; The readable bit allows a file to be read. It doesn't make much sense to not have it set.
+;
+MSG_INFOWIN_WRITABLE
+_Yazýlabilir
+; _Writable
+;
+MSG_INFOWIN_WRITABLE_HELP
+Yazýlabilir biti dosya üzeride deðiþikliðe izin verir. Bu bir dosyaya yanlýþlýkla yazmayý önlemek için kullanýlabilir.
+; The writable bit allows a file to be written to. This can be used to prevent accidental writes to a file.
+;
+MSG_INFOWIN_EXECUTABLE
+_Çalýþtýrýlabilir
+; _Executable
+;
+MSG_INFOWIN_EXECUTABLE_HELP
+Çalýþtýrýlabilir biti bir dosyanýn yüklenip çalýþtýrýlmasýna izin verir. Bunu kapalý tutmanýn pek bir yararý yoktur.
+; The executable bit allows a file to be loaded and run, provided it is a program. It doesn't make much sense to not have it set.
+;
+MSG_INFOWIN_DELETABLE
+_Silinebilir
+; Deleta_ble
+;
+MSG_INFOWIN_DELETABLE_HELP
+Silinebilir biti bir dosyanýn silinmesine izin verir. Bu yanlýþlýkla silmeyi önlemek için kullanýlabilir. Ancak dosyaya yine de yazýlabilir.
+; The deletable bit allows a file to be deleted. This can be used to prevent accidental deletions. It is still possible to write to the file, though.
+;
+MSG_INFOWIN_TOOL
+Araç
+; Tool
+;
+MSG_INFOWIN_PROJECT
+Proje
+; Project
+;
+MSG_INFOWIN_DISK_DISK
+Disk:
+; Disk:
+;
+MSG_INFOWIN_DISK_DISK_HELP
+Disk adýný gösterir.
+; Shows the disk name.
+;
+MSG_INFOWIN_DISK_SIZE
+Boyut:
+; Size:
+;
+MSG_INFOWIN_DISK_SIZE_HELP
+Medyanýn boyutunu gösterir.
+; Shows the size of the media.
+;
+MSG_INFOWIN_DISK_USED
+Kulanýlan:
+; Used:
+;
+MSG_INFOWIN_DISK_USED_HELP
+Kullanýmda olan baytlarýn sayýsýný gösterir.
+; Shows number of bytes currently in use.
+;
+MSG_INFOWIN_DISK_FREE
+Boþ:
+; Free:
+;
+MSG_INFOWIN_DISK_FREE_HELP
+Boþta olan baytlarýn sayýsýný gösterir.
+; Shows number of bytes currently available.
+;
+MSG_INFOWIN_DISK_FILESYSTEM
+Dosya Sistemi:
+; Filesystem:
+;
+MSG_INFOWIN_DISK_FILESYSTEM_HELP
+Bu (tespit edilebildiðinde) kullanýlan dosya sistemini gösterir.
+; This is the filesystem type, if it can be detected.
+;
+MSG_INFOWIN_DISK_TYPE
+Tür:
+; Type:
+;
+MSG_INFOWIN_DISK_TYPE_HELP
+Medya türünü gösterir.
+; Shows the media type.
+;
+MSG_INFOWIN_DISK_BLOCKSIZE
+Blokboyutu:
+; Blocksize:
+;
+MSG_INFOWIN_DISK_BLOCKSIZE_HELP
+Dosya sisteminin tanecikliðidir. Blok bir dosyanýn diskte kaplayacaðý en küçük boyutu belirler.
+; Granularity of the filesystem. A block is the minimum size taken by a file.
+;
+MSG_INFOWIN_DISK_STATUS
+Durum:
+; Status:
+;
+MSG_INFOWIN_DISK_STATUS_HELP
+Dosya sistemi durumu aþaðýdakilerden biri olabilir:\n\n\033byazma korumalý\033n\nbirim yazmalara karþýn\nfiziksel olarak korunmuþ.\n\n\033bdoðrulanýyor\033n\nbirim tutarsýz ve dosya sistemi\nonu \
+güvenli bir duruma getirmeye çalýþýyor.\nBirim okunabilir ancak ona yazýlamaz.\n\n\033bdoðrulandý\033n\nbirim geçerli ve tam olarak kullanýlabilir.
+; The filesystem status can be one of:\n\n\033bwrite protected\033n\nthe volume is physically protected\nagainst writes.\n\n\033bvalidating\033n\nthe volume is inconsistent and the\nfilesystem is \
+; currently trying to\nbring it to a safe state. The volume\ncan be read from but not written to.\n\n\033bvalidated\033n\nthe volume is valid and can be fully used.
+;
+MSG_INFOWIN_DISK_FEATURES
+Özellikler:
+; Features:
+;
+MSG_INFOWIN_DISK_FEATURES_HELP
+Bu mevcut özellikleri listeler:\n\n\033bbüyük dosyalar\033n\nbirim 2GB'den daha büyük dosyalarý destekler.\n\n\033bbüyük/küçük harf duyarlý\033n\nbirim büyük/küçük harf duyarlýdýr.\nBu tür \
+birimlerin kullanýlmasý önerilmez.
+; This lists the current features:\n\n\033blarge files\033n\nthe volume supports files larger than 2GB.\n\n\033bcase sensitive\033n\nthe volume is case sensitive. It is\nnot recommended to use such \
+; volumes.
+;
+MSG_INFOWIN_FILES
+Dosyalar:
+; Files:
+;
+MSG_INFOWIN_FILES_HELP
+Dizindeki dosyalarýn sayýsýný gösterir.
+; Shows the number of files inside the directory.
+;
+MSG_INFOWIN_DIRS
+Dizinler:
+; Dirs:
+;
+MSG_INFOWIN_DIRS_HELP
+Dizinlerin sayýsýný gösterir.
+; Shows the number of directories inside.
+;
+MSG_INFOWIN_HARDLINKS
+Sabit baðlantýlar:
+; Hardlinks:
+;
+MSG_INFOWIN_HARDLINKS_HELP
+Bir dizindeki sabit baðlantýlarýn sayýsýný gösterir.
+; Shows the number of hardlinks inside the directory.
+;
+MSG_INFOWIN_SOFTLINKS
+Baðlantýlar:
+; Softlinks:
+;
+MSG_INFOWIN_SOFTLINKS_HELP
+Bir dizin içerisindeki baðlantýlarý gösterir.
+; Shows the number of softlinks inside the directory.
+;
+MSG_INFOWIN_LAST_CHANGED
+Deðiþtirilme:
+; Modified:
+;
+MSG_INFOWIN_LAST_CHANGED_HELP
+Dosya, çekmece veya birimin en son ne zaman deðiþikliðe uðradýðýný gösterir.
+; Show when file, drawer or volume was changed the last time.
+;
+MSG_INFOWIN_COMMENT
+Açýklama:
+; Comment:
+;
+MSG_INFOWIN_COMMENT_HELP
+Bu DOS dosya açýklamasýdýr.
+; This is the DOS file comment.
+;
+MSG_INFOWIN_BLOCKS
+Bloklar:
+; Blocks:
+;
+MSG_INFOWIN_BLOCKS_HELP
+Dosyaca kullanýlan dosya sistemi bloklarýnýn sayýsýdýr. Bir blok genellikle 512 bayttýr.
+; Number of filesystem blocks taken by the file. A block is typically 512 bytes.
+;
+MSG_INFOWIN_SIZE
+Boyut:
+; Size:
+;
+MSG_INFOWIN_SIZE_HELP
+Dosyanýn boyutu. Bu, dosya sistemleri sabit blok boyutlarý kullandýðýndan saklama medyasýnda kullanýlan alanla ayný olmayabilir.
+; Size of the file. This might not be the exact size taken from the storage as filesystems usually work using fixed block sizes.
+;
+MSG_INFOWIN_SIZEONDISK
+Diskteki boyut:
+; Size on disk:
+;
+MSG_INFOWIN_SIZEONDISK_HELP
+Dosyanýn blok boyutuna baðlý olarak disk üzerinde kullandýðý gerçek boyuttur.
+; Space really taken by the file on the disk, which depends on the blocksize.
+;
+MSG_INFOWIN_STACK
+Yýðýn:
+; Stack:
+;
+MSG_INFOWIN_STACK_HELP
+Çalýþtýrýlabilir dosyanýn yýðýn boyutu. Yýðýn, çalýþtýrýlabilirlerin özel verilerini tuttuðu bir bellek alanýdýr. Boyutuyla ilgili özel gereksinimler çalýþtýrýlabilirin dokümantasyonunda \
+verilmiþ olmalýdýr. Bununla birlikte çoðu çalýþtýrýlabilir dosya yýðýn boyutunu kendisi ayarladýðýndan bu alaný dert etmenize gerek yoktur.
+; Stack size of the executable in bytes. A stack is an area of memory used by the executable to store private data. Special requirements regarding its size should be listed in the executable's \
+; documentation although most executables set the stack size by themselves so you don't have to bother about this field.
+;
+MSG_INFOWIN_CREATED
+Oluþturma:
+; Created:
+;
+;
+MSG_INFOWIN_CREATED_HELP
+Veri birimin oluþturulduðu tarih.
+; Date the volume was created.
+;
+MSG_INFOWIN_TOOLTYPES
+Araçtürleri:
+; Tooltypes:
+;
+MSG_INFOWIN_TOOLTYPES_HELP
+Bunlar simgelerin araç türleridir.
+; These are the icons tool types.
+;
+MSG_INFOWIN_STATUS_WRITE_PROTECTED
+yazma korumalý
+; write protected
+;
+MSG_INFOWIN_STATUS_VALIDATING
+doðrulanýyor
+; validating
+;
+MSG_INFOWIN_STATUS_VALIDATED
+doðrulandý
+; validated
+;
+MSG_INFOWIN_FLAGS_LARGE_FILES
+büyük dosyalar
+; large files
+;
+MSG_INFOWIN_FLAGS_CASE_SENSITIVE
+büyük/küçük harf duyarlý
+; case sensitive
+;
+MSG_INFOWIN_FLAGS_NONE
+hiçbiri
+; none
+;
+MSG_INFOWIN_TYPE_NOMEDIA
+Medya yok
+; No media
+;
+MSG_INFOWIN_SIZE_UNKNOWN
+bilinmiyor
+; unknown
+;
+MSG_INFOWIN_VERSION_SEARCHING
+Aranýyor....
+; Searching...
+;
+MSG_INFOWIN_VERSION
+_Sürüm:
+; _Version:
+;
+MSG_INFOWIN_VERSION_HELP
+Dosyayý sürüm ve revizyon sayýlarý, dosya yapým tarihi ve olasý telif bilgileri hakkýnda bilgi veren sürüm dizesi için tarar.
+; Scans the file for a version string which gives informations about the version and revision numbers, when the file was built and possible copyright informations.
+;
+MSG_INFOWIN_MD5_COMPUTING
+Hesaplanýyor...
+; Computing...
+;
+MSG_INFOWIN_MD5SUM
+_MD5:
+; _MD5:
+;
+MSG_INFOWIN_MD5_HELP
+Dosya içeriðinin MD5 hash'ini hesaplar. Hash birebir ayný olan dosyalar için her zaman ayný olduðundan, dosyalarýn tutarlýðýný sýnamak için kullanýlabilir.
+; Computes an MD5 hash of the file's content. Can be used to check the integrity of a file as the hash is always the same for exactly identical files.
+;
+MSG_INFOWIN_DEFAULT_TOOL
+_Varsayýlan Araç:
+; De_fault Tool:
+;
+MSG_INFOWIN_DEFAULT_TOOL_HELP
+Dosya açýlýrken bu dosyayý argüman olarak alacak þekilde bu program baþlatýlýr.
+; This program will be started along with this file as argument when opening the file.
+;
+MSG_INFOWIN_DEFAULT_TOOL_SELECT
+Bir varsayýlan araç seç
+; Select a default tool
+;
+MSG_INFOWIN_DEVICETYPE_DIRECT_ACCESS
+doðrudan eriþim
+; direct access
+;
+MSG_INFOWIN_DEVICETYPE_SEQUENTIAL_ACCESS
+sýralý eriþim
+; sequential access
+;
+MSG_INFOWIN_DEVICETYPE_PRINTER
+yazýcý
+; printer
+;
+MSG_INFOWIN_DEVICETYPE_PROCESSOR
+iþlemci
+; processor
+;
+MSG_INFOWIN_DEVICETYPE_WORM
+worm
+; worm
+;
+MSG_INFOWIN_DEVICETYPE_CDROM
+CD-ROM
+; CD-ROM
+;
+MSG_INFOWIN_DEVICETYPE_SCANNER
+tarayýcý
+; scanner
+;
+MSG_INFOWIN_DEVICETYPE_OPTICAL_DISK
+optik disk
+; optical disk
+;
+MSG_INFOWIN_DEVICETYPE_MEDIUM_CHANGER
+disk deðiþtirici
+; medium changer
+;
+MSG_INFOWIN_DEVICETYPE_NETWORK
+að
+; network
+;
+MSG_INFOWIN_DEVICETYPE_GRAPHICS
+grafikler
+; graphics
+;
+MSG_INFOWIN_DEVICETYPE_UNKNOWN
+bilinmiyor
+; unknown
+;
+MSG_INFOWIN_DEVICETYPE_NA
+N/A
+; N/A
+;
+MSG_INFOWIN_WINDOW_TITLE_VOLUME
+Bilgi: %s (Veri birimi)
+; Info: %s (Volume)
+;
+MSG_INFOWIN_WINDOW_TITLE_DRAWER
+Bilgi: %s (Çekmece)
+; Info: %s (Drawer)
+;
+MSG_INFOWIN_WINDOW_TITLE_TOOL
+Bilgi: %s (Araç)
+; Info: %s (Tool)
+;
+MSG_INFOWIN_WINDOW_TITLE_PROJECT
+Bilgi: %s (Proje)
+; Info: %s (Project)
+;
+MSG_INFOWIN_BYTES
+%llu bayt
+; %llu bytes
+;
+MSG_INFOWIN_MBYTES_BYTES
+%s (%llu bayt)
+; %s (%llu bytes)
+;
+MSG_INFOWIN_NEW
+Ye_ni
+; _New
+;
+MSG_INFOWIN_NEW_HELP
+Listeye yeni bir araç türü ekler.
+; Add new tool type to list.
+;
+MSG_INFOWIN_DEL
+_Sil
+; _Delete
+;
+MSG_INFOWIN_DEL_HELP
+Listedeki aktif araç türünü kaldýrýr.
+; Remove active tool type from list.
+;
+MSG_INFOWIN_SCAN
+Toplam Boyut:
+; Total Size:
+;
+MSG_INFOWIN_SCAN_HELP
+Dosya ve içeriklerinin sayýsý, türü ve toplam boyutunu hesaplamak için dizini derinlemesine tarar.
+; Does a recursive scan of the directory to compute the number, type and total size of the files it contains.
+;
+MSG_INFOWIN_SAVE
+_Kaydet
+; _Save
+;
+MSG_INFOWIN_SAVE_HELP
+Ayarlarý simge dosyasýna kaydedin.
+; Store settings into icon file.
+;
+MSG_INFOWIN_CANCEL
+_Vazgeç
+; Cance_l
+;
+MSG_INFOWIN_CANCEL_HELP
+Simge ayarlarýný yoksayar ve pencereyi kapatýr.
+; Discard icon setup and close window.
+;
+MSG_INFOWIN_CREATE_ICON_REQ
+Üst verinin kaydedilmesi bir simge dosyasý gerektirir.\nÞimdi bir simge dosyasý oluþturulsun mu?
+; Saving meta data requires an icon file.\nReally create an icon now?
+;
+MSG_INFOWIN_CREATE_ICON_GAD
+Simge _oluþtur
+; Create ic_on
+;
+MSG_INFOWIN_CREATE_ICON_HELP
+Diskte bir simge dosyasý oluþturur.
+; Create an icon file on disk.
+;
+MSG_INFOWIN_USE_DEFAULT_ICON_GAD
+Va_rsayýlaný al
+; _Get default
+;
+MSG_INFOWIN_USE_DEFAULT_ICON_HELP
+Varsayýlan simgeye sýfýrlar.
+; Reset to default icon.
+;
+; *** Make Directory Window
+;
+MSG_MAKEDIR_WINDOWTITLE
+yeni dizin oluþtur
+; create a new directory
+;
+MSG_MAKEDIR_ENTERDIRECTORYNAME
+\033c\033bDizin Adý:
+; \033c\033bDirectory Name:
+;
+MSG_MAKEDIR_ENTER_DIRECTORYNAME_HELP
+Yeni çekmecenin adý burada belirlenir. "/" ve ":" gibi karakterlere izin verilmediðini lütfen aklýnýzda bulundurun.
+; Here the name of the new drawer gets specified. Please note, that characters like "/" and ":" are not allowed.
+;
+MSG_MAKEDIR_UNNAMED
+Adsýz
+; Unnamed
+;
+MSG_MAKEDIR_WITHICON
+_Simge ile
+; _With Icon
+;
+MSG_MAKEDIR_WITHICON_HELP
+Çekmece bir simge ile birlikte oluþturulur.
+; A drawer and icon combination will be created.
+;
+MSG_MAKEDIR_WITHOUTICON
+Simge _Olmadan
+; With_out Icon
+;
+MSG_MAKEDIR_WITHOUTICON_HELP
+Çekmece bir simgesi olmadan oluþturulur.
+; A drawer without icon will be created.
+;
+MSG_MAKEDIR_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_MAKEDIR_CANCEL_HELP
+Pencere baþka bir iþlem yapýlmadan kapatýlýr.
+; The window get's closed without any further action.
+;
+MSG_MAKEDIR_TITLE
+Ambient · Dizin Oluþtur
+; Ambient · Create directory
+;
+MSG_MAKEDIR_ERRORMSG
+'%s' dizini oluþturulamadý.\nDOS hatasý: %S (#%N).
+; Couldn't create directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_MAKEDIR_RETRYCANCEL
+*Tek_rarla|_Vazgeç
+; *_Retry|_Cancel
+;
+; *** Exchange Window
+;
+MSG_CX_MENU_PROJECT
+Exchange
+; Exchange
+;
+MSG_CX_MENU_QUIT
+Çýkýþ
+; Quit
+;
+MSG_CX_SHOW_INTERFACE
+Arabirimi Gö_ster
+; _Show Interface
+;
+MSG_CX_SHOW_INTERFACE_HELP
+Seçilen commodity'nin GUI'sini açar.
+; Opens the GUI of the selected Commodity.
+;
+;
+MSG_CX_HIDE_INTERFACE
+Arabirimi _Gizle
+; _Hide Interface
+;
+MSG_CX_HIDE_INTERFACE_HELP
+Seçilen commodity'nin GUI'sini kapatýr.
+; Closes the GUI of the selected Commodity.
+;
+; MSG_CX_STATE is not displaced, so just use _x for hotkey support.
+MSG_CX_STATE
+_A
+; _A
+;
+MSG_CX_STATUS_HELP
+Burada seçilen commodity'i etkin veya devre dýþý duruma getirebilirsiniz.
+; Here you can activate or deactivate the selected Commodity.
+;
+MSG_CX_ACTIVE
+Etkin
+; Active
+;
+MSG_CX_INACTIVE
+Devre dýþý
+; Inactive
+;
+MSG_CX_REMOVE
+Kaldý_r
+; _Remove
+;
+MSG_CX_REMOVE_HELP
+Seçilen commodity (olasý ise) kaldýrýlýr.
+; The selected commodity will be removed if possible.
+;
+; *** Execute window
+;
+MSG_EXEC_TITLE
+Ambient · Çalýþtýr
+; Ambient · Execute
+;
+MSG_EXEC_INFO
+\033c\033bKomut ve argümanlarý:
+; \033c\033bCommand and its arguments:
+;
+MSG_EXEC_ASL_TITLE
+Komut Bul
+; Find Command
+;
+MSG_EXEC_EXECUTE
+Çalýþtý_r
+; _Execute
+;
+MSG_EXEC_EXECUTE_HELP
+Metin alanýna yazýlan komutu çalýþtýrýr.
+; The command typed into the text field will be executed.
+;
+MSG_EXEC_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_EXEC_CANCEL_HELP
+Çalýþtýrma penceresi herhangi bir iþlem yapýlmaz ise kapatýlýr.
+; The execute window will be closed without any action.
+;
+MSG_EXEC_ERROR_TITLE
+Ambient Çalýþtýrma Hatasý
+; Ambient Execute Error
+;
+MSG_EXEC_ERROR_OPENOUTPUTSTREAMFAILED
+Çýktý akýþý açýlýrken hata oluþtu.
+; Failed to open output stream.
+;
+MSG_EXEC_ERROR_OPENINPUTSTREAMFAILED
+Giriþ akýþý açýlamadý.
+; Failed to open input stream.
+;
+MSG_EXEC_CMENU_HISTORY_TITLE
+Komut geçmiþi
+; Command history
+;
+MSG_EXEC_CMENU_HISTORY_CLEARALL
+Tümünü temizle
+; Clear all
+;
+MSG_EXEC_CMENU_HISTORY_CLEARACTIVE
+Etkin olanlarý temizle
+; Clear active
+;
+MSG_EXEC_COMMAND_HELP
+(Tek týrnak iþareti ile baþlayarak, örn. 'Exchange) dýþ ve iç komutlar kullanabilirsiniz. Ve hatta "http://", "ftp://", "gopher://", "https://", "telnet://", "irc://", "news://", "mailto:", "ftp." \
+veya "www." gibi URL'ler açabilirsiniz.
+; You can use external commands and also internal commands (preceding with a single quote, f.e 'Exchange) or even open urls like "http://", "ftp://", "gopher://", "https://", "telnet://", "irc://", \
+; "news://", "mailto:", "ftp." or "www.".
+;
+; PrefsWin_BackGroundClass.c (prefswin_backgroundclass.c)
+;
+MSG_PREFSWIN_BACKGROUND_DESKTOP
+Masaüstü
+; Desktop
+;
+MSG_PREFSWIN_BACKGROUND_MODE
+K_ip:
+; _Mode:
+;
+MSG_PREFSWIN_BACKGROUND_MODE_HELP
+Art alanýn görüntülenme þeklini deðiþtirir.
+; Changes the way the background is displayed.
+;
+MSG_PREFSWIN_BACKGROUND_MODE_COLOR
+Renk
+; Color
+;
+MSG_PREFSWIN_BACKGROUND_MODE_COLOR_SELECT
+Art alan rengi seçin
+; Select a background color
+;
+MSG_PREFSWIN_BACKGROUND_MODE_TILED
+Döþeli
+; Tiled
+;
+MSG_PREFSWIN_BACKGROUND_MODE_CENTERED
+Ortalý
+; Centered
+;
+MSG_PREFSWIN_BACKGROUND_MODE_SCALED
+Ölçekli
+; Scaled
+;
+MSG_PREFSWIN_BACKGROUND_MODE_STRETCHED
+Uzatýlmýþ
+; Stretched
+;
+MSG_PREFSWIN_BACKGROUND_MODE_ZOOMED
+Yakýnlaþtýrýlmýþ
+; Zoomed
+;
+MSG_PREFSWIN_BACKGROUND_FILE
+_Dosya:
+; _File:
+;
+MSG_PREFSWIN_BACKGROUND_FILE_HELP
+Art alanda görüntülenecek resmin yolu. Bir dizin belirtin ve içerisinden dilediðiniz bir resim dosyasý seçin.
+; Path to the picture to be displayed as background. Specify a directory and pick a picture of your choice from its content.
+;
+MSG_PREFSWIN_BACKGROUND_ROOT_REFRESH_DELAY
+Art alan deðiþtirme _süresi:
+; C_hange background after:
+;
+MSG_PREFSWIN_BACKGROUND_ROOT_REFRESH_DELAY_HELP
+Eðer seçilen art alan dosyasý bir çekmece ise içindeki resimler rastgele olarak kullanýlýr. Bir süre belirlediðinzde resim belli aralýklara deðiþtirilir.
+; If the background file is just a drawer all images inside will randomly used. By setting a refresh delay image will change after a specific amount of time.
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS
+Pencereler
+; Windows
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS_MODE
+Ki_p:
+; M_ode:
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS_FILE
+Dos_ya:
+; F_ile:
+;
+MSG_PREFSWIN_BACKGROUND_REQUESTER
+Art alan seçimi...
+; Background selection...
+;
+; bgrefreshdelaysliderclass.c
+;
+MSG_BGREFRESHSLIDERCLASS_NEVER
+Asla
+; Never
+;
+MSG_BGREFRESHSLIDERCLASS_MINUTES
+%ld dakika
+; %ld minute(s)
+;
+MSG_BGREFRESHSLIDERCLASS_HOURS
+%ld saat
+; %ld hour(s)
+;
+MSG_BGREFRESHSLIDERCLASS_DAYS
+%ld gün
+; %ld day(s)
+;
+; *** Prefswin Icondisplay
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION
+Seçim
+; Selection
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT
+Seçim ekekti:
+; Selection effect:
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT
+Renk tonu
+; Tint
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_REQ
+Ton efekti için bir renk seçin.
+; Select a color for tint effect.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_BLUR
+Bulanýk
+; Blur
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_BRIGHTEN
+Parlak
+; Brighten
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_DELTA
+Delta
+; Delta
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_DARKEN
+Karanlýk
+; Darken
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_GREY
+Gri
+; Grey
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_NEGATIVE
+Negatif
+; Negative
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_NEGATIVE_FADE
+Negatif Soluk
+; Negative Fade
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_FADE
+Renk Tonu Soldurma
+; Tint Fade
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_FADE_REQ
+Ton soldurma efekti için bir renk seçin.
+; Select a color for tintfade effect.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTEFFECT_HELP
+Seçili simgeler için uygulanacak efekt.
+; Effect to apply to mark selected icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT
+_Renk Seç:
+; S_elect color:
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT_HELP
+Seçilen bir simgenin rengini belirtir.
+; Specifies the color of an selected icon.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT_TITLE
+'Simge seç' Rengi seç
+; Select 'Icon select' Color
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO
+K_ement rengi:
+; _Lasso color:
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO_HELP
+Fare ile birden çok simge seçiminde kullanýlan kementin rengini belirler.
+; Color of the lasso used to select multiple icons with the mouse.
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO_TITLE
+Kement Rengi Seç
+; Select Lasso Color
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK
+Býrakma Ým_i:
+; Drop mar_k:
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK_HELP
+Etkin simge býrakma iminin rengini belirler.
+; Specifies the color of active icon drop marks.
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK_TITLE
+Býrakma Ými Rengini Seç
+; Select Drop Mark Color
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE
+Boyutlandýrma
+; Resizing
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MINSIZE
+_Minimum boyut:
+; Mi_nimum size:
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MINSIZE_HELP
+Simgenin en küçük boyutu. Gerektiðinde simge boyutu büyütülür.
+; Minimum size of an icon. The icon will be stretched if needed.
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MAXSIZE
+M_aksimum boyut:
+; Ma_ximum size:
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MAXSIZE_HELP
+Bir simgenin en büyük boyutu. Gerektiðinde simge boyutu küçültülür.
+; Maximum size of an icon. The icon will be shrank if needed.
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MICRO
+Mikro   (16x16)
+; Micro   (16x16)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_SMALL
+Küçük   (24x24)
+; Small   (24x24)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MEDIUM
+Orta    (32x32)
+; Medium   (32x32)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_LARGE
+Geniþ   (48x48)
+; Large   (48x48)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_HUGE
+Büyük   (64x64)
+; Huge   (64x64)
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT
+Metin iþleme
+; Text rendering
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE
+Ki_p:
+; _Mode:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_HELP
+Simge metninin görünüm þeklini deðiþtirir.
+; Changes the way the icon text is displayed.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_NORMAL
+Normal
+; Normal
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_SHADOW
+Gölge
+; Shadow
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_ALPHASHADOW
+Alpha Gölge
+; Alpha Shadow
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_OUTLINE
+Dýþ çizgi
+; Outline
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_BACKGROUND
+Art alan
+; Background
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_MULTICOLOR
+Çok renkli
+; Multicolor
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_GRADIENT
+Gradyan
+; Gradient
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT
+Ya_zý tipi:
+; _Font:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT_HELP
+Büyük simge görüntüleme yazý tipi.
+; Big icon display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT_REQ
+Yazý tipi
+; Font
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT
+K_üçük yazý tipi:
+; Small font_:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT_HELP
+Küçük simge görüntüleme yazý tipi.
+; Small icon display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT_REQ
+Küçük yazý tipi
+; Small font
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR
+Re_nk:
+; C_olor:
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR_HELP
+Masaüstü simgeleri için buradan simge metinin rengini seçebilirsiniz.
+; Here you can select the icon text color for desktop icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR_TITLE
+Masaüstü Rengi seç.
+; Select Desktop color.
+;
+; MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK is not visible, so just define a logic _x hotkey
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK
+_b
+; _b
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK_HELP
+Masaüstü simgeleri için art alan rengini burada seçebilirsiniz.
+; Here you can select the icon background color for desktop icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK_TITLE
+Masaüstü art alan rengi
+; Desktop background color
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT
+Ya_zý tipi:
+; _Font:
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT_HELP
+Pencere görüntüleme yazý tipi.
+; Window display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT_REQ
+Yazý tipi
+; Font
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR
+Re_nk:
+; C_olor:
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR_HELP
+Pencere simgeleri için simge metin rengini burada seçebilirsiniz.
+; Here you can select the icon text color for window icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR_TITLE
+Pencereler için Metin Rengini Seçin
+; Select Text Color for Windows
+;
+; MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK is not visible, to just define _x hotkey
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK
+_b
+; _b
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK_HELP
+Pencere simgeleri için simge art alan rengini burada seçebilirsiniz.
+; Here you can select the icon background color for window icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK_TITLE
+Pencereler için Metin Art Alaný Seç
+; Select Text Background for Windows
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_LABELSPACE
+Etiket boþ_luðu:
+; _Label space:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_LABELSPACE_HELP
+Simgenin altý ve metnin üstü arasýnda kalar boþluðun piksel olarak boyutu.
+; Space in pixels between the bottom of the icon and the top of the text beneath.
+;
+MSG_PREFSWIN_ICONDISPLAY_EXTRA_FEATURES
+Ekstra özellikler
+; Extra features
+;
+; PrefsWin_MiscellaneousClass.c (prefswin_miscellaneousclass.c)
+;
+MSG_PREFSWIN_WBSTARTUP
+Baþlangýç
+; Startup
+;
+MSG_PREFSWIN_WBSTARTUP_PATH
+Baþlangýç _dizini yolu:
+; _Path to startup directory:
+;
+MSG_PREFSWIN_WBSTARTUP_PATH_HELP
+Baþlangýç dizini yolu. Söz konusu dizindeki dosyalar sistem baþlangýcýnda otomatik olarak çalýþtýrýlýr.
+; Path to the Startup directory. Files in that directory are automatically executed upon system boot.
+;
+MSG_PREFSWIN_WBSTARTUP_PATH_REQ
+Baþlangýç dizininin yolu
+; Path to startup directory
+;
+MSG_PREFSWIN_WBSTART_REMEMBER
+Hatýrla
+; Remember:
+;
+MSG_PREFSWIN_WBSTART_REMEMBER_HELP
+Sistem yeniden baþlatýldýktan sonra aþaðýdaki bilgiler kaydedilecektir.
+; After restarting the system the following will be remembered.
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDIRECTORIES
+_Çekmeceler
+; Dra_wers
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDIRECTORIES_HELP
+Açýk Ambient pencerelerini hatýrlar. Sistem yeniden baþlatýldýðýnda söz konusu çekmeceler yeniden açýlýr.
+; Remembers opened Ambient drawers. After restarting the system these drawers will be open again.
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDOCUMENTS
+_Belgeler
+; Docu_ments
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDOCUMENTS_HELP
+Ambient'te açýk belgeleri hatýrlar. Sistem yeniden baþlatýldýðýnda söz konusu belgeler yeniden açýlýr.
+; Remembers in Ambient opened documents. After restarting the system these documents will be open again.
+;
+MSG_PREFSWIN_DEFICONS
+Varsayýlan Simgeler
+; Default Icons
+;
+MSG_PREFSWIN_DEFICONS_PATH
+Varsayýlan simgelerin _yolu:
+; Path _to default icons:
+;
+MSG_PREFSWIN_DEFICONS_PATH_HELP
+Sistemin varsayýlan simgelerinin yolu. Çeþitli dosya türleri, dizin ve aygýtlar için bu dizindeki simgler kullanýlýr.
+; Path to the default icons of the system. These icons are used as default for various filetypes, directories and devices.
+;
+MSG_PREFSWIN_DEFICONS_PATH_REQ
+Varsayýlan simgelerin yolu
+; Path to default icons
+;
+MSG_PREFSWIN_MISCELLANEOUS
+Çeþitli
+; Miscellaneous
+;
+MSG_PREFSWIN_MISCELLANEOUS_DISPLAYMYMORPHOS
+_MorphOS'um Simgesini Göster
+; Display M_yMorphOS icon
+;
+MSG_PREFSWIN_MISCELLANEOUS_DISPLAYMYMORPHOS_HELP
+Masaüstündeki MorphOS'um simgesini etkinleþtirir veya devre dýþý býrakýr.
+; Enables and disables the MyMorphOS icon on desktop.
+;
+MSG_PREFSWIN_MISCELLANEOUS_DOUBLECLICKMYMORPHOS
+Masaüstüne çift týklamak MorphOS'um penceresini _açsýn
+; _Double click on desktop opens MyMorphOS window
+;
+MSG_PREFSWIN_MISCELLANEOUS_DOUBLECLICKMYMORPHOS_HELP
+Masaüstüne çift týklamak MorphOS'um penceresini açar.
+; Any double click on desktop opens MyMorphOS window.
+;
+MSG_PREFSWIN_MISCELLANEOUS_DRAGDROPMOVE
+Sürükle-Býrak dosyalarý _taþýsýn
+; Drag&drop moves files instead of copy
+;
+MSG_PREFSWIN_MISCELLANEOUS_DRAGDROPMOVE_HELP
+Sürükle-Býrak dosyalarý kopyalamak yerine taþýr.
+; Drag & drop moves files instead of copy.
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMOREDEFAULTTOOL
+More varsayýlan aracýný _geçersiz kýl
+; _Override More default tool
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMOREDEFAULTTOOL_HELP
+Varsayýlan aracýnda MORE taþýyan simgeler, Ambient'in dahili metin görüntüleyicisi ile açýlýr.
+; If icons contain the default tool MORE, this option allows to override with Ambient internal text viewer instead.
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMULTIVIEWDEFAULTTOOL
+MultiView varsayýlan aracýný g_eçersiz kýl
+; Override Multi_View default tool
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMULTIVIEWDEFAULTTOOL_HELP
+Varsayýlan aracýnda MULTIVIEW taþýyan simgeler, Ambient'in dahili görüntüleyicisi ile açýlýr.
+; If icons contain the default tool MULTIVIEW, this option allows to override with Ambient internal viewer instead.
+;
+MSG_PREFSWIN_MISCELLANEOUS_SHOWCONTEXTIMAGES
+Baðlam menüsünde _simge göster
+; S_how images in context menu
+;
+MSG_PREFSWIN_MISCELLANEOUS_SHOWCONTEXTIMAGES_HELP
+Baðlam menülerindeki simgeler bu seçenekle devre dýþý býrakýlabilir.
+; Images in context can be turned off by disabling this option.
+;
+MSG_PREFSWIN_MISCELLANEOUS_CREATEICONFORNEWDRAWER
+Yeni çekmeceler için varsayýlan olarak simge _oluþtur
+; C_reate icon for new drawer by default
+;
+MSG_PREFSWIN_MISCELLANEOUS_CREATEICONFORNEWDRAWER_HELP
+Yeni çekmeceler otomatik olarak varsayýlan çekmece ikonuna sahip olur.
+; New drawer will automatically get a default drawer icon if this option is enabled.
+;
+MSG_PREFSWIN_MISCELLANEOUS_HIDEDOTFILENAMES
+Dosya adlarýnýn baþýnda nokta ( _. ) bulunanlarý gizle.
+; Hide filenames beginning with a dot ( _. )
+;
+MSG_PREFSWIN_MISCELLANEOUS_HIDEDOTFILENAMES_HELP
+Bu seçenek, Ambient'in adlarý nokta ile baþlayan tüm dosyalarý gizlemesini saðlar.
+; This option makes Ambient hide any files whose names begin with a dot.
+;
+; *** Prefswin CLI launching
+;
+MSG_PREFSWIN_CLI_COMMANDLINE
+Komut Satýrý Ayarlarý
+; Command Line Settings
+;
+MSG_PREFSWIN_CLI_DEVICE
+Çýktý _penceresi:
+; _Output window:
+;
+MSG_PREFSWIN_CLI_DEVICE_HELP
+DOS ileti çýktýlarý için kullanýlacak aygýt. Genellikle CON:'dur.
+; Device to use to output DOS messages. Usually a CON:
+;
+MSG_PREFSWIN_CLI_STACKSIZE
+_Yýðýn boyutu:
+; Stacksi_ze:
+;
+MSG_PREFSWIN_CLI_STACKSIZE_HELP
+CLI programlarýný çalýþtýrýrken kullanýlacak yýðýn boyutu (bayt).
+; Stacksize in bytes to use when launching CLI programs.
+;
+MSG_PREFSWIN_CLI_NEWSHELL
+_Newshell argümanlarý:
+; _Newshell arguments:
+;
+MSG_PREFSWIN_CLI_NEWSHELL_HELP
+Ambient'ten yeni bir shell baþlatýrken kullanýlacak argümanlar.
+; Arguments to use when launching a shell from Ambient.
+;
+; *** Preferences Window - Drag & Drop
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAY_HELP
+Sürükle-býrak olayý için etkin duruma geçen simgeler için kullanýlacak efekt.
+; Effect to apply to icons becoming active for a drag & drop operation.
+;
+; *** Preferences Window - Main
+;
+MSG_PREFSWIN_MAIN_TITLE
+Ambient Ayarlarý
+; Ambient Settings
+;
+MSG_PREFSWIN_MAIN_CLIPBOARD_FRAMEIMAGE
+Çerçeve ve Ýmge Panosu
+; Frame and Image Clipboard
+;
+MSG_PREFSWIN_MAIN_CLIPBOARD_FRAMEIMAGE_HELP
+Bu araç çerçeve ve imgeler için bir pano olarak kullanýlabilir. Sürükle-býrak kullanýn.
+; This gadget can be used as a clipboard to store the frame and image. Use drag & drop.
+;
+; *** Soundwin
+;
+MSG_SOUNDWIN_PLAY
+Oynat
+; Play
+;
+MSG_SOUNDWIN_STOP
+Dur
+; Stop
+;
+; *** Mimegroup
+;
+MSG_MIMEGROUP_ADD
+Ekle...
+; Add...
+;
+MSG_MIMEGROUP_COPY
+Kopyala
+; Copy
+;
+MSG_MIMEGROUP_EDIT
+Düzelt...
+; Edit...
+;
+MSG_MIMEGROUP_REMOVE
+Kaldýr
+; Remove
+;
+; *** Preferences Window - Mimeadjustgroup
+;
+MSG_MIMEGROUPADJUST_ADD
+Ekle...
+; Add...
+;
+MSG_MIMEGROUPADJUST_EDIT
+Düzelt...
+; Edit...
+;
+MSG_MIMEGROUPADJUST_REMOVE
+Kaldýr
+; Remove
+;
+; *** Preferences Window - Toolbar
+;
+MSG_PREFSWIN_TOOLBAR_ENABLE
+_Tarayýcý kipi
+; _Browser mode
+;
+MSG_PREFSWIN_TOOLBAR_ENABLE_HELP
+Bu onay kutusu araç çubuðu modunu etkinleþtirir.
+; This check mark enables the toolbar mode.
+;
+MSG_PREFSWIN_TOOLBAR_TOOLBUTTONS_GROUP
+Araç düðmeleri
+; Tool buttons
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE
+_Görünüm:
+; _Appearance:
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_HELP
+Araç çubuðunun görünümü burada ayarlanabilir.
+; The appearance of the tool bar can be configured here.
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME
+_Düðme Çercevesi:
+; Button _Frame:
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME_HELP
+Araç düðmeleri için çerçeve ve görünümü ayarlamayý saðlar.
+; Allows to specify the frame type and look for the tool buttons.
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME_WINTITLE
+Düðme Çercevesini Seçin
+; Select Button Frame
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_IMAGETEXT
+Resimle Birlikte Metin
+; Image With Text
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_IMAGE
+Sadece Resim
+; Image Only
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_TEXT
+Sadece MEtin
+; Text Only
+;
+MSG_PREFSWIN_TOOLBAR_CURRENT_GROUP
+Geçerli Araç Çubuðu
+; Current Toolbar
+;
+MSG_PREFSWIN_TOOLBAR_CURRENT_HELP
+Bunlar mevcut araç çubuðu düðmeleridir.
+; These are the current tool bar buttons.
+;
+MSG_PREFSWIN_TOOLBAR_AVAILABLE_GROUP
+Mevcut Düðmeler
+; Available Buttons
+;
+MSG_PREFSWIN_TOOLBAR_AVAILABLE_HELP
+Bunlar araç çubuðu için kullanýlabilir düðmelerdir.
+; These are the available buttons for the tool bar.
+;
+MSG_PREFSWIN_TOOLBAR_DEVICE_LIST
+Aygýt Listesi
+; Device List
+;
+MSG_PREFSWIN_TOOLBAR_DEVICE_LIST_HELP
+Aygýt Listesini Görüntüle.
+; Display Device List.
+;
+MSG_PREFSWIN_TOOLBAR_COPY
+Kopyala
+; Copy
+;
+MSG_PREFSWIN_TOOLBAR_COPY_HELP
+Dosya veya dizin kopyala.
+; Copy file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_COPY_AS
+Farklý Kopyala
+; Copy As
+;
+MSG_PREFSWIN_TOOLBAR_COPY_AS_HELP
+Dosya veya Dizini Farklý Kopyala.
+; Copy As File or Directory.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE
+Taþý
+; Move
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_HELP
+Dosya veya dizini farklý taþýr.
+; Move a file or a directory.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_AS
+Farklý Taþý
+; Move As
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_AS_HELP
+Dosya veya dizini taþýr ve yeniden adlandýrýr.
+; Move and rename file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_DELETE
+Sil
+; Delete
+;
+MSG_PREFSWIN_TOOLBAR_DELETE_HELP
+Dosya veya dizin sil.
+; Delete file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_TRASH
+Çöp
+; Trash
+;
+MSG_PREFSWIN_TOOLBAR_TRASH_HELP
+Dosya veya dizini çöp kutusuna taþýr.
+; Move file or directory to Trashcan.
+;
+MSG_PREFSWIN_TOOLBAR_COPY_TO_CLIPBOARD
+Panoya Kopyala
+; Copy To Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_COPY_TO_CLIPBOARD_HELP
+Dosya veya dizini panoya kopyalar.
+; Copy file or directory to clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_TO_CLIPBOARD
+Panoya Taþý
+; Move To Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_TO_CLIPBOARD_HELP
+Dosya veya dizini panoya taþýr.
+; Move file or directory to clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD
+Panodan Yapýþtýr
+; Paste From Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_HELP
+Ýçeriði pano'dan yapýþtýrýr.
+; Paste content of clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_AS
+Panodan Faklý Yapýþtýr
+; Paste As From Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_AS_HELP
+Pano içeriðini yapýþtýrýr ve yeniden adlandýrýr.
+; Paste and rename content of clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_SELECT
+Seç
+; Select
+;
+MSG_PREFSWIN_TOOLBAR_SELECT_HELP
+Dosya veya dizin seç.
+; Select file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_ICONINFO
+Simge Bilgisi
+; Icon Info
+;
+MSG_PREFSWIN_TOOLBAR_ICONINFO_HELP
+Simge Bilgisi pencersini görüntüler.
+; Display the Icon Information window
+;
+MSG_PREFSWIN_TOOLBAR_FORMAT
+Biçimlendir
+; Format
+;
+MSG_PREFSWIN_TOOLBAR_FORMAT_HELP
+Dosya sistemini biçimlendirir.
+; Format a filesystem.
+;
+MSG_PREFSWIN_TOOLBAR_MAKEDIR
+Dizin Ekle
+; Add directory
+;
+MSG_PREFSWIN_TOOLBAR_MAKEDIR_HELP
+Dizin oluþtur.
+; Create a directory.
+;
+MSG_PREFSWIN_TOOLBAR_MAKELINK
+Baðlantý ekle
+; Add link
+;
+MSG_PREFSWIN_TOOLBAR_MAKELINK_HELP
+Bir baðlantý ekle.
+; Add a link.
+;
+MSG_PREFSWIN_TOOLBAR_RENAME
+Yeniden adlandýr
+; Rename
+;
+MSG_PREFSWIN_TOOLBAR_RENAME_HELP
+Dosya veya dizini yeniden adlandýr.
+; Rename file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_FIND
+Bul
+; Find
+;
+MSG_PREFSWIN_TOOLBAR_FIND_HELP
+Dosyalarý ve dizinleri bul.
+; Finds files and directories.
+;
+MSG_PREFSWIN_TOOLBAR_PARENT
+Ana Dizin
+; Parent
+;
+MSG_PREFSWIN_TOOLBAR_PARENT_HELP
+Ana dizin.
+; Parent directory.
+;
+MSG_PREFSWIN_TOOLBAR_BACK
+Geri
+; Back
+;
+MSG_PREFSWIN_TOOLBAR_BACK_HELP
+Önceki geçmiþ.
+; Previous in history.
+;
+MSG_PREFSWIN_TOOLBAR_FORWARD
+Sonraki
+; Next
+;
+MSG_PREFSWIN_TOOLBAR_FORWARD_HELP
+Sonraki.
+; Next in history.
+;
+MSG_PREFSWIN_TOOLBAR_SWITCH_VIEW
+Görünümü deðiþtir
+; Switch view
+;
+MSG_PREFSWIN_TOOLBAR_SWITCH_VIEW_HELP
+Görünüm ekran modunu deðiþtirir.
+; Change view display mode.
+;
+MSG_PREFSWIN_TOOLBAR_BOOKMARKS
+Yer imleri
+; Bookmarks
+;
+MSG_PREFSWIN_TOOLBAR_BOOKMARKS_HELP
+Dizin veya dosyaya yer imi ekler.
+; Bookmark file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_SPACE
+Boþluk
+; Space
+;
+MSG_PREFSWIN_TOOLBAR_SPACE_HELP
+Araç çubuðuna boþluk ekler.
+; Add a space to toolbar.
+;
+MSG_PREFSWIN_TOOLBAR_FLEXIBLE_SPACE
+Esnek alan
+; Flexible space
+;
+MSG_PREFSWIN_TOOLBAR_FLEXIBLE_SPACE_HELP
+Araç çubuðuna esnek alan ekler.
+; Add a flexible space to toolbar.
+;
+MSG_PREFSWIN_TOOLBAR_SEPARTOR
+Ayraç
+; Separator
+;
+MSG_PREFSWIN_TOOLBAR_SEPARTOR_HELP
+Düðme gruplarý arasýndaki ayraç.
+; Separator between group of buttons.
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULTDIMENSIONS_GROUP
+Varsayýlan Boyut ve Konumlar
+; Default Dimensions and Position
+;
+MSG_PREFSWIN_TOOLBAR_PLACEUNDERMOUSE
+Pencereyi _fare iþaretçisi altýna konumlandýr
+; _Place the window under mouse pointer
+;
+MSG_PREFSWIN_TOOLBAR_PLACEUNDERMOUSE_HELP
+Onay kutusu etkinleþtirildiðinde pencere farenin altýna konumlandýrýlýr.
+; If checkbox is on the window will be placed under mouse pointer.
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW
+_Pencereden Al...
+; _Get From Window...
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_HELP
+Seçilecek bir pencerenin koordinatlarýnýn varsayýlan olarak kullanýlmasýný saðlar.
+; Allows to select a window and use its coordinates as default.
+;
+MSG_PREFSWIN_TOOLBAR_COORDS
+Sol: %ld  Üst: %ld  Geniþlik: %ld  Yükseklik: %ld
+; Left: %ld  Top: %ld  Width: %ld  Height: %ld
+;
+MSG_PREFSWIN_TOOLBAR_COORDS_HELP
+Bunlar varsayýlan mevcut pencere boyutlarýdýr.
+; These are the current default window dimensions.
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_TITLE
+Ambient · Pencereyi Tanýmla
+; Ambient · Define Window
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_TEXT
+Pencereyi istediðiniz gibi yeniden boyutlandýrýn ve yerleþtirin, ardýndan kapatýn.
+; Resize and place window as desired, then close it.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR
+Durum Çubuðu
+; Status Bar
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT
+_Biçim:
+; F_ormat:
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_HELP
+Kendi durum çubuðunuzu ayarlamanýza izin verir.
+; Allows to set-up your own status bar.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_0
+%tf% - geçerli dizindeki dosya sayýsý.
+; %tf% - number of files in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_1
+%td% - geçerli dizindeki dizin sayýsý.
+; %td% - number of directories in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_2
+%i% - geçerli dizindeki simge dosyalarý (.info) sayýsý.
+; %i% - number of icon files (.info) in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_3
+%l% - dizindeki baðlantý ve sabit baðlantýlarýn sayýsý.
+; %l% - number of soft/hard links in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_4
+%du% - geçerli dizindeki dosyalar tarafýndan kullanýlan disk alaný.
+; %du% - disk space used by files in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_5
+%ns% - geçerli dizindeki seçili dosyalarýn sayýsý.
+; %ns% - number of selected files in current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_6
+%sdu% - seçilen dosya ve dizinlerin kapladýðý alan.
+; %sdu% - space occupied by selected files and directories.
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_GROUP
+Davranýþý Görünümü
+; View Behaviour
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEW
+Varsayýlan görünüm:
+; Default view:
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEW_HELP
+Varsayýlan olarak hangi görünümün kullanýlacaðýný seçin.
+; Select which view should be used by default.
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEWMODE
+Varsayýlan görünüm kipi:
+; Default view mode:
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEWMODE_HELP
+Varsayýlan olarak hangi görünüm modunun kullanýlacaðýný seçin.
+; Select which view mode should be used by default.
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_ICON
+Simge
+; Icon
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_LIST
+Liste
+; List
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEW
+Görünümü devral
+; Inherit view
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEW_HELP
+Bir dizin týklandýðýnda, varsayýlan görünümün mü yoksa mevcut görünümün mü uygulanacaðýna karar verir.
+; When clicking a directory, decides if the current view or the default view should be applied.
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEWMODE
+Görünüm kipini devral
+; Inherit view mode
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEWMODE_HELP
+Bir dizin týklandýðýnda, varsayýlan görünüm kipinin mi yoksa mevcut görünüm kipinin mi uygulanacaðýna karar verir.
+; When clicking a directory, decides if the current view mode or the default view mode should be applied.
+;
+; *** System Information Window
+;
+MSG_SYSINFOWIN_TITLE
+ Ambient · Sistem Monitörü
+; Ambient · System Monitor
+;
+MSG_SYSINFOWIN_MENU_PROJECT
+Sistem Monitörü
+; System Monitor
+;
+MSG_SYSINFOWIN_MENU_QUIT
+Çýkýþ
+; Quit
+;
+MSG_SYSINFOWIN_INFO_REGTITLE
+Sistem Detaylarý
+; System Details
+;
+MSG_SYSINFOWIN_MONITOR_REGTITLE
+Sistem Monitörü
+; System Monitor
+;
+MSG_SYSINFOWIN_SYSTEM_GROUP
+Sistem
+; System
+;
+MSG_SYSINFOWIN_CPULOAD
+CPU kullanýmý
+; CPU load
+;
+MSG_SYSINFOWIN_MEMORY
+Sistem belleði: %ld%%%%
+; System memory: %ld%%%%
+;
+MSG_SYSINFOWIN_MACHINE
+Makine:
+; Machine:
+;
+MSG_SYSINFOWIN_MACHINE_HELP
+Anakart türü ve satýcýsý.
+; This is the main board type and its vendor.
+;
+MSG_SYSINFOWIN_CPUCOUNT
+CPU sayýsý:
+; CPU count:
+;
+MSG_SYSINFOWIN_CPUCOUNT_HELP
+Mevcut CPU'larýn sayýsý.
+; This is the number of CPUs available.
+;
+MSG_SYSINFOWIN_SYSTEMMEMORY
+Sistem belleði:
+; System memory:
+;
+MSG_SYSINFOWIN_SYSTEMMEMORY_HELP
+Sistemlerin toplam belleði(RAM).
+; This is the systems total memory (RAM).
+;
+MSG_SYSINFOWIN_BCLOCK
+Veri yolu saati:
+; Bus clock:
+;
+MSG_SYSINFOWIN_BCLOCK_HELP
+Sistem veriyolu hýzý.
+; This is the systems bus clock.
+;
+MSG_SYSINFOWIN_TTICKS
+Zamanlayýcý týklarý:
+; Timer ticks:
+;
+MSG_SYSINFOWIN_TTICKS_HELP
+Zamanlayýcý týklarý.
+; This is the number of timer ticks.
+;
+MSG_SYSINFOWIN_COMPUTERON
+Bilgisayar açýk:
+; Computer turned on:
+;
+MSG_SYSINFOWIN_COMPUTERON_HELP
+Sistem açýk mý?
+; Is the system turned on?
+;
+MSG_SYSINFOWIN_CPU_GROUP
+CPU
+; CPU
+;
+MSG_SYSINFOWIN_CPU_TITLE
+CPU %ld
+; CPU %ld
+;
+MSG_SYSINFOWIN_MODEL
+Model:
+; Model:
+;
+MSG_SYSINFOWIN_MODEL_HELP
+Sistemde bulunan CPU türü.
+; This type of CPU is built into the system.
+;
+MSG_SYSINFOWIN_DATASTREAM
+Veri akýþý:
+; Datastream:
+;
+MSG_SYSINFOWIN_DATASTREAM_HELP
+CPU veri akýþý destekliyor mu?
+; Is the CPU supporting datastreams?
+;
+MSG_SYSINFOWIN_ALTIVEC
+Altivec:
+; AltiVec:
+;
+MSG_SYSINFOWIN_ALTIVEC_HELP
+CPU bir vector iþleme ünitesi içeriyor mu?
+; Does the CPU contain a vector processing unit?
+;
+MSG_SYSINFOWIN_PMON
+Baþarým izleyici:
+; Performance monitor:
+;
+MSG_SYSINFOWIN_PMON_HELP
+CPU bir baþarým izleyici destekliyor mu?
+; Is the CPU supporting a performance monitor?
+;
+MSG_SYSINFOWIN_CPUCACHE_GROUP
+CPU Önbelleði
+; CPU Cache
+;
+MSG_SYSINFOWIN_CACHESIZE
+%s önbelleði boyutu:
+; %s cache size:
+;
+MSG_SYSINFOWIN_CACHESIZE_HELP
+Bu CPU önbellek boyutunu gösterir.
+; This shows the CPU cache size.
+;
+MSG_SYSINFOWIN_CACHESPECS
+%s önbellek özellikleri:
+; %s cache specs:
+;
+MSG_SYSINFOWIN_CACHESPECS_HELP
+CPU önbellek özelliklerini gösterir.
+; This shows the CPU cache specifications.
+;
+MSG_SYSINFOWIN_AMBIENT_GROUP
+Ambient
+; Ambient
+;
+MSG_SYSINFOWIN_SNDDRIVER
+Ses sürücüsü:
+; Sound driver:
+;
+MSG_SYSINFOWIN_SNDDRIVER_HELP
+Sistemin kullandýðý ses sürücüsü.
+; This is the audio driver system used.
+;
+MSG_SYSINFOWIN_SNDDRIVER_NONE_INFO
+Hiçbiri
+; None
+;
+MSG_SYSINFOWIN_CACHESPECSDETAILS1_INFO
+%lU kB (iþlem) / %lU kB (veri)
+; %lU kB (instruction) / %lU kB (data)
+;
+MSG_SYSINFOWIN_CACHESPECSDETAILS2_INFO
+%lU kB
+; %lU kB
+;
+MSG_SYSINFOWIN_BATTERYCHARGING_INFO
+Pil: %ld mAh (þarj oluyor)
+; Battery: %ld mAh (charging)
+;
+MSG_SYSINFOWIN_BATTERY_INFO
+Pil: %ld mAh
+; Battery: %ld mAh
+;
+MSG_SYSINFOWIN_BATTERY_MISSING
+Pil bulunamadý
+; No battery found
+;
+; *** MakeLinkWinClass (makelinkwinclass.c)
+;
+MSG_MAKELINKWINCLASS_TITLE
+Ambient · Kýsayollar
+; Ambient · Shortcut
+;
+MSG_MAKELINKWINCLASS_ENTERSHORTCUT
+\033cKýsayollar:
+; \033cShortcut:
+;
+MSG_MAKELINKWINCLASS_OK
+Tamam
+; Ok
+;
+MSG_MAKELINKWINCLASS_CANCEL
+Vazgeç
+; Cancel
+; *** AboutWinClass.c (aboutwinclass.c)
+;
+MSG_ABOUTWIN_WEBSUPPORT
+Web Desteði:
+; Web Support:
+;
+MSG_ABOUTWIN_MUI
+\033bMUI\033n olmasaydý Ambient olamazdý.
+; Without \033bMUI\033n, Ambient wouldn't exist.
+;
+MSG_ABOUTWIN_MD5
+RSA Data Security, Inc.'den alýnmýþ yazýlým içerir.\n\033bMD5\033n Message-Digest Algoritmasý.
+; Contains software derived from the RSA Data Security, Inc.\n\033bMD5\033n Message-Digest Algorithm.
+;
+MSG_ABOUTWIN_ALTIVEC
+Mevcut ise \033bAltiVec\033n yönergeleri kullanýr.
+; Uses \033bAltiVec\033n instructions when available.
+;
+MSG_ABOUTWIN_MOSDESKTOP
+MorphOS Masaüstü
+; The MorphOS Desktop
+;
+MSG_ABOUTWIN_VERSION
+sürüm
+; version
+;
+MSG_ABOUTWIN_ALLRIGHTS
+Tüm Hakklarý Saklýdýr
+; All Rights Reserved
+;
+MSG_ABOUTWIN_GPL
+Genel Kamu Lisansý
+; General Public License
+;
+MSG_ABOUTWIN_AMBIENTTEAM
+Ambient Takýmý
+; The Ambient Team
+;
+MSG_ABOUTWIN_SCROLLINFO
+Belki bilmiyordunuz ama bu metni fare tekerleðiyle yukarý ve aþaðý kaydýrabilir ve sol fare tuþuyla durdurabilirsiniz.
+; Perhaps you didn't know it but you can scroll that text up and down using the mouse wheel and stop the autoscroll with the left mouse button.
+;
+MSG_ABOUTWIN_SCROLLRESTART
+kaydýrmayý yeniden baþlat
+; scroll restart
+;
+MSG_ABOUTWIN_AMBIENTTITLE
+Ambient · Hakkýnda
+; Ambient · About
+;
+; *** AboutMosWinClass.c (aboutmoswinclass.c)
+;
+MSG_ABOUTWIN_DEVSUPPORT
+Geliþtirici Desteði:
+; Developer Support:
+;
+MSG_ABOUTWIN_MAILSUPPORT
+E-Posta Desteði:
+; Mail Support:
+;
+MSG_ABOUTWIN_MOSRELEASE
+MorphOS sürümü: %lu.%lu
+; MorphOS release: %lu.%lu
+;
+MSG_ABOUTWIN_PROGRAMMERS
+Programcýlar
+; Programmers
+;
+MSG_ABOUTWIN_GRAPHICS
+Grafik Sanatçýlarý
+; Graphic Artists
+;
+MSG_ABOUTWIN_DOCS
+Belgelendirme
+; Documentation
+;
+MSG_ABOUTWIN_MISC
+Kimsenin ilgilenmediði çeþitli bilgiler
+; Miscellaneous stuff no one cares about
+;
+; *** Ambient main
+;
+MSG_SHUTDOWN_SELECT
+Ne yapmak istiyorsunuz?
+; What do you want to do?
+;
+MSG_SHUTDOWN_REBOOT_CANCEL
+_Yeniden Baþlat|_Vazgeç
+; _Reboot|_Cancel
+;
+MSG_SHUTDOWN_SHUTDOWN_REBOOT_CANCEL
+_Sistemi Kapat|_Yeniden Baþlat|_Vazgeç
+; _Shutdown|_Reboot|_Cancel
+;
+MSG_MAIN_SCREENMODE
+Ambient'i kullanabilmeniz için yüksek/gerçek renkli bir ekrana gerek vardýr.\nLütfen baþka bir ekran modu seçin.
+; You need a hi/true-color screen to use Ambient.\nPlease select another screenmode.
+;
+MSG_MAIN_SCREENMODE_ACTION
+EkranModu'nu Çalýþtýr|Shell aç|Vazgeç
+; Run ScreenMode|Run Shell|Cancel
+;
+MSG_MAIN_PREFERENCES_START_ERROR
+Sistem tercihleri çalýþtýrýlamadý.\nmossys:prefs/Preferences çalýþtýrýlmaya çalýþýldý.\nShell açýlacak.
+; Couldn't start the system preferences.\nI tried to start mossys:prefs/Preferences (the file is here).\nTrying to run a shell then.
+;
+MSG_MAIN_PREFERENCES_FIND_ERROR
+Sistem tercihleri bulunamadý.\nmossys:prefs/Preferences ve sys:prefs/Preferences çalýþtýrýlmaya çalýþýldý.\nShell açýlacak.
+; Couldn't find the system preferences.\nI tried the file mossys:prefs/Preferences\nand the file sys:prefs/Preferences.\nTrying to run a shell then.
+;
+MSG_MAIN_RUN_SHELL
+Shell Aç
+; Run Shell
+;
+; *** StatusBarClass.c (statusbarclass.c)
+;
+MSG_STATUSBAR_PATTERN_NORMAL
+%du% %td% dizin ve %tf% dosyadan. (%sdu% seçilen %ns% öðeden).
+; %du% in %td% directories and %tf% files. (%sdu% in %ns% selected).
+;
+MSG_STATUSBAR_PATTERN_SELECTED
+(%lu seçildi)
+; (%lu selected)
+;
+; PanelSliderSizeClass.c (panelslidersizeclass.c)
+;
+MSG_PANELSLIDERSIZECLASS_16PIXEL
+16 piksel
+; 16 pixels
+;
+MSG_PANELSLIDERSIZECLASS_24PIXEL
+24 piksel
+; 24 pixels
+;
+MSG_PANELSLIDERSIZECLASS_32PIXEL
+32 piksel
+; 32 pixels
+;
+MSG_PANELSLIDERSIZECLASS_48PIXEL
+48 piksel
+; 48 pixels
+;
+MSG_PANELSLIDERSIZECLASS_64PIXEL
+64 piksel
+; 64 pixels
+;
+; *** ListViewClass.c (listviewclass.c)
+;
+MSG_LISTVIEWCLASS_WINTITLE
+%s - %s boþ, %s/%s kullanýlýyor, %ld%% dolu
+; %s - %s free, %s/%s used, %ld%% full
+;
+; *** DeviceListClass.c (devicelistclass.c)
+;
+;MSG_MISC_HIDDEN_DRIVES
+;Hidden drives
+;Skrytá zaêízení
+;Versteckte Laufwerke
+;Disques cachés
+;Periferiche nascoste
+;Rejtett meghajtók
+;Ukryj napêdy
+;Piilotetut asemat
+;Hidden drives
+;Impulsiones ocultadas
+;
+MSG_DEVICELISTCLASS_HIDDENDRIVESCOLUMN
+Sürücü adý
+; Drive name
+;
+; *** PrefsWin_ListerClass.c (prefswin_listerclass.c)
+;
+MSG_PREFSWIN_LISTER_FILES
+Dosya Özellikleri
+; File Properties
+;
+MSG_PREFSWIN_LISTER_DEVICES
+Aygýt Özellikleri
+; Device Properties
+;
+MSG_PREFSWIN_LISTER_ICONSIZEFILES
+Simge b_oyutu:
+; _Icons size:
+;
+MSG_PREFSWIN_LISTER_ICONSIZEFILES_HELP
+Dosya liste görünümünde simge boyutu.
+; Icon size in file list.
+;
+MSG_PREFSWIN_LISTER_ICONSIZEDEVICES
+Simge bo_yutu:
+; Icons si_ze:
+;
+MSG_PREFSWIN_LISTER_ICONSIZEDEVICES_HELP
+Dosya liste görünümünde simge boyutu.
+; Icons size in file list.
+;
+MSG_PREFSWIN_LISTER_ICON_SMALL
+Küçük     (20x20)
+; Small   (20x20)
+;
+MSG_PREFSWIN_LISTER_ICON_MEDIUM
+Orta      (32x32)
+; Medium  (32x32)
+;
+MSG_PREFSWIN_LISTER_ICON_LARGE
+Geniþ     (48x48)
+; Large   (48x48)
+;
+MSG_PREFSWIN_LISTER_ICON_HUGE
+Büyük     (64x64)
+; Huge    (64x64)
+;
+MSG_PREFSWIN_LISTER_MODES
+K_ip:
+; _Mode:
+;
+MSG_PREFSWIN_LISTER_MODES_HELP
+Liste modu seçildiðinde bu mod etkin duruma geçer.
+; Defines the display type of list mode: all files, icons, or thumbnails.
+;
+MSG_PREFSWIN_LISTER_COMPACT_SIZE
+Kýsa boyut _gösterimi
+; Compact size displa_y
+;
+MSG_PREFSWIN_LISTER_COMPACT_SIZE_HELP
+Dosya boyut bilgileri kýsa formda gösterilir.
+; Size is shown in compact form if this switch is enabled.
+;
+MSG_PREFSWIN_LISTER_DISPLAY_ASSIGNS
+_Atamalarý göster
+; Display _assigns
+;
+MSG_PREFSWIN_LISTER_DISPLAY_ASSIGNS_HELP
+Aygýt listesinde atamalar da görüntülenir.
+; In device list assigns will be shown, if this gadget is activated.
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MODE
+_Liste içi düzenleme:
+; Inline edi_ting:
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MODE_HELP
+Yeni istemci açmaksýzýn dosya adlarýnýn liste üzerinde deðiþtirilebilmesini saðlar.
+; Using the given action allows to edit names without an additional context.
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_DISABLED
+Devre dýþý
+; Disabled
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MIDDLEBUTTON
+Orta Düðme
+; Middle Button
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_LONG_LEFTBUTTON
+Sol Düðme (uzun)
+; Left Button (long)
+;
+MSG_PREFSWIN_LISTER_COLORS
+Renkler
+; Colors
+;
+MSG_PREFSWIN_LISTER_FILE
+_Dosya:
+; _File:
+;
+MSG_PREFSWIN_LISTER_FILE_HELP
+Dosyalar listede bu renk ile gösterilir.
+; This color is used to display files within the lister.
+;
+MSG_PREFSWIN_LISTER_FILE_COLOR
+Dosya rengi
+; File color
+;
+MSG_PREFSWIN_LISTER_DIRECTORY
+Di_zin:
+; _Directory:
+;
+MSG_PREFSWIN_LISTER_DIRECTORY_HELP
+Dizinler listede bu renk ile gösterilir.
+; This color is used to display drawers within the lister.
+;
+MSG_PREFSWIN_LISTER_DIRECTORY_COLOR
+Dizin rengi
+; Directory color
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE
+_Seçili dosya:
+; Se_lected file:
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE_HELP
+Seçilen dosyalar listede bu renk ile gösterilir.
+; This color is used to display selected files within the lister.
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE_COLOR
+Seçilmiþ dosya rengi
+; Selected file color
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY
+S_eçili dizin:
+; Sel_ected directory:
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY_HELP
+Seçilen dizinler listede bu renk ile gösterilir.
+; This color is used to display selected drawers within the lister.
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY_COLOR
+Seçilmiþ dizin rengi
+; Selected directory color
+;
+MSG_PREFSWIN_LISTER_SOFTLINK
+_Baðlantý:
+; Softlin_k:
+;
+MSG_PREFSWIN_LISTER_SOFTLINK_HELP
+Baðlantýlar listede bu renk ile görüntülenir.
+; This color is used to display softlinks within the lister.
+;
+MSG_PREFSWIN_LISTER_SOFTLINK_COLOR
+Baðlantý rengi
+; Softlink color
+;
+MSG_PREFSWIN_LISTER_HARDLINK
+Sabit ba_ðlantý:
+; _Hardlink:
+;
+MSG_PREFSWIN_LISTER_HARDLINK_HELP
+Sabit baðlantýlar listede bu renk ile görüntülenir.
+; This color is used to display hardlinks within the lister.
+;
+MSG_PREFSWIN_LISTER_HARDLINK_COLOR
+Sabit baðlantý rengi
+; Hardlink color
+;
+MSG_PREFSWIN_LISTER_VOLUME
+Biri_m:
+; _Volume:
+;
+MSG_PREFSWIN_LISTER_VOLUME_HELP
+Birimler listede bu renk ile görüntülenir.
+; This color is used to display volumes within the lister.
+;
+MSG_PREFSWIN_LISTER_VOLUME_COLOR
+Birim rengi
+; Volume color
+;
+MSG_PREFSWIN_LISTER_ASSIGN
+A_tama:
+; Assi_gn:
+;
+MSG_PREFSWIN_LISTER_ASSIGN_HELP
+Atamalar listede bu renk ile görüntülenir.
+; This color is used to display assigns within the lister.
+;
+MSG_PREFSWIN_LISTER_ASSIGN_COLOR
+Atama rengi
+; Assign color
+;
+MSG_PREFSWIN_LISTER_COLUMN
+Sütu_n:
+; Colum_n:
+;
+MSG_PREFSWIN_LISTER_COLUMN_HELP
+Sütunlar listede bu renk ile görüntülenir.
+; This color is used to display columns within the lister.
+;
+MSG_PREFSWIN_LISTER_COLUMN_COLOR
+Sütun rengi
+; Column color
+;
+MSG_PREFSWIN_LISTER_USEWINDOWBACKGROUND
+_Pencere art alanýný kullan
+; Use _window background
+;
+MSG_PREFSWIN_LISTER_USEWINDOWBACKGROUND_HELP
+Etkinleþtirildiðinde liste modunda normal pencere art alaný kullanýlýr.
+; When activated the normal window background is displayed in list mode.
+;
+MSG_PREFSWIN_LISTER_SHOWICONS
+Simgeleri _göster
+; Show _icons
+;
+MSG_PREFSWIN_LISTER_SHOWICONS_HELP
+Liste modunda simgelerin görüntülenip görüntülenmeyeceðini belirler.
+; Specifies if icons should be displayed.
+;
+MSG_PREFSWIN_LISTER_FONT
+Yazý tipi:
+; Font:
+;
+MSG_PREFSWIN_LISTER_FONT_HELP
+Liste görünümünde kullanýlacak yazý tipini belirler.
+; Specifies the font to be used in list view.
+;
+MSG_PREFSWIN_LISTER_FONT_REQ
+Yazý tipi
+; Font
+;
+MSG_PREFSWIN_LISTER_BOLD_DIRECTORIES
+Dizinleri ka_lýnlaþtýr
+; Bold directories
+;
+MSG_PREFSWIN_LISTER_BOLD_DIRECTORIES_HELP
+Etkinleþtirildiðinde, dizinler kalýn harflerle gösterilir.
+; When activated, directories are shown in bold style.
+;
+MSG_PREFSWIN_LISTER_ALTERNATED_ROWS
+D_önüþümlü satýrlar
+; Alternated rows
+;
+MSG_PREFSWIN_LISTER_ALTERNATED_ROWS_HELP
+Etkinleþtirildiðinde, her iki satýrda bir satýrlar %10 daha aydýnlýk gösterilir.
+; When activated, every other line is 10% brighter.
+;
+MSG_PREFSWIN_LISTER_SELECTION_MODES
+Seçim kipi:
+; Selection mode:
+;
+MSG_PREFSWIN_LISTER_SELECTION_MODES_HELP
+Bu mod varsayýlan seçim modu ve (DirectoryOpus benzeri) yapýþkan seçim modu arasýnda seçim yapmayý saðlar.
+; This mode allows to choose between the default selection mode and the sticky selection mode (DirectoryOpus-like)
+;
+MSG_PREFSWIN_LISTER_SELECTION_DEFAULT
+Varsayýlan
+; Default
+;
+MSG_PREFSWIN_LISTER_SELECTION_ALWAYS
+Her zaman
+; Always
+;
+MSG_PREFSWIN_LISTER_HILIGHTED_SORTING_COLUMN
+Vu_rgulanmýþ sýralama sütunu
+; Highlighted sorting column
+;
+MSG_PREFSWIN_LISTER_HILIGHTED_SORTING_COLUMN_HELP
+Etkinleþtirildiðinde mevcut sýralama sütunu diðerlerinden daha aydýnlýk görüntülenir.
+; When activated, the currently sorting column is brighter than other ones.
+;
+; *** PrefsWin_KeyboardClass.c (prefswin_keyboardclass.c)
+;
+MSG_PREFSWIN_KEYBOARDCLASS_BUILTINGROUP
+Dahili komut kýsayollarý
+; Builtin commands hotkeys
+;
+MSG_PREFSWIN_KEYBOARDCLASS_CUSTOMGROUP
+Özel komut kýsayollarý
+; Custom commands hotkeys
+;
+MSG_PREFSWIN_KEYBOARDCLASS_ADDAHOTKEY
+Kýsayol ekle
+; Add a Hotkey
+;
+MSG_PREFSWIN_KEYBOARDCLASS_NEWSHORTCUT
+yeni kýsayol
+; new shortcut
+;
+; *** KeyShortCutClass.c (keyshortcutclass.c)
+;
+MSG_KEYSHORTCUTCLASS_ACTION
+Komut ekle
+; Edit Command...
+;
+MSG_KEYSHORTCUTCLASS_ACTION_HELP
+Bu kýsayol için eylemleri yapýlandýrmanýza olanak tanýyan eylem düzenleyici penceresini açar.
+; Opens the action editor window, which allows you to configure the actions for this hotkey.
+;
+MSG_KEYSHORTCUTCLASS_REMOVE
+Kaldýr
+; Remove
+;
+MSG_KEYSHORTCUTCLASS_REMOVE_HELP
+Tanýmlanan eylemle birlikte bu kýsayolu yapýlandýrmadan kaldýrýr.
+; Remove this hotkey along with the defined action from the configuration.
+;
+MSG_KEYSHORTCUTCLASS_LABEL_FORMAT
+%s:
+; %s:
+;
+; *** KeyShortCuts.c (keyshortcuts.c)
+;
+MSG_KEYSHORTCUT_DELETE
+Sil
+; Delete
+;
+MSG_KEYSHORTCUT_RENAME
+Yeniden adlandýr
+; Rename
+;
+MSG_KEYSHORTCUT_INFORMATION
+Bilgi
+; Information
+;
+MSG_KEYSHORTCUT_PARENT
+Üst dizin
+; Parent
+;
+MSG_KEYSHORTCUT_LEAVEOUT
+Dýþarý býrak
+; Leave out
+;
+MSG_KEYSHORTCUT_PUTAWAY
+Yerine gönder
+; Put away
+;
+MSG_KEYSHORTCUT_SELECTALL
+Tümünü seç
+; Select all
+;
+MSG_KEYSHORTCUT_SELECTNONE
+Tüm seçimleri kaldýr
+; Deselect all
+;
+MSG_KEYSHORTCUT_SELECTINVERT
+Seçimleri ters çevir
+; Invert selection
+;
+MSG_KEYSHORTCUT_SELECTPATTERN
+Örüntü ile seç
+; Select with pattern
+;
+MSG_KEYSHORTCUT_CLIPBOARDCOPY
+Panoya kopyala
+; Copy to clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDCUT
+Panoya kes
+; Cut to clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDPASTE
+Panodan yapýþtýr
+; Paste from clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDPASTEAS
+Panodan farklý yapýþtýr
+; Paste from clipboard as
+;
+MSG_KEYSHORTCUT_CYCLEMODE
+Döngü Modu
+; Cycle Mode
+;
+MSG_KEYSHORTCUT_CYCLESUBMODE
+Alt Modlar Arasýnda Geçiþ
+; Cycle Submode
+;
+MSG_KEYSHORTCUT_FINDFILES
+Dosyalarý bul
+; Find files
+;
+; *** Find Window
+;
+MSG_FINDCLASS_TITLE
+Bul
+; Find
+;
+MSG_FINDCLASS_MENU_PROJECT
+Bul
+; Find
+;
+MSG_FINDCLASS_MENU_QUIT
+Çýkýþ
+; Quit
+;
+MSG_FINDCLASS_NAME
+Ad:
+; Name:
+;
+MSG_FINDCLASS_NAME_HELP
+Aranacak dosya (lar) ýn adý.
+; Name of the file(s) to search.
+;
+MSG_FINDCLASS_TEXT
+Metin:
+; Text:
+;
+MSG_FINDCLASS_TEXT_HELP
+Dosyalarýn içinde aranacak metin.
+; Text to search within files.
+;
+MSG_FINDCLASS_TYPE
+Tür:
+; Type:
+;
+MSG_FINDCLASS_TYPE_HELP
+Aranacak dosyalarýn dosya türü.
+; Filetype of the files to search.
+;
+MSG_FINDCLASS_COMMENT
+Açýklama:
+; Comment:
+;
+MSG_FINDCLASS_COMMENT_HELP
+Aranacak dosyalarýn dosya açýklamasý.
+; Filecomment of the files to search.
+;
+MSG_FINDCLASS_ADDSTRING_HELP
+Buraya yeni konumlar girilebilir.
+; New locations can be entered here.
+;
+MSG_FINDCLASS_ADD
+_Ekle
+; _Add
+;
+MSG_FINDCLASS_ADD_HELP
+Bu düðme seçilen konumu konum listesine ekler.
+; This gadget adds the specified location to the location list.
+;
+MSG_FINDCLASS_REMOVE
+_Kaldýr
+; _Remove
+;
+MSG_FINDCLASS_REMOVE_HELP
+Bu düðme seçlien öðeyi konum listesinden kaldýrýr.
+; This button removes the selected item from location list.
+;
+MSG_FINDCLASS_LOCATIONS
+Konumlar
+; Locations
+;
+MSG_FINDCLASS_LOCATIONS_HELP
+Bu konumlarda arama yapýlacak.
+; These locations will be searched.
+;
+MSG_FINDCLASS_RESULTS
+Sonuçlar
+; Results
+;
+MSG_FINDCLASS_RESULTS_HELP
+Arama sonuçlarý burada görüntülenir.
+; Here the search results will be displayed.
+;
+MSG_FINDCLASS_SEARCH
+_Ara
+; _Search
+;
+MSG_FINDCLASS_SEARCH_HELP
+Aramayý verilen parametrelerle baþlatýr.
+; Start search with the given parameters.
+;
+MSG_FINDCLASS_STOP
+_Dur
+; S_top
+;
+MSG_FINDCLASS_STOP_HELP
+Aramayý hemen durdur.
+; Stop search right now.
+;
+MSG_FINDCLASS_FINISHED
+Tamamlandý
+; Finished
+;
+; FindResultList.c (findresultlist.c)
+;
+MSG_FINDRESULTLISTCLASS_NAME
+Ad
+; Name
+;
+MSG_FINDRESULTLISTCLASS_CONTAINER
+Konum
+; Container
+;
+MSG_FINDRESULTLISTCLASS_COMMENT
+Açýklama
+; Comment
+;
+;
+; *** Icons
+;
+MSG_ICON_MYMORPHOS
+MorphOS'um
+; My MorphOS
+;
+; *** Icon view window (lister and normal)
+;
+MSG_ICONVIEW_SCANNING_LOCATION
+- komum taranýyor...
+; - Scanning location...
+;
+; *** contextmenu.c (ContextMenu.c)
+;
+MSG_CMENUTITLE_PROPERTIES
+Özellikler
+; Properties
+;
+MSG_CMENUTITLE_ICON
+Simge
+; Icon
+;
+MSG_CMENUTITLE_ICONS
+Simgeler
+; Icons
+;
+MSG_CMENUTITLE_APPICON
+Uygulama Simgesi
+; AppIcon
+;
+MSG_CMENUTITLE_FILE
+Dosya
+; File
+;
+MSG_CMENUTITLE_FILES
+Dosyalar
+; Files
+;
+MSG_CMENUTITLE_PANELGROUP
+Panel
+; Panel
+;
+MSG_CMENUTITLE_PANELBUTTON
+Panel Düðmesi
+; Panel Button
+;
+MSG_CMENUTITLE_PANELSPACER
+Panel Boþluðu
+; Panel Spacer
+;
+MSG_CMENUTITLE_PANELSEPARATOR
+Panel Ayracý
+; Panel Separator
+;
+MSG_CMENUTITLE_PANELPOPUP
+Açýlýr pencere bildirimi
+; Popup
+;
+MSG_CMENUTITLE_PANELPOPUPAPPICONS
+Uygulama Simgesi
+; Appicons
+;
+MSG_CMENUTITLE_PANELPOPUPBOOKMARKS
+Yer imleri
+; Bookmarks
+;
+MSG_CMENUTITLE_PANELPOPUPVIEWS
+Görüntüleme
+; Views
+;
+MSG_CMENUTITLE_PANELGROUPSUB
+Panel Öðesi
+; Panel Item
+;
+MSG_CMENUTITLE_VIEW
+Görüntüle
+; View
+;
+MSG_CMENU_ABOUT
+Hakkýnda...
+; About...
+;
+MSG_CMENU_ADDTOPANEL
+Panel'e Ekle...
+; Add to Panel...
+;
+MSG_CMENU_CUT
+Kes
+; Cut
+;
+MSG_CMENU_CUT_SHORTCUT
+X
+; X
+;
+MSG_CMENU_COPY
+Kopyala
+; Copy
+;
+MSG_CMENU_COPY_SHORTCUT
+C
+; C
+;
+MSG_CMENU_PASTE
+Yapýþtýr
+; Paste
+;
+MSG_CMENU_PASTE_SHORTCUT
+V
+; V
+;
+MSG_CMENU_PASTEINTO
+Ýçerisine Yapýþtýr
+; Paste Into
+;
+MSG_CMENU_PASTEAS
+Farklý Yapýþtýr...
+; Paste As...
+;
+MSG_CMENU_PASTEASINTO
+Ýçerisine Farklý Yapýþtýr...
+; Paste as Into...
+;
+MSG_CMENU_DELETE
+Sil
+; Delete
+;
+MSG_CMENU_DELBUTTON
+Sil Düðmesi
+; Delete Button
+;
+MSG_CMENU_STAYOPEN
+Açýk Kal
+; Stay Open
+;
+MSG_CMENU_PANELDELFROM
+Öðeyi Kaldýr...
+; Remove Item...
+;
+MSG_CMENU_PANELDEL
+Sil...
+; Delete...
+;
+MSG_CMENU_PANELCREATE
+Yeni Oluþtur
+; Create New
+;
+MSG_CMENU_PANELSAVE
+Kaydet
+; Save
+;
+MSG_CMENU_PANELPREFS
+Yapýlandýr...
+; Configure...
+;
+MSG_CMENU_FORMAT
+Biçimlendir...
+; Format...
+;
+MSG_CMENU_EJECT
+Çýkart
+; Eject
+;
+MSG_CMENU_EJECT_SHORTCUT
+J
+; J
+;
+MSG_CMENU_HELP
+Yardým...
+; Help...
+;
+MSG_CMENU_INFO
+Bilgi...
+; Information...
+;
+MSG_CMENU_INFO_SHORTCUT
+I
+; I
+;
+MSG_CMENU_INVERT
+Ters Çevir
+; Invert
+;
+MSG_CMENU_INVERT_SHORTCUT
+\000
+; \000
+;
+MSG_CMENU_LOCKED
+Kilitli
+; Locked
+;
+MSG_CMENU_MOVE
+Öðeyi Taþý
+; Move Item
+;
+MSG_CMENU_MOVE_SHORTCUT
+\000
+; \000
+;
+MSG_CMENU_MANAGEAPPLETS
+Uygulamalarý Yönet...
+; Manage Applets...
+;
+MSG_CMENU_NEWDRAWER
+Yeni Çekmece...
+; New Drawer...
+;
+MSG_CMENU_PANEL
+Panel
+; Panel
+;
+MSG_CMENU_SNAPSHOT
+Konumu kaydet
+; Snapshot
+;
+MSG_CMENU_PROPERTIES
+Özellikler...
+; Properties...
+;
+MSG_CMENU_PUTAWAY
+Dýþarý At
+; Put Away
+;
+MSG_CMENU_RENAME
+Yeniden adlandýr...
+; Rename...
+;
+MSG_CMENU_RENAME_SHORTCUT
+R
+; R
+;
+MSG_CMENU_SELECTALL
+Tümünü Seç
+; Select All
+;
+MSG_CMENU_SELECTALL_SHORTCUT
+A
+; A
+;
+MSG_CMENU_SHOW
+Göster
+; Show
+;
+MSG_CMENU_SNAPSHOTWIN
+Konum kaydet Penceresi
+; Snapshot Window
+;
+MSG_CMENU_UNSNAPSHOTWIN
+Konumu Kaldýr Penceresi
+; UnSnapshot Window
+;
+MSG_CMENU_SORT
+Sýrala
+; Sort By
+;
+MSG_CMENU_SORT_BYDATE
+Tarih
+; Date
+;
+MSG_CMENU_SORT_BYNAME
+Ad
+; Name
+;
+MSG_CMENU_SORT_BYSIZE
+Boyut
+; Size
+;
+MSG_CMENU_SORT_BYTYPE
+Tür
+; Type
+;
+MSG_CMENU_UNSNAPSHOT
+Konumu kaldýr
+; UnSnapshot
+;
+MSG_CMENU_VIEW
+Göster
+; View
+;
+MSG_CMENU_WINDOW
+Pencere
+; Window
+;
+MSG_CMENU_ALL
+Tümü
+; All
+;
+MSG_CMENU_ICONS
+Simgeler
+; Icons
+;
+MSG_CMENU_LISTTITLE_GETDIRECTORYSIZES
+Dizin Boyutunu Al
+; Get Directory Sizes
+;
+MSG_CMENU_LISTTITLE_RESETTODEFAULTFORMAT
+Varsayýlan Biçime Sýfýrla
+; Reset to Default Format
+;
+; *** CMENU Items (mimetype.c)
+;
+MSG_CMENU_MIME_OPEN
+Aç
+; Open
+;
+MSG_CMENU_MIME_OPENINNEWWINDOW
+Yeni Pencerede Aç...
+; Open in New Window...
+;
+MSG_CMENU_MIME_OPENANDCLOSEOLD
+Aç ve Eskileri Kapat
+; Open and Close Old
+;
+MSG_CMENU_MIME_OPENINDESTINATION
+Hedef içerisinde Aç
+; Open in Destination
+;
+MSG_CMENU_MIME_OPENSHELL
+Shell Aç...
+; Open Shell...
+;
+MSG_CMENU_MIME_FIND
+Bul...
+; Find...
+;
+MSG_CMENU_MIME_COPYTO
+Buraya Kopyala...
+; Copy To...
+;
+MSG_CMENU_MIME_MOVETO
+Buraya Taþý...
+; Move To...
+;
+; *** Listview Title (listviewlistclass.c)
+;
+MSG_CMENU_LVTITLES_NAME
+Ad
+; Name
+;
+MSG_CMENU_LVTITLES_SIZE
+Boyut
+; Size
+;
+MSG_CMENU_LVTITLES_DATE
+Tarih
+; Date
+;
+MSG_CMENU_LVTITLES_ATTRS
+Öznitelikler
+; Attrs
+;
+MSG_CMENU_LVTITLES_COMMENT
+Yorum
+; Comment
+;
+MSG_CMENU_LVTITLES_FILETYPE
+Dosya tipi
+; Filetype
+;
+MSG_CMENU_LVTITLES_VERSION
+Sürüm
+; Version
+;
+MSG_CMENU_LVTITLES_FULLDATE
+Tarih & Zaman
+; Date & Time
+;
+MSG_CMENU_LVTITLES_UID
+Kullanýcý
+; User
+;
+MSG_CMENU_LVTITLES_GID
+Gurup
+; Group
+;
+MSG_CMENU_LVTITLES_MD5
+MD5
+; MD5
+;
+MSG_CMENU_LVTITLES_VOLUMENAME
+Veri Birimi Adý
+; Volume Name
+;
+MSG_CMENU_LVTITLES_FREE
+Boþ
+; Free
+;
+MSG_CMENU_LVTITLES_TOTAL
+Toplam
+; Total
+;
+MSG_CMENU_LVTITLES_DOSTYPE
+DOS Türü
+; DOS Type
+;
+MSG_CMENU_TRASH
+Çöp Kutusuna Taþý...
+; Move to Trashcan...
+;
+MSG_CMENU_RESTORE
+Kurtar
+; Restore
+;
+MSG_CMENU_EMPTY
+Çöp Kutusunu Boþalt
+; Empty Trashcan
+;
+;
+MSG_CMENU_NETWORKSSETTINGS
+Paylaþým Ayarlarý...
+; Share Settings...
+;
+MSG_CMENU_NETWORKSCONNECT
+Baðlan...
+; Connect...
+;
+MSG_LISTVIEWLISTCLASS_EMPTY
+<Boþ>
+; <Empty>
+;
+MSG_LISTVIEWLISTCLASS_DIRECTORY
+<Dizin>
+; <Directory>
+;
+MSG_LISTVIEWLISTCLASS_LINK
+<Baðlantý>
+; <Link>
+;
+MSG_LISTVIEWLISTCLASS_ASSIGN
+<Ata>
+; <Assign>
+;
+; *** Column type descriptors (columnslistclass.c)
+;
+MSG_COLUMNSLIST_ICON
+Simge
+; Icon
+;
+MSG_COLUMNSLIST_SORTBY
+Sýrala
+; Sort By
+;
+MSG_COLUMNSLIST_NAME
+Ad
+; Name
+;
+MSG_COLUMNSLIST_HIDDEN
+Gizli
+; Hidden
+;
+; *** Mime Type Descriptors (mimetype.c)
+;
+MSG_MIMETYPE_MORPHOSEXECUTABLE
+Çalýþtýrýlabilir MorphOS
+; MorphOS Executable
+;
+MSG_MIMETYPE_AMIGAOS68KEXECUTABLE
+Çalýþtýrýlabilir AmigaOS 68k
+; AmigaOS 68k Executable
+;
+MSG_MIMETYPE_AMIGAOS4PPCEXECUTABLE
+Çalýþtýrýlabilir OS4
+; OS4 Executable
+;
+MSG_MIMETYPE_SCRIPT
+Betik
+; Script
+;
+MSG_MIMETYPE_OGGVORBIS
+Ogg Vorbis Ses
+; Ogg Vorbis Audio
+;
+MSG_MIMETYPE_MPEGLAYER3
+MPEG Layer-3 Ses
+; MPEG Layer-3 Audio
+;
+MSG_MIMETYPE_MULTIMEDIAOBJECT
+Multimedya Nesnesi
+; Multimedia Object
+;
+MSG_MIMETYPE_DEVICE
+Aygýt
+; Device
+;
+MSG_MIMETYPE_DIRECTORY
+Dizin
+; Directory
+;
+MSG_MIMETYPE_DATATYPE
+Veri türü
+; Datatype
+;
+MSG_MIMETYPE_PROJECT
+Proje
+; Project
+;
+; *** Internal filetype (actionlistclass.c)
+;
+MSG_FILETYPE_INTERNAL
+Bu dosya türü Ambient'in bir iç tanýmlamasýdýr ve bu nedenle düzenlenemez. Bununla birlikte, bunu geçersiz kýlacak baþka bir dosya türü tanýmlayabilirsiniz.
+; This filetype is an internal definition in Ambient and\nis therefore not editable. You can however override this\nfiletype by defining one that overrides it.
+;
+; ** mouse over icon bubble strings (metadata.c)
+;
+MSG_METADATA_UNKNOWN
+Bilinmiyor
+; Unknown
+;
+MSG_METADATA_TYPE
+Tür: %s
+; Type: %s
+;
+MSG_METADATA_DATESIZE
+\nTarih: %s, %s\nKullanýlan: %s
+; \nDate: %s, %s\nUsed: %s
+;
+; ** View names (viewapi.c)
+;
+MSG_VIEW_ICON
+Simge
+; Icon
+;
+MSG_VIEW_ICONS
+Simgeler
+; Icons
+;
+MSG_VIEW_ALLFILES
+Tüm Dosyalar
+; All Files
+;
+MSG_VIEW_THUMB
+Küçük resimler
+; Thumbnails
+;
+MSG_VIEW_LIST
+Liste
+; List
+;
+MSG_VIEW_SCALED
+Ölçekli
+; Scaled
+;
+MSG_VIEW_NORMAL
+Normal
+; Normal
+;
+; ** File size capacity (capacity.c)
+;
+MSG_CAPACITY_FORMAT_BYTES
+%u bayt
+; %u bytes
+;
+MSG_CAPACITY_FORMAT_KBYTES
+%u.%u KB
+; %u.%u KB
+;
+MSG_CAPACITY_FORMAT_MBYTES
+%u.%u MB
+; %u.%u MB
+;
+MSG_CAPACITY_FORMAT_GBYTES
+%u.%u GB
+; %u.%u GB
+;
+MSG_CAPACITY_FORMAT_TBYTES
+%u.%u TB
+; %u.%u TB
+;
+MSG_CAPACITY_FORMAT_COMPACT_BYTES
+%u bayt
+; %u bytes
+;
+MSG_CAPACITY_FORMAT_COMPACT_KBYTES
+%uKB
+; %uKB
+;
+MSG_CAPACITY_FORMAT_COMPACT_MBYTES
+%uMB
+; %uMB
+;
+MSG_CAPACITY_FORMAT_COMPACT_GBYTES
+%uGB
+; %uGB
+;
+MSG_CAPACITY_FORMAT_COMPACT_TBYTES
+%uTB
+; %uTB
+;
+; ** SmartReq (smartreq.c)
+;
+MSG_SMARTREQUEST_AMBIENTREQUEST
+Ambient Ýstemi
+; Ambient Request
+;
+MSG_SMARTREQUEST_AMBIENTDOSERROR
+Ambient DOS Hatasý
+; Ambient DOS Error
+;
+MSG_SMARTREQUEST_AMBIENTIOERROR
+Ambient G/Ç Hatasý
+; Ambient I/O Error
+;
+MSG_SMARTREQUEST_SOURCE
+Kaynak
+; Source
+;
+MSG_SMARTREQUEST_TARGET
+Hedef
+; Target
+;
+MSG_SMARTREQUEST_VERSION
+Sürüm
+; Version
+;
+MSG_SMARTREQUEST_MD5
+MD5
+; MD5
+;
+MSG_SMARTREQUEST_CHECKING
+Kontrol ediliyor...
+; Checking...
+;
+MSG_SMARTREQUEST_UNKNOWN
+bilinmiyor
+; unknown
+;
+; ** FileAction  (fileaction.c )
+;
+MSG_FILEACTION_DELETETITLE
+Ambient · Sil
+; Ambient · Delete
+;
+MSG_FILEACTION_DELETEMSG
+'%s' silinemedi.\n\nDos hatasý: %S\n(#%N).
+; Couldn't delete '%s'.\n\nDOS error: %S\n(#%N).
+;
+MSG_FILEACTION_OVERWRITETITLE
+Ambient · Üzerine yaz
+; Ambient · Overwrite
+;
+MSG_FILEACTION_OVERWRITEMSG
+'%s'\n dosyasý üzerine yazmaya karþý korumalý.
+; File '%s'\nis protected from overwrite.
+;
+MSG_FILEACTION_PROTECTBUTTONS
+*Kor_umayý kaldýr|Tüm Korumayý kaldýr|_Atla|Tümünü Atla|_Vazgeç
+; *_Unprotect|Unprotect All|_Skip|Skip All|_Cancel
+;
+MSG_FILEACTION_PROTECTIONERROR
+'%s' koruma kipi ayarlanamadý.\n\nDOS hatasý: %S\n(#%N).
+; Couldn't set the protection mode of '%s'.\n\nDOS error: %S\n(#%N).
+;
+MSG_FILEACTION_COPYTITLE
+Ambient · Kopyala
+; Ambient · Copy
+;
+MSG_FILEACTION_MOVETITLE
+Ambient · Taþý
+; Ambient · Move
+;
+MSG_FILEACTION_REPLACEMSG
+'%s'\ndosyasý zaten mevcut ve deðiþtirilecek.
+; File '%s'\nalready exists and will be replaced.
+;
+MSG_FILEACTION_REPLACEBUTTONS
+*_Deðiþtir|Tümünü Deðiþtir|_Atla|Tümünü Atla|_Vazgeç
+; *_Replace|Replace All|_Skip|Skip All|_Cancel
+;
+; ** FindVer (findver.c)
+;
+MSG_FINDVER_RETRIEVINGVERSION
+sürüm dizesi alýnýyor...
+; retrieving version string...
+;
+MSG_FINDVER_VERSIONNOTFOUND
+Sürüm dizesi bulunamadý
+; Couldn't find version string
+;
+; ** MD5Sum.c (md5sumc.c)
+;
+MSG_MD5SUM_COMPUTINGMD5SUM
+MD5 hesaplanýyor...
+; computing MD5 sum...
+;
+; ** Devices.c  (devices.c)
+;
+MSG_DEVICES_FREE
+%s, %s boþ
+; %s, %s free
+;
+; PanelGroupClass.c (panelgroupclass.c)
+;
+MSG_PANELGROUPCLASS_TITLE
+Ambient Panel
+; Ambient Panel
+;
+MSG_PANELGROUPCLASS_DELETEMSG
+Gerçekten paneli silmek istiyor musunuz?
+; Do you really want to delete the panel?
+;
+MSG_PANELGROUPCLASS_DELETECANCEL
+Sil|Vazgeç
+; Delete|Cancel
+;
+; Rename.c (rename.c)
+;
+MSG_RENAME_TITLE
+Ambient · Yeniden adlandýr
+; Ambient · Rename
+;
+MSG_RENAME_FILEISADIRECTORY
+'%s' dosyasý bir dizin
+; File '%s' is a directory
+;
+MSG_RENAME_FILECANTBERENAMED
+'%s' dosyasý yeniden adlandýlamadý.\nDOS hatasý: %S (#%N).
+; File '%s' can't be renamed.\nDOS error: %S (#%N).
+;
+MSG_RENAME_CANTBERENAMED
+"%s" yeniden adlandýrýlamadý.\nDOS hatasý: %S (#%N).
+; '%s' can't be renamed.\nDOS error: %S (#%N).
+;
+MSG_RENAME_SKIPCANCEL
+*_Atla|Vazgeç
+; *_Skip|Cancel
+;
+MSG_RENAME_OK
+*_TAMAM
+; *_OK
+;
+; MoveDir.c (movedir.c)
+;
+MSG_MOVEDIR_TITLE
+Ambient · Kopyala
+; Ambient · Copy
+;
+MSG_MOVEDIR_ERRORWHILEMOVING
+'%s' kopyalanýrken hata
+; Error while copying '%s'
+;
+MSG_MOVEDIR_ERRORISAFILE
+'%s' bir dosya
+; '%s' is a file
+;
+MSG_MOVEDIR_RETRYSKIPCANCEL
+*Tek_rar Dene|Atla|Vazgeç
+; *_Retry|Skip|Cancel
+;
+MSG_MOVEDIR_REPLACECANCEL
+*_Deðiþtir|Vazgeç
+; *_Replace|Cancel
+;
+; Clipboard.c (clipboard.c)
+;
+MSG_CLIPBOARD_TITLE
+Ambient · Pano
+; Ambient · Clipboard
+;
+MSG_CLIPBOARD_COPYCANCEL
+*_Kopayala|Vazgeç
+; *_Copy|Cancel
+;
+MSG_CLIPBOARD_COPIED
+kopyalandý
+; copied
+;
+MSG_CLIPBOARD_CUT
+kes
+; cut
+;
+MSG_CLIPBOARD_FILESWILLBE
+Aþaðýdaki \033b%d\033n dosya panodadýr ve\n\033b%s\033n - "\033b%s\033n" olacak :\n\n
+; The following \033b%d\033n files are in the clipboard and\nwill be \033b%s\033n to "\033b%s\033n" :\n\n
+;
+; PanelSpacerClass.c (panelspacerclass.c)
+;
+MSG_PANELITEM_SPACER
+Boþluk
+; Spacer
+;
+MSG_PANELITEM_SPACERDESC
+Öðeler arasýna boþ alan ekler.
+; Inserts empty area between items.
+;
+; PanelSeparatorClass.c (panelseparatorclass.c)
+;
+MSG_PANELITEM_SEPARATOR
+Ayraç
+; Separator
+;
+MSG_PANELITEM_SEPARATORDESC
+Panel nesnelerinin görsel olarak gruplanabilmesini saðlar.
+; Allows to optically group other panel objects, like e.g. buttons.
+;
+; PanelViewWatcherClass.c (panelviewwatcherclass.c)
+;
+MSG_PANELITEM_VIEWWATCHER
+Görünüm Gözcüsü
+; View Watcher
+;
+MSG_PANELITEM_VIEWWATCHERDESC
+Açýk görünümlerin bir listesini gösterir ve aralarýnda geçiþ yapmayý saðlar.
+; Shows a list of the opened views and allows to switch between them.
+;
+MSG_PANELITEM_VIEWWATCHER_SHORTHELP
+Görünüm gözcüsü
+; Viewwatcher
+;
+; PanelBookmarksClass.c (panelbookmarksclass.c)
+;
+MSG_PANELITEM_BOOKMARKS
+Yer imleri
+; Bookmarks
+;
+MSG_PANELITEM_BOOKMARKSDESC
+Yer imlerinin konum listesini gösterir.
+; Shows a list of bookmarked locations.
+;
+MSG_PANELITEM_BOOKMARKS_SHORTHELP
+Yer imleri
+; Bookmarks
+;
+; PanelDirPanelClass.c (paneldirpanelclass.c)
+;
+MSG_PANELITEM_DIRPANEL
+Dizin
+; Directory
+;
+MSG_PANELITEM_DIRPANELDESC
+Alt paneldeki bir dizini içindeki tüm simgeleri gösterir.
+; Shows all icons within a directory in a sub panel.
+;
+; PanelSubPanelClass.c (panelsubpanelclass.c)
+;
+MSG_PANELITEM_SUBPANEL
+Alt Panel
+; Sub Panel
+;
+MSG_PANELITEM_SUBPANELDESC
+Alt panellerdeki simgeleri gruplamaya izin verir.
+; Allows to group icons in sub panels.
+;
+MSG_PANELITEM_SUBPANEL_SHORTHELP
+Altpanel
+; Subpanel
+;
+; PanelItemWinClass.c
+;
+MSG_PANELITEMWINCLASS_DESCGROUPTITLE
+Açýklama
+; Description
+;
+MSG_PANELITEMWINCLASS_NONE
+Hiçbiri
+; None
+;
+MSG_PANELITEMWINCLASS_UNKNOWN
+Bilinmiyor
+; Unknown
+;
+; ActionEditorWinClass.c (actioneditorwinclass.c)
+;
+MSG_ACTIONEDITORWINCLASS_TITLE
+Ambient · Eylem Düzenleyici
+; Ambient · Action Editor
+;
+; ActionEditorClass.c (actioneditorclass.c)
+;
+MSG_ACTIONEDITORCLASS_TYPE
+Tür
+; Type
+;
+MSG_ACTIONEDITORCLASS_TYPE_HELP
+Geçerli giriþ için eylem türü.
+; This is the type of action for the current entry.
+;
+MSG_ACTIONEDITORCLASS_COMMANDSTRING
+Komut Dizesi
+; Command String
+;
+MSG_ACTIONEDITORCLASS_INTERNAL
+Dahili
+; Internal
+;
+MSG_ACTIONEDITORCLASS_AMIGADOS
+AmigaDOS
+; AmigaDOS
+;
+MSG_ACTIONEDITORCLASS_WORKBENCH
+Workbench
+; Workbench
+;
+MSG_ACTIONEDITORCLASS_SCRIPT
+Betik
+; Script
+;
+MSG_ACTIONEDITORCLASS_AREXX
+Arexx
+; Arexx
+;
+MSG_ACTIONEDITORCLASS_UNKNOWN
+Bilinmiyor
+; Unknown
+;
+MSG_ACTIONEDITORCLASS_COMMANDGROUP
+Komut
+; Command
+;
+MSG_ACTIONEDITORCLASS_NAME
+_Adý :
+; _Name :
+;
+MSG_ACTIONEDITORCLASS_NAME_HELP
+Eylem adý.
+; Name of the action.
+;
+MSG_ACTIONEDITORCLASS_ADD
+_Ekle
+; _Add
+;
+MSG_ACTIONEDITORCLASS_ADD_HELP
+Listeye yeni bir eylem ekle.
+; Add a new action to the list.
+;
+MSG_ACTIONEDITORCLASS_REMOVE
+_Kaldýr
+; _Remove
+;
+MSG_ACTIONEDITORCLASS_REMOVE_HELP
+Mevcut aktif eylemi kaldýrýr.
+; Removes the current active action.
+;
+MSG_ACTIONEDITORCLASS_ACTIONLIST_HELP
+Bu liste tüm eylemleri içerir.
+; This list contains all actions.
+;
+MSG_ACTIONEDITORCLASS_UP_HELP
+Seçilen giriþi eylem listesinde yukarý taþýr.
+; Moves the selected entry up the action list.
+;
+MSG_ACTIONEDITORCLASS_DOWN_HELP
+Seçilen giriþi eylem listesinde aþaðý taþýr.
+; Moves the selected entry down the action list.
+;
+MSG_ACTIONEDITORCLASS_COMMAND_HELP
+Çalýþtýrýlacak komut.\n\nGirdi tam yolu için: %sp\ngirdi dosya adý kýsmý için: %sf\nkaynak görünüm yolu için: %S\nkaynak görünüm tanýmlayýcýsý için: %Si\nhedef görünüm yolu için: %D\nhedef görünüm \
+tanýmlayýcýsý için: %Di\nkullanýn.
+; Command to be executed.\n\nUse:\n%sp for entry full path.\n%sf for entry file part.\n%S for source view path.\n%Si for source view identifier.\n%D for destination view path.\n%Di for destination view \
+; identifier.
+;
+MSG_ACTIONEDITORCLASS_EVENTTYPE
+_Olay türü:
+; _Event type:
+;
+MSG_ACTIONEDITORCLASS_EVENTTYPE_HELP
+Bu eylemi gerçekleþtirecek olay türünün seçilmesini saðlar.
+; Allows to specify the type of event causing this action.
+;
+MSG_ACTIONEDITORCLASS_EVENTDOUBLE
+ÇiftTýklama
+; DoubleClick
+;
+MSG_ACTIONEDITORCLASS_EVENTMENU
+Menü
+; Menu
+;
+MSG_ACTIONEDITORCLASS_EVENTDRAGNDROP
+Sürükle-Býrak
+; Drag'n'Drop
+;
+MSG_ACTIONEDITORCLASS_QUALIFIER
+_Niteleyici :
+; _Qualifier :
+;
+MSG_ACTIONEDITORCLASS_QUALNONE
+Hiçbiri
+; None
+;
+MSG_ACTIONEDITORCLASS_QUALSHIFT
+Shift
+; Shift
+;
+MSG_ACTIONEDITORCLASS_QUALALT
+Alt
+; Alt
+;
+MSG_ACTIONEDITORCLASS_QUALCONTROL
+Ctrl
+; Control
+;
+MSG_ACTIONEDITORCLASS_SORTBYPARENT
+Üst öðeye göre sýrala
+; Sort by parent
+;
+MSG_ACTIONEDITORCLASS_SORTBYPARENT_HELP
+Menü öðelerinin sýralamasýnda üst öðenin adý kullanýlýr.
+; The name of the parent element will be used to sort menu items.
+;
+MSG_ACTIONEDITORCLASS_PARENTNAME
+Üst Menü Adý
+; Parent Menu Name
+;
+MSG_ACTIONEDITORCLASS_PARENTNAME_HELP
+Üst menünün adýný belirler.
+; Specify the name of the parent menu.
+;
+MSG_ACTIONEDITORCLASS_CDTOSOURCE
+_Kaynak dizine geç
+; Change working directory to _source
+;
+MSG_ACTIONEDITORCLASS_CDTOSOURCE_HELP
+Eylem gerçekleþmeden önce kaynak dizini etkin dizin yapar.
+; Before the action take place the current dir will be changed to source drawer.
+;
+MSG_ACTIONEDITORCLASS_CDTODESTINATION
+_Hedef dizine geç
+; Change working directory to _destination
+;
+MSG_ACTIONEDITORCLASS_CDTODESTINATION_HELP
+Eylem gerçekleþmeden önce hedef dizini etkin dizin yapar.
+; Before the action take place the current dir will be changed to destination drawer.
+;
+MSG_ACTIONEDITORCLASS_DONTQUOTEARGS
+Argümanlarý _týrnak içine alma
+; Don't _quote arguments
+;
+MSG_ACTIONEDITORCLASS_DONTQUOTEARGS_HELP
+Seçildiðinde komut argümanlarýný çift týrnak içerisine almaz.
+; Don't surround arguments by a quotation mark if this switch is enabled.
+;
+MSG_ACTIONEDITORCLASS_ACTIONMULTIPLEFILES
+_Seçimi birleþtir
+; _Merge selection
+;
+MSG_ACTIONEDITORCLASS_ACTIONMULTIPLEFILES_HELP
+Seçili dosyalarý tek bir dizede birleþtirin.
+; Merge selected files in a single string.
+;
+MSG_ACTIONEDITORCLASS_OK
+_Tamam
+; _Ok
+;
+MSG_ACTIONEDITORCLASS_OK_HELP
+Mevcut yapýlanddýrma kullanýlacaktýr.
+; The current setup will be used.
+;
+MSG_ACTIONEDITORCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_ACTIONEDITORCLASS_CANCEL_HELP
+Mevcut kurulum reddedilecektir.
+; The current setup will be rejected.
+;
+MSG_ACTIONEDITORCLASS_SPECIFYCOMMANDHERE
+Komutu burada belirtin.
+; Specify command here.
+;
+; *** MimeAdjustListClass.c (mimeadjustlistclass.c)
+;
+MSG_MIMEADJUSTLISTCLASS_NAME
+Adý
+; Name
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTTYPE
+Olay Türü
+; Event Type
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTDOUBLE
+ÇiftTýklama
+; DoubleClick
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTMENU
+Menü
+; Menu
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTDRAGNDROP
+Sürükle Býrak
+; Drag'n'Drop
+;
+MSG_MIMEADJUSTLISTCLASS_QUALSHIFT
+[Shift]
+; [Shift]
+;
+MSG_MIMEADJUSTLISTCLASS_QUALALT
+[Alt]
+; [Alt]
+;
+MSG_MIMEADJUSTLISTCLASS_QUALCONTROL
+[Ctrl]
+; [Control]
+;
+MSG_MIMEADJUSTLISTCLASS_INHERITEDACTION
+[miras alýnan eylem]\033i
+; [inherited action]\033i
+;
+; *** MimeGroupClass.c (mimegroupclass.c)
+;
+MSG_MIMEGROUPCLASS_ADD
+_Ekle
+; _Add
+;
+MSG_MIMEGROUPCLASS_ADD_HELP
+Eylem listesine bir eylem ekler.
+; Adds an action to action list.
+;
+MSG_MIMEGROUPCLASS_COPY
+Kop_yala
+; Cop_y
+;
+MSG_MIMEGROUPCLASS_COPY_HELP
+Mevcut giriþi kopyalar.
+; Copies the current entry.
+;
+MSG_MIMEGROUPCLASS_EDIT
+Düz_elt
+; _Edit
+;
+MSG_MIMEGROUPCLASS_EDIT_HELP
+Mevcut aktif giriþi düzenler.
+; Edit the current active entry.
+;
+MSG_MIMEGROUPCLASS_REMOVE
+_Kaldýr
+; _Remove
+;
+MSG_MIMEGROUPCLASS_REMOVE_HELP
+Mevcut giriþi kaldýrýr.
+; Remove the current entry.
+;
+MSG_MIMEGROUPCLASS_SEARCH
+Ara
+; Search
+;
+MSG_MIMEGROUPCLASS_SEARCH_HELP
+MIME arama penceresini açar.
+; Opens the mime search context.
+;
+; *** MimeAdjustWinClass.c (mimeadjustwinclass.c)
+;
+MSG_MIMEADJUSTWINCLASS_TITLE
+Ambient · MIME Düzenleyici
+; Ambient · MIME Editor
+;
+; *** MimeAdjustGroupClass.c (mimeadjustgroupclass.c)
+;
+MSG_MIMEADJUSTGROUPCLASS_ICON_HELP
+Varsayýlan MIME türü simgesini deðiþtirmek için bu simgenin üzerine bir simge sürükleyip býrakýn.
+; Simply drag and drop an icon onto this image to replace the default mime type icon.
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMETYPE
+_Mime türü:
+; _Mimetype:
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMETYPE_HELP
+Bir dosyayý tanýmlamak için kullanýlan dosya türü.
+; Type used to identify a file.
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMESUBTYPE_HELP
+Bir dosyayý tanýmlamak için kullanýlacak alt tür.
+; Subtype used to identify a file.
+;
+MSG_MIMEADJUSTGROUPCLASS_PRIORITY
+Ö_ncelik:
+; _Priority:
+;
+MSG_MIMEADJUSTGROUPCLASS_PRIORITY_HELP
+Mime türü listesindeki önceliði belirler.
+; Specifies the priority in the mime type list.
+;
+MSG_MIMEADJUSTGROUPCLASS_DESCRIPTION
+_Açýklama:
+; _Description:
+;
+MSG_MIMEADJUSTGROUPCLASS_DESCRIPTION_HELP
+Mevcut mime türünün açýklamasý.
+; Description of the current mime type.
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONS_GROUP
+Eylemler
+; Actions
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONS_HELP
+Bu eylemler þu anda geçerli mime türü için tanýmlanmýþtýr.
+; These actions are currently defined for the current mime type.
+;
+MSG_MIMEADJUSTGROUPCLASS_ADD
+_Ekle...
+; _Add...
+;
+MSG_MIMEADJUSTGROUPCLASS_ADD_HELP
+Bir eylem ekler.
+; Adds an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_EDIT
+_Düzelt...
+; _Edit...
+;
+MSG_MIMEADJUSTGROUPCLASS_EDIT_HELP
+Bir eylemi düzenlemeye izin verir.
+; Allows to edit an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_REMOVE
+_Kaldýr
+; _Remove
+;
+MSG_MIMEADJUSTGROUPCLASS_REMOVE_HELP
+Bir eylemi kaldýrýr.
+; Removes an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_UP_HELP
+Seçilen giriþi listede yukarý taþýr.
+; Moves the selected entry up the list.
+;
+MSG_MIMEADJUSTGROUPCLASS_DOWN_HELP
+Seçili giriþi listede aþaðý taþýr.
+; Moves the selected entry down the list.
+;
+MSG_MIMEADJUSTGROUPCLASS_OK
+_Tamam
+; _Ok
+;
+MSG_MIMEADJUSTGROUPCLASS_OK_HELP
+Bu pencerede yapýlan tüm seçimler kullanýlacaktýr.
+; All selections made in this window will be used.
+;
+MSG_MIMEADJUSTGROUPCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_MIMEADJUSTGROUPCLASS_CANCEL_HELP
+Bu pencerede yapýlan tüm seçimler yoksayýlacaktýr.
+; All selections made in this window will be rejected.
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONSTOPERFORM_HELP
+Uygulanacak eylemler. Bir birincil eylem (çift týklama) veya ikincil eylem (örn. menü, sürükle-býrak) olabilir.
+; Actions to perform. It can be a primary action (doubleclick) or secondary action (eg. menu, drag'n'drop).
+;
+MSG_MIMEADJUSTGROUPCLASS_DISABLED_HELP
+Eylemler devre dýþý býrakýldý çünkü yukarýdaki mime türü dizesinde hiçbir geçerli mime türü yok.
+; Actions are disabled because there's no valid mimetype in the mimetype string above.
+;
+MSG_MIMEADJUSTGROUPCLASS_TITLE_REQ
+Ambient · MIME Türleri
+; Ambient · MIME Types
+;
+MSG_MIMEADJUSTGROUPCLASS_OK_REQ
+*TAMAM
+; *OK
+;
+MSG_MIMEADJUSTGROUPCLASS_COULDNTSAVEFILETYPEDESC
+"%s" dosya türü tanýmlayýcýsý kaydedilemedi.
+; Couldn't save "%s" filetype descriptor.
+;
+MSG_MIMEADJUSTGROUPCLASS_COULDNTSAVEDEFAULTICON
+"%s" varsayýlan simgesi kaydedilemedi.
+; Couldn't save "%s" default icon.
+;
+; *** AppletsWinClass.c (appletswinclass.c)
+;
+MSG_APPLETSWINCLASS_TITLE
+Uygulamacýklarý yönet
+; Manage applets
+;
+MSG_APPLETSWINCLASS_GROUP_WHITELIST
+Beyaz liste
+; White list
+;
+MSG_APPLETSWINCLASS_GROUP_BLACKLIST
+Kara liste
+; Black list
+;
+MSG_APPLETSWINCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_APPLETSWINCLASS_USE
+K_ullan
+; _Use
+;
+; *** Prefs_Advanced_ListClass.c (prefs_advanced_listclass.c)
+;
+MSG_PREFSADVANCEDLISTCLASS_VARIABLE
+Deðiþken
+; Variable
+;
+MSG_PREFSADVANCEDLISTCLASS_STATUS
+Durum
+; Status
+;
+MSG_PREFSADVANCEDLISTCLASS_INIT
+Ýlklendirme
+; Init
+;
+MSG_PREFSADVANCEDLISTCLASS_TYPE
+Tür
+; Type
+;
+MSG_PREFSADVANCEDLISTCLASS_VALUE
+Deðer
+; Value
+;
+MSG_PREFSADVANCEDLISTCLASS_DEFAULTVALUE
+Varsayýlan Deðer
+; Default Value
+;
+; *** Prefs_Advanced_GroupClass.c (prefs_advanced_groupclass.c)
+;
+MSG_PREFSADVANCEDGROUPCLASS_VALUE
+Deðer
+; Value
+;
+MSG_PREFSADVANCEDGROUPCLASS_RESETTODEFAULT
+Va_rsayýlana sýfýrla
+; _Reset to Default
+;
+MSG_PREFSADVANCEDGROUPCLASS_RESETTODEFAULT_HELP
+Seçilen öðenin deðerini varsayýlana sýfýrlar.
+; The value of the selected item will be reset to its default.
+;
+MSG_PREFSADVANCEDGROUPCLASS_ON
+Açýk
+; On
+;
+MSG_PREFSADVANCEDGROUPCLASS_OFF
+Kapalý
+; Off
+;
+; *** MimeListTreeClass.c (mimelisttreeclass.c)
+;
+MSG_MIMELISTTREECLASS_TYPE
+Tür
+; Type
+;
+MSG_MIMELISTTREECLASS_NAME
+Adý
+; Name
+;
+; *** SearchBarClass.c (searchbarclass.c)
+;
+MSG_SEARCHBARCLASS_SEARCH
+_Ara
+; S_earch
+;
+MSG_SEARCHBARCLASS_SEARCH_HELP
+Aranacak dizeyi girin.
+; Enter the string to search for.
+;
+MSG_SEARCHBARCLASS_CASESENSITIVE
+Büyük/küçük harf uyumu:
+; Case se_nsitive:
+;
+MSG_SEARCHBARCLASS_CASESENSITIVE_HELP
+Etkinleþtirildiðinde "foo" ve "FOO" birbirinden farklý olur.
+; If activated "foo" is different to "FOO".
+;
+MSG_SEARCHBARCLASS_PREV
+Önceki
+; Prev
+;
+MSG_SEARCHBARCLASS_NEXT
+Sonraki
+; Next
+;
+MSG_SEARCHBARCLASS_TEXTNOTFOUND
+Metin bulunamadý.
+; Text not found.
+;
+; *** PatternRenameWinClass.c (patternrenamewinclass.c)
+;
+MSG_PATTERNRENAMEWINCLASS_WINDOWTITLE
+Yeniden adlandýr
+; Rename
+;
+MSG_PATTERNRENAMEWINCLASS_OLDNAME
+\033c\033bKaynak adý veya örüntü:
+; \033c\033bSource name or pattern:
+;
+MSG_PATTERNRENAMEWINCLASS_OLDNAME_HELP
+Orjinal adý için ad veya desen.
+; Name or pattern for original name.
+;
+MSG_PATTERNRENAMEWINCLASS_NEWNAME
+\033c\033b_Hedef veya örüntü:
+; \033c\033bDesti_nation name or pattern:
+;
+MSG_PATTERNRENAMEWINCLASS_NEWNAME_HELP
+Yeni ad için ad veya örüntü.
+; Name or pattern for new name.
+;
+MSG_PATTERNRENAMEWINCLASS_RENAME
+_Yeniden adlandýr
+; _Rename
+;
+MSG_PATTERNRENAMEWINCLASS_RENAME_HELP
+Bu penceredeki metin alanýnda belirlenen ad yeni ad olarak kullanýlacaktýr.
+; The name specified within the text field in this window will be used as new name.
+;
+MSG_PATTERNRENAMEWINCLASS_SKIP
+_Atla
+; _Skip
+;
+MSG_PATTERNRENAMEWINCLASS_SKIP_HELP
+Mevcut dosyayý atla ve sýradaki dosya ile devam et.
+; Skip the current file and continue with the next file.
+;
+MSG_PATTERNRENAMEWINCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_PATTERNRENAMEWINCLASS_CANCEL_HELP
+Yeniden adlandýrma iþlemini iptal eder. Pencere kapatýlacaktýr.
+; Aborts the rename operation. The window will be closed.
+;
+; *** Print.c (print.c)
+;
+MSG_PRINT_REQUESTERTITLE
+Yazdýr
+; Print
+;
+MSG_PRINT_OK
+_TAMAM
+; _OK
+;
+MSG_PRINT_COULDNOTFINDPRINTER
+Yazýcý bulunamadý.
+; Could not find printer.
+;
+; BookMarkListClass.c (bootmarklistclass.c)
+;
+MSG_BOOKMARK_NAME_LISTTITLE
+Ad
+; Name
+;
+MSG_BOOKMARK_LOCATION_LISTTITLE
+Konum
+; Location
+;
+MSG_BOOKMARK_UNNAMED
+Adsýz
+; Unnamed
+;
+; PrefsWin_BookmarksClass.c (prefswin_bookmarksclass.c)
+;
+MSG_PREFSWIN_BOOKMARKS_GROUP
+Yer imleri
+; Bookmarks
+;
+MSG_PREFSWIN_BOOKMARKS_HELP
+Tanýmlý yer imlerinin listesi.
+; List of the currently defined bookmarks.
+;
+MSG_PREFSWIN_BOOKMARKS_ADD
+_Ekle
+; _Add
+;
+MSG_PREFSWIN_BOOKMARKS_ADD_HELP
+Listeye yeni bir yer imi ekler.
+; Adds a new bookmark to the list.
+;
+MSG_PREFSWIN_BOOKMARKS_REMOVE
+Kaldý_r
+; _Remove
+;
+MSG_PREFSWIN_BOOKMARKS_REMOVE_HELP
+Etkin olan yer imi'ni listeden kaldýrýr.
+; The active bootmark will be removed from list.
+;
+MSG_PREFSWIN_BOOKMARKS_LOCATION
+K_onum
+; _Location
+;
+MSG_PREFSWIN_BOOKMARKS_LOCATION_HELP
+Yer iminin yönlendireceði konumu bu yol belirler.
+; This path specifies the location the bookmark is leading to.
+;
+MSG_PREFSWIN_BOOKMARKS_NAME
+_Ad
+; _Name
+;
+MSG_PREFSWIN_BOOKMARKS_NAME_HELP
+Buraya girilen ad, baðlam menülerinde yer imini tanýlamak için kullanýlýr.
+; The name entered here is used in context menus to identify the bootmark.
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAY_GROUP
+Görüntüleme Seçenekleri
+; Display Options
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS
+_Görüntüleme kipi:
+; _Display as:
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_HELP
+Yer imi listelerinde yalnýzca belirlenen bilgiler görüntülenir.
+; Only the specified information will be shown in bookmark lists.
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_NAMESANDLOCATIONS
+Ad ve Konum
+; Name & Location
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_NAMES
+Ad
+; Name
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_LOCATIONS
+Konum
+; Location
+;
+; Bookmarks.c (bookmarks.c)
+;
+MSG_BOOKMARKS_MENUTITLE
+Yer imi
+; Bookmark
+;
+MSG_BOOKMARKS_ADD
+Yer imi Ekle...
+; Add Bookmark...
+;
+MSG_BOOKMARKS_ADD_TEMPORARY
+Geçici Yer imi Ekle...
+; Add Temporary Bookmark...
+;
+; AddBookmarkWinClass.c (addbookmarkwinclass.c)
+;
+MSG_ADDBOOKMARKWINCLASS_WINDOWTITLE
+Yer imi
+; Bookmark
+;
+MSG_ADDBOOKMARKWINCLASS_ENTERBOOKMARKNAME
+\033c\033bYer imi adýný girin
+; \033c\033bEnter bookmark name
+;
+MSG_ADDBOOKMARKWINCLASS_OK
+_Tamam
+; _Ok
+;
+MSG_ADDBOOKMARKWINCLASS_OK_HELP
+Yer imi listesine bu yer imi eklenecek.
+; Bookmark will be added to bookmark list.
+;
+MSG_ADDBOOKMARKWINCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_ADDBOOKMARKWINCLASS_CANCEL_HELP
+Yer imi oluþturma iptal edilecek.
+; The bookmark creation will be aborted.
+;
+; SelectWinClass.c (selectwinclass.c)
+;
+MSG_SELECTWINCLASS_WINDOWTITLE
+Desen Seçimi
+; Pattern Selection
+;
+MSG_SELECTWINCLASS_ENTERSELECTIONPATTERN
+\033cDosya seçme örüntüsü girin:
+; \033cEnter file selection pattern:
+;
+MSG_SELECTWINCLASS_OK
+_Tamam
+; _Ok
+;
+MSG_SELECTWINCLASS_OK_HELP
+Örüntüye uyan dosyalar seçilir.
+; Files matching the pattern will be selected.
+;
+MSG_SELECTWINCLASS_CANCEL
+_Vazgeç
+; _Cancel
+;
+MSG_SELECTWINCLASS_CANCEL_HELP
+Seçimden hiçbir eylem gerçekleþtirmeden vazgeçer.
+; Abort the selection without any action.
+;
+; DeleteDir.c (deletedir.c)
+;
+MSG_DELETEDIR_TITLE
+Ambient · Dizin sil
+; Ambient · Delete directory
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGFILE
+'%s' dosyasý silinemedi.\nDOS hatasý: %S (#%N).
+; Couldn't delete file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGDIRECTORY
+'%s' dizini silinemedi.\nDOS hatasý: %S (#%N).
+; Couldn't delete directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGDIRECTORYICON
+'%s' dizin simgesi silinemedi.\nDOS hatasý: %S (#%N).
+; Couldn't delete icon of directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORUNABLETOSETPROTECTON
+'%s' için koruma modu ayarlanamadý.\nDOS hatasý: %S (#%N).
+; Couldn't set the protection mode of '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_SKIPSKIPALWAYSRETRYABORT
+_Atla|Her zaman Atla|*_Yeniden Dene|_Vazgeç
+; _Skip|Skip Always|*_Retry|_Abort
+;
+MSG_DELETEDIR_RETRYCANCEL
+*_Yeniden Dene|_Vazgeç
+; *_Retry|_Cancel
+;
+MSG_DELETEDIR_RETRYSKIPICONCANCEL
+*_Yeniden Dene|_Simge'yi Atla|_Vazgeç
+; *_Retry|_Skip Icon|_Cancel
+;
+; DeleteFile.c (deletefile.c)
+;
+MSG_DELETEFILE_TITLE
+Ambient · Dosya sil
+; Ambient · Delete file
+;
+MSG_DELETEFILE_ERRORWHILEDELETINGFILE
+'%s' dosyasý silinemedi.\nDOS hatasý: %S (#%N).
+; Couldn't delete file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEFILE_ERRORWHILEDELETINGFILEICON
+'%s' dosya simgesi silinemedi.\nDOS hatasý: %S (#%N).
+; Couldn't delete icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEFILE_RETRYCANCEL
+*Tek_rar Dene|_Vazgeç
+; *_Retry|_Cancel
+;
+MSG_DELETEFILE_RETRYSKIPICONCANCEL
+*Tek_rar Dene|_Simge'yi Atla|_Vazgeç
+; *_Retry|_Skip Icon|_Cancel
+;
+; trashcan.c
+;
+MSG_TRASHFILE_TITLE
+Ambient · Çöp dosyasý
+; Ambient · Trash file
+;
+MSG_TRASHFILE_ERRORWHILEDELETINGFILE
+'%s' dosyasý çöpe atýlamadý.\nDOS hatasý: %S (#%N).
+; Couldn't trash file '%s'.\nDOS error: %S (#%N).
+;
+MSG_TRASHFILE_ERRORWHILEDELETINGFILEICON
+'%s' dosya simgesi çöpe atýlamadý.\nDOS hatasý: %S (#%N).
+; Couldn't trash icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_TRASHFILE_RETRYCANCEL
+*Tek_rar Dene|_Vazgeç
+; *_Retry|_Cancel
+;
+MSG_TRASHFILE_RETRYSKIPICONCANCEL
+*Tek_rar Dene|_Simge'yi Atla|_Vazgeç
+; *_Retry|_Skip Icon|_Cancel
+;
+MSG_RESTOREFILE_TITLE
+Ambient · Dosya kurtarma
+; Ambient · Restore file
+;
+MSG_RESTOREFILE_ERRORWHILEDELETINGFILE
+'%s' dosyasý çöpten kurtarýlamadý.\nDOS hatasý: %S (#%N).
+; Couldn't restore trashed file '%s'.\nDOS error: %S (#%N).
+;
+MSG_RESTOREFILE_ERRORWHILEDELETINGFILEICON
+'%s' dosya simgesi çöpten kurtarýlamadý.\nDOS hatasý: %S (#%N).
+; Couldn't restore trashed icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_RESTOREFILE_RETRYCANCEL
+*Tek_rar Dene|_Vazgeç
+; *_Retry|_Cancel
+;
+MSG_RESTOREFILE_RETRYSKIPICONCANCEL
+*Tek_rar Dene|_Simge'yi Atla|_Vazgeç
+; *_Retry|_Skip Icon|_Cancel
+;
+;
+; *** PanelWinClass.c (panelwinclass.c)
+;
+MSG_PANELWIN_NAME_LOOK
+Ad ve Görünüm
+; Name & Look
+;
+MSG_PANELWIN_BEHAVIOUR
+Davranýþ
+; Behaviour
+;
+MSG_PANELWIN_NAME
+Ad:
+; Name:
+;
+MSG_PANELWIN_NAME_HELP
+Tercih penceresindeki ve diskteki ad.
+; Name for panel in prefswin and on disk.
+;
+MSG_PANELWIN_BACKGROUND
+Art Alan:
+; Background:
+;
+MSG_PANELWIN_BACKGROUND_HELP
+Panel penceresi için art alan.
+; Background for panelwindow.
+;
+MSG_PANELWIN_BACKMODE_COLOR
+Renk
+; Color
+;
+MSG_PANELWIN_BACKMODE_IMAGE
+Resim
+; Image
+;
+MSG_PANELWIN_ALPHA
+Alpha:
+; Alpha:
+;
+MSG_PANELWIN_ALPHA_HELP
+Panel için genel alpha.
+; Global alpha for panel.
+;
+MSG_PANELWIN_DEPTHS_NORMAL
+Normal
+; Normal
+;
+MSG_PANELWIN_DEPTHS_BACK
+Her Zaman Arkada
+; Always to Back
+;
+MSG_PANELWIN_DEPTHS_FRONT
+Her Zaman Önde
+; Always to Front
+;
+MSG_PANELWIN_PLACEMENTH_NONE
+Hiçbiri
+; None
+;
+MSG_PANELWIN_PLACEMENTH_BEGINNING
+Baþta
+; Beginning
+;
+MSG_PANELWIN_PLACEMENTH_END
+Sonda
+; End
+;
+MSG_PANELWIN_PLACEMENTH_BOTH
+Birlikte
+; Both
+;
+MSG_PANELWIN_ORIENTATION
+_Yönelim:
+; _Orientation:
+;
+MSG_PANELWIN_ORIENTATION_HELP
+Panelin yönünü deðiþtirir.
+; Changes the orientation of the panel.
+;
+MSG_PANELWIN_TITLES_VERTICAL
+Dikey
+; Vertical
+;
+MSG_PANELWIN_TITLES_HORIZONTAL
+Yatay
+; Horizontal
+;
+MSG_PANELWIN_POSITIONING
+K_onumlandýrma:
+; _Positioning:
+;
+MSG_PANELWIN_POSITIONING_HELP
+Ekran kenarlarýnýn bir mýknatýs gibi davranmasýný saðlar.
+; Makes the screen borders act as a kind of magnet.
+;
+MSG_PANELWIN_MODES_FLOATING
+Serbest
+; Floating
+;
+MSG_PANELWIN_MODES_ATTACHED
+Kenarlara Tutturulmuþ
+; Attached to Borders
+;
+MSG_PANELWIN_MODES_FIXED
+Sabit konum
+; Fixed to position
+;
+MSG_PANELWIN_SIZE
+_Boyut:
+; S_ize:
+;
+MSG_PANELWIN_SIZE_HELP
+Panelin boyutunu deðiþtirir.
+; Changes the size of the panel.
+;
+MSG_PANELWIN_DEPTH_ARRANGEMENT
+_Derinlik düzenlemesi:
+; _Depth arrangement:
+;
+MSG_PANELWIN_DEPTH_ARRANGEMENT_HELP
+Derinlik deðiþikliði yapýldýðýnda panelin diðer pencerelerle nasýl geçineceðini belirler.
+; Tells how a panel should behave regarding depth arrangement with other windows.
+;
+MSG_PANELWIN_DRAG_GADGET
+_Sürükleme çubuðu:
+; Drag _gadget:
+;
+MSG_PANELWIN_DRAG_GADGET_HELP
+Araçlarýn paneldeki konum ve sayýsýný sürükleyerek deðiþtirebilmenize izin verir.
+; Changes the place and number of dragging gadgets, which allow to drag the panel around.
+;
+MSG_PANELWIN_ALLOW_ZIPPING
+Katlamaya Ý_zin ver
+; Allow _zipping
+;
+MSG_PANELWIN_ALLOW_ZIPPING_HELP
+Sürükleme araçlarýndan birine týklandýðýnda panelin en küçük boyutuna küçülmesine izin verir.
+; Allows to reduce the panel to its minimal size by clicking on a drag gadget.
+;
+MSG_PANELWIN_AUTO_ZIPPING
+Otom_atik katla
+; _Autozipping
+;
+MSG_PANELWIN_AUTO_ZIPPING_HELP
+Fare panel üzerinden ayrýldýðýnda panel katlanýr.
+; Zip panel when mouse enters and leaves panel.
+;
+MSG_PANELWIN_HIDE_DRAGBAR
+Sürükleme çubuðunu gizle
+; Hide Dragbar
+;
+MSG_PANELWIN_HIDE_DRAGBAR_HELP
+Sürükleme çubuðuklarýný yalnýzca fare üzerindeyken görüntüler.
+; Only show dragbar(s) when under mousepointer.
+;
+; *** PanelBaseButtonClass.c (panelbasebuttonclass.c)
+;
+MSG_PANELBASEBUTTON_ICON
+Simge:
+; Icon:
+;
+MSG_PANELBASEBUTTON_ICON_HELP
+Simge üst panelde görüntülenir.
+; Icon displayed in parent panel.
+;
+MSG_PANELBASEBUTTON_ICON_DEFAULT
+Varsayýlan
+; Default
+;
+MSG_PANELBASEBUTTON_ICON_CUSTOM
+Özel
+; Custom
+;
+; (unused???)
+MSG_PANELBASEBUTTON_ICON_FILE
+Dosya
+; File
+;
+; *** PanelSubWinClass.c (panelsubwinclass.c)
+;
+MSG_PANELSUBWIN_BUTTON_FRAME
+Düðme
+; Button
+;
+MSG_PANELSUBWIN_PANEL_FRAME
+Panel
+; Panel
+;
+MSG_PANELSUBWIN_BACKGROUND
+Art Alan:
+; Background:
+;
+MSG_PANELSUBWIN_BACKGROUND_HELP
+Panel için art alan.
+; Background for panel.
+;
+MSG_PANELSUBWIN_ALPHA
+Alpha
+; Alpha
+;
+MSG_PANELSUBWIN_ALPHA_HELP
+Alt panel için genel alfa.
+; Global alpha for sub panel.
+;
+MSG_PANELSUBWIN_BACKMODE_COLOR
+Renk
+; Color
+;
+MSG_PANELSUBWIN_BACKMODE_IMAGE
+Resim
+; Image
+;
+MSG_PANELSUBWIN_BACKMODE_CLONE
+Üst Öðeyi Çoðalt
+; Clone Parent
+;
+; *** PanelDirPanelButtonClass.c (panelsubwinclass.c)
+;
+MSG_PANELDIRPANELBUTTON_DIRECTORY
+Dizin:
+; Directory:
+;
+MSG_PANELDIRPANELBUTTON_DIRECTORY_HELP
+Alt panelde gösterilecek dizin.
+; Directory to be shown in a sub panel.
+;
+MSG_PANELDIRPANELBUTTON_SHORTHELP
+Dizin
+; Directory
+;
+; *** PrefsWinPanelClass.c (prefswin_panelclass.c)
+;
+MSG_PREFSWIN_PANEL_PANELS
+Paneller
+; Panels
+;
+MSG_PREFSWIN_PANEL_GLOBAL
+Genel
+; Global
+;
+MSG_PREFSWIN_PANEL_NEW
+Yeni Panel
+; New Panel
+;
+MSG_PREFSWIN_PANEL_NEW_HELP
+Yeni panel oluþturur.
+; Creates new panel.
+;
+MSG_PREFSWIN_PANEL_DELETE
+Sil
+; Delete
+;
+MSG_PREFSWIN_PANEL_DELETE_HELP
+Panel veya panel öðesini sil.
+; Delete panel or panelitem.
+;
+MSG_PREFSWIN_PANEL_LIST_HELP
+Liste aðacýna nesne sürüklemeye izin verir.
+; Drag object into listtree.
+;
+MSG_PREFSWIN_PANEL_RESCAN
+Yeniden tara
+; Rescan
+;
+MSG_PREFSWIN_PANEL_RESCAN_HELP
+Eklenen sýnýflar için yeniden tarar ve sýnýf listesini günceller.
+; Rescan for added classes and update the class list.
+;
+MSG_PREFSWIN_PANEL_ZIPSPEED
+Katlanma hýzý:
+; Zipping speed:
+;
+MSG_PREFSWIN_PANEL_ZIPSPEED_HELP
+Panellerin katlanma efekti animasyonun hýzýný ayarlar.
+; Sets the animation speed of the panels' zipping effect.
+;
+MSG_PREFSWIN_PANEL_LAYOUT
+Düzen
+; Layout
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE
+Otomatik Kaydet
+; Autosave
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DROP
+Simge panele býrakýldýðýnda
+; Icon dropped into window
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DROP_HELP
+Simge panele býrakýldýðýnda panel ayarlarýný kaydeder.
+; Save the panel when icon is added by dropping it onto panel.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DELETE
+Simge silindiðinde
+; Icon deleted
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DELETE_HELP
+Simge baðlam menüsüyle silindiðinde panel ayarlarýný kaydeder.
+; Save the panel when icon is deleted from contextmenu.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_MOVE
+Simge panel içinde taþýndýðýnda
+; Icon moved inside window
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_MOVE_HELP
+Simge panel içinde taþýndýðýnda panel ayarlarýný kaydeder.
+; Save the panel when icon is moved.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_WINDOWPOS
+Panel ekranda taþýndýðýnda
+; Panel moved on screen
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_WINDOWPOS_HELP
+Panel yeni bir konuma taþýndýðýnda panel ayarlarýný kaydeder.
+; Save the panel when panel is dragged to a new position.
+;
+MSG_PREFSWIN_PANEL_EFFECTS
+Simge Efekti
+; Icon effects
+;
+MSG_PREFSWIN_PANEL_HIGHLIGHT
+Vurgulama:
+; Highlight:
+;
+MSG_PREFSWIN_PANEL_HIGHLIGHT_HELP
+Fare üzerine geldiðinde simge üzerindeki efekt.
+; Effect on icon when mouse is hovering over it.
+;
+MSG_PREFSWIN_PANEL_DRAGDROP_EFFECT
+Sürükle-Býrak:
+; Drag&Drop:
+;
+MSG_PREFSWIN_PANEL_DRAGDROP_EFFECT_HELP
+Bir nesne üzerine sürüklendiðinde simge üzerindeki efekt.
+; Effect on icon when object is dragged over it.
+;
+MSG_PREFSWIN_PANEL_SELECTED_EFFECT
+Seçilim:
+; Selected:
+;
+MSG_PREFSWIN_PANEL_SELECTED_EFFECT_HELP
+Nesne seçildiðinde simge üzerindeki efekt.
+; Effect on icon when object is selected.
+;
+MSG_PREFSWIN_PANEL_EFFECT_NONE
+Hiçbiri
+; None
+;
+MSG_PREFSWIN_PANEL_EFFECT_CLONE_ICONVIEW
+Simge görünümünden kopyala
+; Clone from iconview
+;
+MSG_PREFSWIN_PANEL_EFFECT_LASSO
+Kement
+; Lasso
+;
+MSG_PREFSWIN_PANEL_EFFECT_BRIGHTEN
+Aydýnlat
+; Brighten
+;
+MSG_PREFSWIN_PANEL_EFFECT_DARKEN
+Karart
+; Darken
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT
+Renklendir
+; Tint
+;
+MSG_PREFSWIN_PANEL_EFFECT_BLUR
+Bulanýklaþtýr
+; Blur
+;
+MSG_PREFSWIN_PANEL_EFFECT_GREY
+Gri
+; Grey
+;
+MSG_PREFSWIN_PANEL_EFFECT_NEGATIVE
+Negatif
+; Negative
+;
+MSG_PREFSWIN_PANEL_EFFECT_NEGATIVE_FADE
+Negatif Soldur
+; Negative Fade
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_FADE
+Soldur
+; Tint Fade
+;
+MSG_PREFSWIN_PANEL_EFFECT_DELTA
+Delta
+; Delta
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_REQ
+Renklendirme efekti için renk seç.
+; Select a color for tint effect.
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_FADE_REQ
+Soldurma efekti için renk seç.
+; Select a color for tintfade effect.
+;
+MSG_PREFSWIN_PANEL_FORCE_GRID
+Simgeleri bir kare ýzgaraya hizala.
+; Force icons into square grid.
+;
+MSG_PREFSWIN_PANEL_FORCE_GRID_HELP
+Simge tabanlý panel nesneleri, kullandýklarý alaný simgenin en boy oranýna uyarlamak yerine her zaman panel boyutunun geniþlik ve yüksekliðini kullanýr.
+; Icon based panel objects will always use space where width and height are the panelsize instead of adapting one to the icon's aspect ratio.
+;
+MSG_PREFSWIN_PANEL_CLASS_NAME
+\033bAdý:
+; \033bName:
+;
+MSG_PREFSWIN_PANEL_CLASS_NAME_HELP
+Seçili panel öðesinin adý.
+; Name of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_VERSION
+\33bSürüm:
+; \033bVersion:
+;
+MSG_PREFSWIN_PANEL_CLASS_VERSION_HELP
+Seçili panel öðesinin sürümü.
+; Version of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_AUTHOR
+\33bYazar:
+; \033bAuthor:
+;
+MSG_PREFSWIN_PANEL_CLASS_AUTHOR_HELP
+Seçilen panel öðesinin yazarý.
+; Author of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_DESCGROUPTITLE
+Açýklama
+; Description
+;
+MSG_PREFSWIN_PANEL_CLASS_DESCGROUPTITLE_HELP
+Seçili panel öðesinin açýklamasý.
+; Description of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_NOPREFSAVAILABLE
+Kullanýlabilir tercih yok.
+; No preferences available.
+;
+; PanelSliderSpeedClass.c (Panelsliderspeedclass.c)
+;
+MSG_PREFSWIN_PANEL_SPEED_SLOW
+Yavaþ
+; Slow
+;
+MSG_PREFSWIN_PANEL_SPEED_MEDIUM
+Normal
+; Medium
+;
+MSG_PREFSWIN_PANEL_SPEED_FAST
+Hýzlý
+; Fast
+;
+MSG_PREFSWIN_PANEL_SPEED_INSTANT
+Anýnda
+; Instant
+;
+; Information requesters
+;
+MSG_PROGRAM_NOT_STARTED_REQ
+%s\nProgramý baþlatýlamadý.
+; Couldn't start program\n%s.
+;
+MSG_PROJECT_NOT_STARTED_REQ
+%s projesi baþlatýlamadý.\nAraç: %s.
+; Couldn't start project %s.\nTool: %s.
+;
+MSG_WBSTARTUP_PATH_ERROR_REQ
+WBStartup yolu ayarlý deðil. Lütfen Ayarlar/Ambient ayarlarý.../Çeþitli menüsünden ayarlayýn.
+; WBStartup path not set, please configure it\nfrom the menu Settings/Ambient settings.../Miscellaneous.
+;
+MSG_REQUESTER_OK_GAD
+*TAMAM
+; *OK
+;
+MSG_AMBIENT_REQ
+Ambient
+; Ambient
+;
+MSG_WBSTARTUP_REQ
+Ambient WBStartup
+; Ambient WBStartup
+;
+MSG_TOOLBAR_CLASS_VIEWMODE_ICONS_HELP
+Simge görünüm moduna geçer.
+; Switch to Icons viewmode
+;
+MSG_TOOLBAR_CLASS_VIEWMODE_LIST_HELP
+Liste görünüm moduna geçer. Yakýnlaþmak için fare tekerleðini kullanýn!
+; Switch to List viewmode. Use the mouse wheel to zoom!
+;
+MSG_IMAGEVIEW_CLASS_HOTKEYS_HELP
+\033u\033b\033cMevcut Kýsayollar:\033n\033l\n\n\033bPRTSCREEN\033n: Görüntüyü yazdýrýr\n\033bÝmleç Sola/Saða/Yukarý/Aþaðý\033n: Görüntüyü kaydýrýr, ctrl/shift/alt tuþlarýný deneyin (yalnýzca "Normal" modda!)\n\
+\033bBaþ/Son\033n: Görüntünün baþýna/sonuna kaydýrýr(yalnýzca "Normal" modda!)\n\033bTeker Yukarý/Aþaðý\033n: Yukarý aþaðý birkaç piksel kaydýrýr (yalnýzca "Normal" modda!)\n\033bSayfa Yukarý/Aþaðý\033n: \
+Önceki/sonraki görüntüyü gösterir\n\033bl/r\033n: Görüntüyü sola/saða döndürür\n\nSol veya orta fare düðmesiyle görüntüyü sürükleyebilirsiniz (yalnýzca "Normal" modda!)
+; \033c\033u\033bAvailable Controls:\033n\n\
+; \033c(Movements only available in "normal" mode!)\033n\n\n\
+; \033l\033bPRTSCREEN:\033n Print the image\n\
+; \033l\033bCTRL/SHIFT/ALT + Cursor keys:\033n Scroll the image\n\
+; \033l\033bHome/End:\033n Scroll to the top/bottom of the image\n\
+; \033l\033bWheel Up/Down:\033n Scroll some pixels up/down\n\
+; \033l\033bPage Up/Down:\033n Show the prev/next image\n\
+; \033l\033bL/R:\033n Rotate the image to the left/right\n\n\
+; \033lYou can drag the image around using the left or middle mousebutton.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR
+_Renk:
+; Colo_r:
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR_HELP
+Bu renk durum çubuðu metninin görünümü için kullanýlýr.
+; This color is used to display the status bar text.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR_WINTITLE
+Durum çubuðu metin rengi
+; Status bar text color
+;
+; MoveList.c (movelist.c)
+;
+MSG_MOVELIST_TITLE
+Ambient · Kopyala
+; Ambient · Copy
+;
+MSG_MOVELIST_ERRORWHILEMOVING
+'%s' kopyalanama hatasý
+; Error while copying '%s'
+;
+MSG_MOVELIST_BUTS_RETRYSKIPSKIPALLCANCEL
+*Tekra_r Dene|Atla|Tümünü Atla|Vazgeç
+; *_Retry|Skip|Skip all|Cancel
+;
+; FastCopy.c (fastcopy.c)
+;
+MSG_FASTCOPY_BUTS_OK
+*_Tamam
+; *_Ok
+;
+MSG_FASTCOPY_BUTS_DELETEKEEP
+*_Sil|Tut
+; *_Delete|Keep
+;
+MSG_FASTCOPY_DESTISDIR
+Hedef '%s' bir dizindir.
+; Destination '%s' is a directory.
+;
+MSG_FASTCOPY_FILECANTBEDELETEDDOSERROR
+'%s' dosyasý silinemedi.\nDOS hatasý: %S (#%N).
+; File '%s' can't be deleted.\nDOS error: %S (#%N).
+;
+MSG_FASTCOPY_FILEINCOMPLETE
+'%s' dosyasý tamamlanmadý.
+; File '%s' is not complete.
+;
+MSG_FASTCOPY_FILEINCOMPLETEDOSERROR
+'%s' dosyasý tamamlanmadý.\nDOS hatasý: %S (#%N).
+; File '%s' is not complete.\nDOS error: %S (#%N).
+;
+; MakeLink.c (makelink.c)
+;
+MSG_MAKELINK_TITLE
+Ambient · Kýsayol Baðlantýsý
+; Ambient · Makelink
+;
+MSG_MAKELINK_BUTS_RETRYCANCEL
+*Tekra_r Dene|Vazgeç
+; *_Retry|Cancel
+;
+MSG_MAKELINK_COULDNTCREATELINKDOSERROR
+'%s' kýsayol baðlantýsý oluþturulamadý.\nDOS hatasý: %S (#%N).
+; Couldn't create link '%s'.\nDOS error: %S (#%N).
+;
+MSG_CMENU_PANELOPENPARENT
+Üst Dizini Aç
+; Open Parent
+;
+MSG_PREFSWIN_BACKGROUND_TRANSITION
+Efektleri etkinleþtir
+; Enable effects
+;
+MSG_PREFSWIN_BACKGROUND_TRANSITION_HELP
+Geçiþ efektlerini etkinleþtir
+; Enable transition effects
+;

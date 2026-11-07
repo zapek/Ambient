@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: appclass.c,v 1.139 2026/04/25 23:05:00 jacadcaps Exp $
+ * $Id: appclass.c,v 1.139.2.2 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -37,6 +37,8 @@
 #include <proto/intuition.h>
 #include <proto/wb.h>
 #include <proto/graphics.h>
+#include <cybergraphx/cybergraphics.h>
+#include <proto/cybergraphics.h>
 #include <proto/layers.h>
 #include <proto/dos.h>
 #include <proto/btree.h>
@@ -79,6 +81,7 @@
 #include "playsound.h"
 #include "gfx_bitmap.h"
 #include "gfx_blit.h"
+#include "gfx_alpha.h"
 #include "datatypes.h"
 #include "multimedia.h"
 #include "command.h"
@@ -191,8 +194,12 @@ struct Data {
 
 	struct MUI_InputHandlerNode transtimer;
 	UBYTE bg_transition_active;
-	UBYTE mixlevel;
+	UBYTE trans_level[AMBIENT_MAX_EXTRA_SCREENS + 1]; /* mix level last rendered */
+	ULONG trans_start[AMBIENT_MAX_EXTRA_SCREENS + 1]; /* timedm() when the transition started */
 };
+
+static void free_root_background(struct Data *data, ULONG sid);
+static void reload_root_background(APTR obj, struct Data *data, ULONG sid);
 
 ULONG xget(Object *object, ULONG attr)
 {
@@ -326,7 +333,7 @@ DEFNEW
 	data->delay_ihnode.ihn_Method = MM_Application_CheckDelayedDialog;
 
 	data->transtimer.ihn_Object = obj;
-	data->transtimer.ihn_Millis = 50;
+	data->transtimer.ihn_Millis = BG_TRANSITION_INTERVAL;
 	data->transtimer.ihn_Flags = MUIIHNF_TIMER;
 	data->transtimer.ihn_Method = MM_Application_UpdateTransitionEffect;
 
@@ -357,6 +364,12 @@ DEFDISP
 	if(data->cachecleanup_inputhandler_added)
 	{
 		DoMethod(obj, MUIM_Application_RemInputHandler, &data->cachecleanup_ihnode);
+	}
+
+	if (data->bg_transition_active)
+	{
+		data->bg_transition_active = 0;
+		DoMethod(obj, MUIM_Application_RemInputHandler, &data->transtimer);
 	}
 
 	/*
@@ -573,6 +586,7 @@ DEFSET
 	FORTAG(INITTAGS)
 	{
 		case MUIA_Application_Iconified:
+			BGLOG("Application: Iconified %lu (wasiconified %lu)\n", tag->ti_Data, data->wasiconified);
 			if (tag->ti_Data)
 			{
 				/*
@@ -594,6 +608,12 @@ DEFSET
 						ULONG screenId = (id - MV_Window_ID_RootExtra) + 1;
 						struct Screen *woScr = screen_lock_by_id(screenId);
 						Object *wo = (APTR)DoMethod(obj, MM_Application_FindWindowByID, id);
+
+						if (!woScr)
+						{
+							// its background was made for a screen that is gone
+							free_root_background(data, screenId);
+						}
 
 						if (wo && !woScr)
 						{
@@ -676,6 +696,15 @@ DEFSMETHOD(Application_ReopenExtraRootWindows)
 			snprintf(pubscreenName, sizeof(pubscreenName), "Workbench.%ld", screenId);
 			Object *ewo = (APTR)DoMethod(obj, MM_Application_CreateWindow, MV_Application_CreateWindow_Rootview_Extra, mimeuri_duplicate(xget(rootWindow, MA_Window_MIMEctx)), NULL, (IPTR)pubscreenName);
 			set(ewo, MUIA_Window_Open, TRUE);
+
+			/*
+			 * Anything we still hold for this screen id was made for the
+			 * previous screen (possibly another depth), and a background
+			 * loaded meanwhile had no window to go to. Load it again for
+			 * this screen only.
+			 */
+			if (ewo)
+				reload_root_background(obj, data, screenId);
 		}
 
 		screen_unlock(woScr);
@@ -4747,7 +4776,7 @@ LONG application_dorexx( Class *cl, Object *obj, struct MP_Application_DoRexx *m
 										struct dragdropnode *ddn, *nextddn;
 										LONG success;
 
-										/* ml is freed by tr_movefile, unless do_action fails */
+										/* ml is freed by tr_movelist, unless do_action fails */
 										NEWLIST(ml);
 
 										if(arg->from && *arg->from)
@@ -4832,6 +4861,7 @@ LONG application_dorexx( Class *cl, Object *obj, struct MP_Application_DoRexx *m
 												TT_File_Move_NoIcon, noicon,
 												TT_File_Move_Rename, rename,
 											TAG_DONE);
+											/* Sync action always free the ml list */
 										}
 										else
 										{
@@ -4843,15 +4873,16 @@ LONG application_dorexx( Class *cl, Object *obj, struct MP_Application_DoRexx *m
 												TT_File_Move_NoIcon, noicon,
 												TT_File_Move_Rename, rename,
 											TAG_DONE);
-										}
 
-										if (!success)
-										{
-											ITERATELISTSAFE(ddn, nextddn, ml)
+											/* If async call failed, we must free the ml manually */
+											if( !success )
 											{
-												free(ddn);
+												ITERATELISTSAFE(ddn, nextddn, ml)
+												{
+													free(ddn);
+												}
+												free(ml);
 											}
-											free(ml);
 										}
 									}
 
@@ -6279,31 +6310,15 @@ STATIC APTR CenterBackgroundImage(struct Screen *scr, LONG pen, APTR dtp_root)
 		if (newbm)
 		{
 			APTR bm;
-			ULONG compositing = FALSE;
 
 			if(scr)
 			{
 				ASSERT(dtp_root);
 
-				int reqvmem = getprefslong(DSI_BACKGROUND_TRANSITION);
-
-				ULONG memory = 0;
-				Object *monitor = NULL;
-				GetAttr(SA_MonitorObject, (Object *)scr, (ULONG*)&monitor);
-				GetAttr(MA_MemorySize, monitor, &memory);
-				GetAttr(SA_CompositingLayers,(Object *)scr,&compositing);
-
-				if (memory <= MINIMUM_TRANSITIONS_VMEM)
-					reqvmem = FALSE;
-
-				// On systems with lots of vmem, allow the bitmap to vmem in this case to allow for accelerated transitions 
-				if (memory > MINIMUM_TRANSITIONS_VMEM)
-					compositing = FALSE;
-				
 				/*
 				 * That one needs some post processing now.
 				 */
-				if ( (bm = gfx_bitmap_create(screen_width, screen_height, BITMAPDEPTH_Clone, BITMAPTAG_VMem, reqvmem ? TRUE : compositing ? FALSE : TRUE, BITMAPTAG_ScreenFriend, scr, TAG_DONE)) )
+				if ( (bm = gfx_bitmap_create(screen_width, screen_height, BITMAPDEPTH_Clone, BITMAPTAG_VMem, background_use_vmem(scr), BITMAPTAG_ScreenFriend, scr, TAG_DONE)) )
 				{
 					ULONG src_x, src_y;
 					ULONG dst_x, dst_y;
@@ -6358,6 +6373,7 @@ STATIC APTR CenterBackgroundImage(struct Screen *scr, LONG pen, APTR dtp_root)
 						BLITTAG_DstY, dst_y,
 					TAG_DONE);
 
+					gfx_bitmap_sync(bm);
 					picture_set_bitmap(dtp_root, bm);
 				}
 				else
@@ -6387,23 +6403,231 @@ static void remove_transition_effect(struct Data *data)
 	}
 }
 
+static ULONG picture_pixfmt(APTR dtp)
+{
+	return GetCyberMapAttr(gfx_bitmap_bm(picture_getattr(dtp, PICTURE_BITMAP)), CYBRMATTR_PIXFMT);
+}
+
+/*
+ * A transition is only done between bitmaps in the screen's own pixel
+ * format. Anything else (eg. the old wallpaper is from before a screenmode
+ * change) needs a format conversion, which is way too slow for a blend.
+ */
+static BOOL transition_format_ok(APTR dtp, struct Screen *scr)
+{
+	return picture_pixfmt(dtp) == GetCyberMapAttr(scr->RastPort.BitMap, CYBRMATTR_PIXFMT);
+}
+
+static BOOL transition_compatible(struct Data *data, int i, struct Screen *scr)
+{
+	return scr
+		&& transition_format_ok(data->dtp_root[i], scr)
+		&& transition_format_ok(data->dtp_root_old[i], scr)
+		&& transition_format_ok(data->dtp_root_new[i], scr);
+}
+
+static BOOL transition_pending(struct Data *data)
+{
+	for (int i = 0; i <= AMBIENT_MAX_EXTRA_SCREENS; i++)
+	{
+		if (data->dtp_root_new[i])
+			return TRUE;
+	}
+	return FALSE;
+}
+
+static void finish_transition(struct Data *data, int i)
+{
+	if (data->dtp_root_old[i] || data->dtp_root_new[i])
+		BGLOG("finish_transition: sid %d target %p freeing old %p new %p\n", i, data->dtp_root[i], data->dtp_root_old[i], data->dtp_root_new[i]);
+
+	picture_delete(data->dtp_root_old[i]);
+	picture_delete(data->dtp_root_new[i]);
+	data->dtp_root_old[i] = NULL;
+	data->dtp_root_new[i] = NULL;
+}
+
+/*
+ * Drops everything held for a root screen and detaches it from its window.
+ */
+static void free_root_background(struct Data *data, ULONG sid)
+{
+	BGLOG("free_root_background: sid %lu dtp_root %p old %p new %p\n", sid, data->dtp_root[sid], data->dtp_root_old[sid], data->dtp_root_new[sid]);
+	DoMethod(app, MM_Application_DoMethodByAttr, MV_Window_ID_Root + sid, MA_View_HasBackground, TRUE,
+		MM_Window_UpdateBackground, NULL, getprefslong(DSI_BACKGROUND_ROOT_BGRENDER)
+	);
+
+	finish_transition(data, sid);
+	picture_delete(data->dtp_root[sid]);
+	data->dtp_root[sid] = NULL;
+
+	if (!transition_pending(data))
+		remove_transition_effect(data);
+}
+
+/*
+ * Reloads the root background of a single screen from scratch (no transition).
+ */
+static void reload_root_background(APTR obj, struct Data *data, ULONG sid)
+{
+	CONST_STRPTR path = getprefsstr(DSI_BACKGROUND_ROOT);
+	ULONG mode = getprefslong(DSI_BACKGROUND_ROOT_BGRENDER);
+
+	BGLOG("reload_root_background: sid %lu mode %lu\n", sid, mode);
+
+	free_root_background(data, sid);
+
+	if (mode != BGRENDER_Color && path && *path)
+	{
+		do_action(obj, TA_Background_Load,
+			TT_Background_Load_Type, TV_Background_Load_Type_Root,
+			TT_Background_Load_Mode, mode,
+			TT_Background_Load_Path, path,
+			TT_Background_Load_Screen, sid,
+		TAG_DONE);
+	}
+}
+
+/*
+ * Mix level for the elapsed time, so a slow machine drops frames
+ * instead of stretching the transition.
+ */
+static UBYTE transition_level(struct Data *data, int i)
+{
+	ULONG elapsed = timedm() - data->trans_start[i];
+
+	if (elapsed >= BG_TRANSITION_DURATION)
+		return 0xff;
+
+	return elapsed * 0xff / BG_TRANSITION_DURATION;
+}
+
+/*
+ * Makes a transition source the same size as the blend target (tiling it
+ * if needed) so a frame is a single blit or gfx_alpha_mix() pass. The copy
+ * goes to the same kind of memory as the target.
+ */
+static void match_transition_source(APTR dtp, APTR target)
+{
+	APTR bm = picture_getattr(dtp, PICTURE_BITMAP);
+	ULONG w = gfx_bitmap_width(target);
+	ULONG h = gfx_bitmap_height(target);
+
+	/* never convert formats, transition_compatible() rejects those */
+	if (GetCyberMapAttr(gfx_bitmap_bm(bm), CYBRMATTR_PIXFMT) != GetCyberMapAttr(gfx_bitmap_bm(target), CYBRMATTR_PIXFMT))
+		return;
+
+	if (gfx_bitmap_width(bm) != w || gfx_bitmap_height(bm) != h)
+	{
+		APTR nbm = gfx_bitmap_create(w, h, BITMAPDEPTH_Clone, BITMAPTAG_VMem, gfx_bitmap_check_vram(target), BITMAPTAG_Friend, target, TAG_DONE);
+
+		if (nbm)
+		{
+			struct Rectangle r = { 0, 0, w - 1, h - 1 };
+
+			gfx_blit_tiled(bm, 0, 0, gfx_bitmap_bm(nbm), &r);
+			gfx_bitmap_sync(nbm);
+			picture_set_bitmap(dtp, nbm);
+		}
+	}
+}
+
+/*
+ * Blends old and new into dtp_root, either on the gfx card with
+ * BltBitMapAlpha() when all three are in vram, or with the CPU when all
+ * three are in RAM. Anything else would crawl, so then the blend is given
+ * up and the new one is shown right away. Where the bitmaps are is checked
+ * on every frame since vram bitmaps can be moved out anytime.
+ *
+ * Sets trans_level to what was rendered, 0xff when the blend is over.
+ */
+static void render_transition_frame(struct Data *data, int i, UBYTE v)
+{
+	APTR bm = picture_getattr(data->dtp_root[i], PICTURE_BITMAP);
+	APTR bm_old = picture_getattr(data->dtp_root_old[i], PICTURE_BITMAP);
+	APTR bm_new = picture_getattr(data->dtp_root_new[i], PICTURE_BITMAP);
+	struct Rectangle r = { 0, 0, gfx_bitmap_width(bm) - 1, gfx_bitmap_height(bm) - 1 };
+
+	if (v != 0 && v != 0xff)
+	{
+		BOOL vram = gfx_bitmap_check_vram(bm);
+
+		if (vram && gfx_bitmap_check_vram(bm_old) && gfx_bitmap_check_vram(bm_new))
+		{
+			ULONG mixlevel = v << 24 | v << 16 | v << 8 | v;
+
+			gfx_blit_tiled(bm_old, 0, 0, gfx_bitmap_bm(bm), &r);
+			gfx_blit_tiled_alpha(bm_new, 0, 0, gfx_bitmap_bm(bm), &r, mixlevel);
+		}
+		else if (vram || gfx_bitmap_check_vram(bm_old) || gfx_bitmap_check_vram(bm_new)
+			|| !gfx_alpha_mix(bm, bm_old, bm_new, v))
+		{
+			BGLOG("transition: sid %d can't blend (vram %lu/%lu/%lu), giving up\n", i,
+				(ULONG)vram, (ULONG)gfx_bitmap_check_vram(bm_old), (ULONG)gfx_bitmap_check_vram(bm_new));
+			v = 0xff;
+		}
+	}
+
+	if (v == 0)
+		gfx_blit_tiled(bm_old, 0, 0, gfx_bitmap_bm(bm), &r);
+	else if (v == 0xff)
+		gfx_blit_tiled(bm_new, 0, 0, gfx_bitmap_bm(bm), &r);
+
+	/* vram blits are only queued, the window is going to draw from it right away */
+	gfx_bitmap_sync(bm);
+
+	BGLOG("frame: sid %d t %lu v %lu target %p/%p %lux%lu vram %lu | old %p/%p %lux%lu vram %lu | new %p/%p %lux%lu vram %lu\n",
+		i, timedm() - data->trans_start[i], (ULONG)v,
+		data->dtp_root[i], bm, gfx_bitmap_width(bm), gfx_bitmap_height(bm), (ULONG)gfx_bitmap_check_vram(bm),
+		data->dtp_root_old[i], bm_old, gfx_bitmap_width(bm_old), gfx_bitmap_height(bm_old), (ULONG)gfx_bitmap_check_vram(bm_old),
+		data->dtp_root_new[i], bm_new, gfx_bitmap_width(bm_new), gfx_bitmap_height(bm_new), (ULONG)gfx_bitmap_check_vram(bm_new));
+
+	data->trans_level[i] = v;
+}
+
 DEFTMETHOD(Application_UpdateTransitionEffect)
 {
 	GETDATA;
-	data->mixlevel += 5;
-
-	if (data->mixlevel == 0xff)
-	{
-		remove_transition_effect(data);
-	}
 
 	for (int i = 0; i <= AMBIENT_MAX_EXTRA_SCREENS; i++)
 	{
-		if (data->dtp_root[i])
+		if (data->dtp_root[i] && data->dtp_root_old[i] && data->dtp_root_new[i])
 		{
-			DoMethod(app, MM_Application_DoMethodByAttr, MV_Window_ID_Root + i, MA_View_HasBackground, TRUE, MM_Window_UpdateBackground, data->dtp_root[i], getprefslong(DSI_BACKGROUND_ROOT_BGRENDER));
+			UBYTE v = transition_level(data, i);
+			struct Screen *scr;
+			BOOL ok;
+
+			if (v == data->trans_level[i])
+				continue;
+
+			/* screen closed or changed depth under us: no more blending, just show the new one */
+			scr = screen_lock_by_id(i);
+			ok = transition_compatible(data, i, scr);
+			screen_unlock(scr);
+
+			if (!ok)
+				v = 0xff;
+
+			render_transition_frame(data, i, v);
+
+			/* the window keeps the same dtp, only its pixels changed */
+			DoMethod(app, MM_Application_DoMethodByAttr, MV_Window_ID_Root + i, MA_View_HasBackground, TRUE,
+				MM_Window_DoView, NULL, MM_View_Refresh, MF_View_Refresh_BackgroundFrame, NULL);
+
+			if (data->trans_level[i] == 0xff)
+			{
+				BGLOG("transition: sid %d finished (%s)\n", i, ok ? "done" : "incompatible");
+				finish_transition(data, i);
+			}
+		}
+		else
+		{
+			finish_transition(data, i);
 		}
 	}
+
+	if (!transition_pending(data))
+		remove_transition_effect(data);
 
 	return TRUE;
 }
@@ -6419,7 +6643,8 @@ DEFTMETHOD(Application_UpdateTransitionEffect)
 DEFSMETHOD(Application_CenterBackground)
 {
 	GETDATA;
-	BOOL dispose = TRUE;
+
+	BGLOG("CenterBackground: pen 0x%lx dtp_root[0] %p old %p new %p active %lu\n", msg->pen, data->dtp_root[0], data->dtp_root_old[0], data->dtp_root_new[0], (ULONG)data->bg_transition_active);
 
 	for (int i = 0; i <= AMBIENT_MAX_EXTRA_SCREENS; i++)
 	{
@@ -6429,43 +6654,40 @@ DEFSMETHOD(Application_CenterBackground)
 
 		if (data->dtp_root[i] && data->dtp_root_new[i])
 		{
-			APTR bm = picture_getattr(data->dtp_root[i], PICTURE_BITMAP);
-			int w = gfx_bitmap_width(bm);
-			int h = gfx_bitmap_height(bm);
-			struct Rectangle r = { 0, 0, w - 1, h - 1 };
-			UBYTE v = data->mixlevel;
+			data->dtp_root_old[i] = CenterBackgroundImage(screen, msg->pen, data->dtp_root_old[i]);
+			data->dtp_root_new[i] = CenterBackgroundImage(screen, msg->pen, data->dtp_root_new[i]);
 
-			if (v == 0xff || !data->bg_transition_active)
+			if (data->bg_transition_active && data->dtp_root_old[i] && data->dtp_root_new[i])
 			{
-				gfx_blit_tiled(picture_getattr(data->dtp_root_new[i], PICTURE_BITMAP), 0, 0, gfx_bitmap_bm(bm), &r);
+				APTR target = picture_getattr(data->dtp_root[i], PICTURE_BITMAP);
+
+				match_transition_source(data->dtp_root_old[i], target);
+				match_transition_source(data->dtp_root_new[i], target);
+
+				/* redraw the current frame, the timer advances it */
+				render_transition_frame(data, i, transition_compatible(data, i, screen) ? data->trans_level[i] : 0xff);
+
+				if (data->trans_level[i] == 0xff)
+					finish_transition(data, i);
 			}
 			else
 			{
-				data->dtp_root_old[i] = CenterBackgroundImage(screen, msg->pen, data->dtp_root_old[i]);
-				data->dtp_root_new[i] = CenterBackgroundImage(screen, msg->pen, data->dtp_root_new[i]);
+				if (data->dtp_root_new[i])
+					render_transition_frame(data, i, 0xff);
 
-				if (data->dtp_root_old[i] && data->dtp_root_new[i])
-				{
-					ULONG mixlevel = v << 24 | v << 16 | v << 8 | v;
-
-					gfx_blit_tiled(picture_getattr(data->dtp_root_old[i], PICTURE_BITMAP), 0, 0, gfx_bitmap_bm(bm), &r);
-					gfx_blit_tiled_alpha(picture_getattr(data->dtp_root_new[i], PICTURE_BITMAP), 0, 0, gfx_bitmap_bm(bm), &r, mixlevel);
-
-					dispose = FALSE;
-				}
+				finish_transition(data, i);
 			}
 		}
-		
-		screen_unlock(screen);
-
-		if (dispose)
+		else
 		{
-			picture_delete(data->dtp_root_old[i]);
-			picture_delete(data->dtp_root_new[i]);
-			data->dtp_root_old[i] = NULL;
-			data->dtp_root_new[i] = NULL;
+			finish_transition(data, i);
 		}
+
+		screen_unlock(screen);
 	}
+
+	if (!transition_pending(data))
+		remove_transition_effect(data);
 
 	return 0;
 }
@@ -6484,13 +6706,17 @@ DEFSMETHOD(Application_AddBackground)
 		ULONG sid = msg->type - MV_Application_AddBackground_Root;
 		APTR dtp = msg->dtp, tmp = data->dtp_root[sid];
 
-		picture_delete(data->dtp_root_old[sid]);
-		picture_delete(data->dtp_root_new[sid]);
-		data->dtp_root_old[sid] = NULL;
-		data->dtp_root_new[sid] = NULL;
+		BGLOG("AddBackground: sid %lu new %p (%lux%lu pixfmt %lu) old %p (pixfmt %lu) transitions %lu\n", sid, msg->dtp,
+			msg->dtp ? gfx_bitmap_width(picture_getattr(msg->dtp, PICTURE_BITMAP)) : 0,
+			msg->dtp ? gfx_bitmap_height(picture_getattr(msg->dtp, PICTURE_BITMAP)) : 0,
+			msg->dtp ? picture_pixfmt(msg->dtp) : 0,
+			tmp, tmp ? picture_pixfmt(tmp) : 0,
+			getprefslong(DSI_BACKGROUND_TRANSITION));
+
+		/* a transition still running on this screen continues from what is on screen now (tmp) */
+		finish_transition(data, sid);
 
 		data->dtp_root[sid] = dtp;
-		remove_transition_effect(data);
 
 		if (tmp && dtp && getprefslong(DSI_BACKGROUND_TRANSITION))
 		{
@@ -6504,27 +6730,56 @@ DEFSMETHOD(Application_AddBackground)
 				GetAttr(SA_CompositingLayers, (Object *)scr, &compositing);
 				GetAttr(SA_MonitorObject, (Object *)scr, (ULONG*)&monitor);
 				GetAttr(MA_MemorySize, monitor, &memory);
+
+				BGLOG("AddBackground: sid %lu screen %p pixfmt %lu compositing %lu vmem %lu\n", sid, scr, GetCyberMapAttr(scr->RastPort.BitMap, CYBRMATTR_PIXFMT), compositing, memory);
 				
-				if (compositing && memory > MINIMUM_TRANSITIONS_VMEM)
+				if (compositing && memory > MINIMUM_TRANSITIONS_VMEM
+					&& transition_format_ok(tmp, scr) && transition_format_ok(msg->dtp, scr))
 				{
-					dtp = picture_create(BITMAPWIDTH_Clone, BITMAPHEIGHT_Clone, BITMAPDEPTH_Clone, scr, TRUE);
+					/* blend target, in the same kind of memory as the wallpapers, see render_transition_frame() */
+					dtp = picture_create(BITMAPWIDTH_Clone, BITMAPHEIGHT_Clone, BITMAPDEPTH_Clone, scr, background_use_vmem(scr));
 
 					if (dtp)
 					{
-						data->bg_transition_active = 1;
-						DoMethod(app, MUIM_Application_AddInputHandler, &data->transtimer);
+						if (!data->bg_transition_active)
+						{
+							data->bg_transition_active = 1;
+							DoMethod(app, MUIM_Application_AddInputHandler, &data->transtimer);
+						}
 
-						data->mixlevel = 0;
+						/* each screen has its own clock so loading the next screen doesn't restart this one */
+						data->trans_start[sid] = timedm();
+						data->trans_level[sid] = 0;
 						data->dtp_root_old[sid] = tmp;
 						data->dtp_root_new[sid] = msg->dtp;
 						data->dtp_root[sid] = dtp;
 						tmp = NULL;
+
+						/*
+						 * The target is fresh memory and goes to the window right away,
+						 * so draw frame 0 now. Don't rely on CenterBackground doing it,
+						 * it isn't triggered by every screen's view.
+						 */
+						{
+							APTR target = picture_getattr(dtp, PICTURE_BITMAP);
+
+							match_transition_source(data->dtp_root_old[sid], target);
+							match_transition_source(data->dtp_root_new[sid], target);
+							render_transition_frame(data, sid, 0);
+						}
+
+						BGLOG("AddBackground: sid %lu fade started, target %p\n", sid, dtp);
 					}
 				}
 				
 				screen_unlock(scr);
 			}
 		}
+
+		if (!transition_pending(data))
+			remove_transition_effect(data);
+
+		BGLOG("AddBackground: sid %lu window gets %p, freeing old %p\n", sid, dtp, tmp);
 
 		DoMethod(app, MM_Application_DoMethodByAttr, MV_Window_ID_Root + sid, MA_View_HasBackground, TRUE,
 			MM_Window_UpdateBackground, dtp, getprefslong(DSI_BACKGROUND_ROOT_BGRENDER)
@@ -6555,17 +6810,28 @@ DEFSMETHOD(Application_LoadBackground)
 {
 	GETDATA;
 
-#if 0
+	BGLOG("LoadBackground: flags 0x%lx rootmode %lu rootpath '%s' dtp_root[0] %p\n", msg->flags, getprefslong(DSI_BACKGROUND_ROOT_BGRENDER), getprefsstr(DSI_BACKGROUND_ROOT) ? getprefsstr(DSI_BACKGROUND_ROOT) : "(null)", data->dtp_root[0]);
+
+	/*
+	 * The old root background is normally kept until the new one arrives in
+	 * AddBackground (so it can be transitioned from). If nothing is going to
+	 * be loaded (color mode, no path or just clearing) drop it right away,
+	 * otherwise the old picture stays up until a restart.
+	 */
 	if (msg->flags & MF_Application_LoadBackground_ClearRoot)
 	{
-		DoMethod(app, MM_Application_DoMethodByAttr, MV_Window_ID_Root, MA_View_HasBackground, TRUE,
-			MM_Window_UpdateBackground, NULL, NULL
-		);
+		CONST_STRPTR path = getprefsstr(DSI_BACKGROUND_ROOT);
 
-		picture_delete(data->dtp_root);
-		data->dtp_root = NULL;
+		if (!(msg->flags & MF_Application_LoadBackground_Root)
+			|| getprefslong(DSI_BACKGROUND_ROOT_BGRENDER) == BGRENDER_Color
+			|| !path || !*path)
+		{
+			for (int i = 0; i <= AMBIENT_MAX_EXTRA_SCREENS; i++)
+			{
+				free_root_background(data, i);
+			}
+		}
 	}
-#endif
 
 	if (msg->flags & MF_Application_LoadBackground_ClearWindow)
 	{

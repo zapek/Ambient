@@ -1,4 +1,8 @@
-$Id: ambient.notes,v 1.206 2026/01/11 01:20:18 cyfm Exp $
+$Id: ambient.notes,v 1.206.2.1 2026/09/10 22:23:05 piru Exp $
+
+10.09.2026
+ - Fixed a crash when synchronous file operation fails. (MT#8592)
+   (piru)
 
 16.04.2025
  - Fixed a race condition in the listview preview playback thread. It failed to

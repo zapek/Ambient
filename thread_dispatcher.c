@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: thread_dispatcher.c,v 1.13 2025/09/16 15:52:30 kronos Exp $
+ * $Id: thread_dispatcher.c,v 1.13.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -116,7 +116,8 @@ ULONG thread_domsg(struct thread_msg *msg)
 			return (tr_background_load(msg->obj,
 				GetTagData(TT_Background_Load_Type, 0, msg->taglist),
 				GetTagData(TT_Background_Load_Mode, 0, msg->taglist),
-				(STRPTR)GetTagData(TT_Background_Load_Path, (ULONG)NULL, msg->taglist)
+				(STRPTR)GetTagData(TT_Background_Load_Path, (ULONG)NULL, msg->taglist),
+				GetTagData(TT_Background_Load_Screen, TV_Background_Load_Screen_All, msg->taglist)
 			));
 
 		case TA_WBStartup_Execute:

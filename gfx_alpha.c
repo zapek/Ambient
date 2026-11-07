@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: gfx_alpha.c,v 1.12 2017/08/02 15:00:51 piru Exp $
+ * $Id: gfx_alpha.c,v 1.12.12.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -74,6 +74,88 @@ void gfx_alpha_set(APTR bm, ULONG x, ULONG y, ULONG width, ULONG height, UBYTE v
 			} while( --j );
 		}
 	}
+}
+
+/*
+ * Scalar version of gfx_alpha_mix_vec(), a pixel at a time with two
+ * components per multiply. Gives the same results.
+ */
+static void gfx_alpha_mix_scalar(UBYTE *dst, ULONG dbpr, CONST UBYTE *a, ULONG abpr, CONST UBYTE *b, ULONG bbpr, ULONG width, ULONG height, UBYTE level)
+{
+	ULONG lv = level;
+	ULONG inv = 255 - level;
+	ULONG x, y;
+
+	for (y = 0; y < height; y++)
+	{
+		ULONG *d = (ULONG *)(dst + y * dbpr);
+		CONST ULONG *pa = (CONST ULONG *)(a + y * abpr);
+		CONST ULONG *pb = (CONST ULONG *)(b + y * bbpr);
+
+		for (x = 0; x < width; x++)
+		{
+			ULONG ca = pa[x], cb = pb[x];
+
+			/* a * (255 - level) + b * level + 128 fits in each 16 bit half */
+			ULONG lo = (ca & 0x00ff00ff) * inv + (cb & 0x00ff00ff) * lv + 0x00800080;
+			ULONG hi = ((ca >> 8) & 0x00ff00ff) * inv + ((cb >> 8) & 0x00ff00ff) * lv + 0x00800080;
+
+			/* exact rounded division by 255 */
+			lo = ((lo + ((lo >> 8) & 0x00ff00ff)) >> 8) & 0x00ff00ff;
+			hi = (hi + ((hi >> 8) & 0x00ff00ff)) & 0xff00ff00;
+
+			d[x] = hi | lo;
+		}
+	}
+}
+
+/*
+ * Crossfades two bitmaps into a third one: dst = a + (b - a) * level / 255.
+ * All three must be the same size and the same 32 bit format.
+ * Meant for RAM bitmaps, reading vram with the CPU is slow.
+ * Returns FALSE if it can't be done here (other sizes or formats..).
+ */
+BOOL gfx_alpha_mix(APTR dstbm, APTR bm_a, APTR bm_b, UBYTE level)
+{
+	BOOL rc = FALSE;
+	ULONG w = gfx_bitmap_width(dstbm);
+	ULONG h = gfx_bitmap_height(dstbm);
+
+	if (gfx_bitmap_width(bm_a) == w && gfx_bitmap_height(bm_a) == h
+		&& gfx_bitmap_width(bm_b) == w && gfx_bitmap_height(bm_b) == h)
+	{
+		APTR hd, ha, hb;
+		ULONG dfmt = 0, afmt = 0, bfmt = 0;
+		ULONG dbpr = 0, abpr = 0, bbpr = 0;
+		UBYTE *d = NULL, *a = NULL, *b = NULL;
+
+		hd = LockBitMapTags(gfx_bitmap_bm(dstbm), LBMI_BASEADDRESS, &d, LBMI_BYTESPERROW, &dbpr, LBMI_PIXFMT, &dfmt, TAG_DONE);
+		ha = LockBitMapTags(gfx_bitmap_bm(bm_a), LBMI_BASEADDRESS, &a, LBMI_BYTESPERROW, &abpr, LBMI_PIXFMT, &afmt, TAG_DONE);
+		hb = LockBitMapTags(gfx_bitmap_bm(bm_b), LBMI_BASEADDRESS, &b, LBMI_BYTESPERROW, &bbpr, LBMI_PIXFMT, &bfmt, TAG_DONE);
+
+		if (hd && ha && hb && d && a && b
+			&& dfmt == afmt && dfmt == bfmt
+			&& (dfmt == PIXFMT_ARGB32 || dfmt == PIXFMT_BGRA32 || dfmt == PIXFMT_RGBA32))
+		{
+#if USE_ALTIVEC
+			if (use_altivec)
+				gfx_alpha_mix_vec(d, dbpr, a, abpr, b, bbpr, w * 4, h, level);
+			else
+#endif
+				gfx_alpha_mix_scalar(d, dbpr, a, abpr, b, bbpr, w, h, level);
+
+			rc = TRUE;
+		}
+
+		if (hb)
+			UnLockBitMap(hb);
+		if (ha)
+			UnLockBitMap(ha);
+		if (hd)
+			UnLockBitMap(hd);
+	}
+
+	return rc;
 }
 
 /*

@@ -1,7 +1,7 @@
 #ifndef AMBIENT_THREADS_H
 #define AMBIENT_THREADS_H
 /*
- * $Id: threads.h,v 1.23 2025/08/13 16:17:01 jacadcaps Exp $
+ * $Id: threads.h,v 1.23.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include <utility/tagitem.h>
@@ -143,6 +143,8 @@ enum {
  #define TV_Background_Load_Type_Root   0
  #define TV_Background_Load_Type_Window 1
 #define TT_Background_Load_Mode                     (TAG_USER + 3)
+#define TT_Background_Load_Screen                   (TAG_USER + 4) /* root only: screen id to load, default: all */
+ #define TV_Background_Load_Screen_All  (~0UL)
  /* XXX: put them here or so */
 
 /*

@@ -19,7 +19,7 @@
  * long with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: listviewclass.c,v 1.86 2026/04/20 16:37:58 piru Exp $
+ * $Id: listviewclass.c,v 1.86.2.3 2026/09/20 20:13:31 piru Exp $
  */
 
 #include "ambient.h"
@@ -2585,7 +2585,7 @@ DEFTMETHOD(Listview_UpdateEntriesPositions)
 
 static int cmp_name( STRPTR *n1, STRPTR *n2)
 {
-	return StrnCmp(locale, *n1, *n2, -1, SC_ASCII);
+	return StrnCmp(locale, *n1, *n2, -1, SC_COLLATE2);
 }
 
 DEFSMETHOD(Listview_UpdateView)
@@ -5282,7 +5282,7 @@ enum { LISTVIEW_ICONTYPE_ICON, LISTVIEW_ICONTYPE_PICTURE, LISTVIEW_ICONTYPE_VIDE
 static ULONG listview_geticon(struct Data * data, APTR entry, ULONG seconds, STRPTR iconname, ULONG * icontype, ULONG * isdefault, LONG * percent, struct aline *al)
 {
 	ULONG rc = TRUE;
-	ULONG type;
+	LONG type;
 	APTR mimetype = NULL;
 	STRPTR name = NULL;
 	ULONG viewid = MV_ViewID_Unknown;
@@ -5346,14 +5346,14 @@ static ULONG listview_geticon(struct Data * data, APTR entry, ULONG seconds, STR
 				DB(("iconname = %s, *isdefault = %ld\n", iconname ? iconname : (STRPTR)"NIL", *isdefault)); //?bitRocky
 			}
 			/* thumb ? */
-			else if(data->thumbdisplay && picture_validate(name, mimetype))
+			else if(data->thumbdisplay && type < 0 && picture_validate(name, mimetype))
 			{
 				*icontype = LISTVIEW_ICONTYPE_PICTURE;
 				stccpy(iconname, name, PATH_SIZE);
 			}
 #if USE_AVCODEC
 			/* video ? */
-			else if(data->thumbdisplay && video_validate(name, mimetype, percent))
+			else if(data->thumbdisplay && type < 0 && video_validate(name, mimetype, percent))
 			{
 				*icontype = LISTVIEW_ICONTYPE_VIDEO;
 				stccpy(iconname, name, PATH_SIZE);

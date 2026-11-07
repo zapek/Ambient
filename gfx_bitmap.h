@@ -1,7 +1,7 @@
 #ifndef AMBIENT_GFX_BITMAP_H
 #define AMBIENT_GFX_BITMAP_H
 /*
- * $Id: gfx_bitmap.h,v 1.7 2015/08/15 18:41:41 itix Exp $
+ * $Id: gfx_bitmap.h,v 1.7.12.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include <graphics/gfx.h>
@@ -27,6 +27,7 @@ APTR gfx_bitmap_create(ULONG width, ULONG height, ULONG depth, ...);
 void gfx_bitmap_delete(APTR ctx);
 APTR gfx_bitmap_create_from_native(struct BitMap *bm, ULONG width, ULONG height);
 BOOL gfx_bitmap_check_vram(APTR bm);
+void gfx_bitmap_sync(APTR bm);
 APTR gfx_bitmap_clone(APTR bm, LONG vmem, struct Screen *screen_friend);
 #ifdef DEBUG
 void gfx_bitmap_check_vmem(APTR bm);

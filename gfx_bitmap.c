@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: gfx_bitmap.c,v 1.12 2017/08/11 23:32:05 cyfm Exp $
+ * $Id: gfx_bitmap.c,v 1.12.12.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -255,6 +255,21 @@ BOOL gfx_bitmap_check_vram(APTR bm)
 	}
 
 	return rc;
+}
+
+
+/*
+ * Waits until blits into the bitmap are done. Blits between vram bitmaps
+ * are only queued on the gfx card, so the source of one must not be freed
+ * before calling this on its destination.
+ */
+void gfx_bitmap_sync(APTR bm)
+{
+	struct RastPort rp;
+
+	InitRastPort(&rp);
+	rp.BitMap = gfx_bitmap_bm(bm);
+	ReadPixel(&rp, 0, 0);
 }
 
 

@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: windowclass.c,v 1.49 2026/03/21 20:36:34 jacadcaps Exp $
+ * $Id: windowclass.c,v 1.49.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -75,6 +75,8 @@ struct Data {
 	APTR dtp;
 	ULONG bgmode;
 	ULONG bgpen;
+	APTR  bglog_dtp;   /* BGLOG: last dtp/mode seen by the backfill hook */
+	ULONG bglog_mode;
 	ULONG browser;
 	APTR toolbar;
 	APTR toolbar_separator;
@@ -121,6 +123,14 @@ static LONG bffunc_GATE(void)
 
 	int so_x = (data->xo + bfm->OffsetX) % (bm ? gfx_bitmap_width(bm) : 0);
 	int so_y = (data->yo + bfm->OffsetY) % (bm ? gfx_bitmap_height(bm) : 0);
+
+	if ( data->is_root && ( data->dtp != data->bglog_dtp || data->bgmode != data->bglog_mode ) )
+	{
+		BGLOG("backfill: win %p dtp %p bgmode %lu pen 0x%lx enabled %lu rect %ld,%ld-%ld,%ld\n", data->bfhook, data->dtp, data->bgmode, data->bgpen, data->backfill_enabled,
+			(LONG)bfm->Bounds.MinX, (LONG)bfm->Bounds.MinY, (LONG)bfm->Bounds.MaxX, (LONG)bfm->Bounds.MaxY);
+		data->bglog_dtp = data->dtp;
+		data->bglog_mode = data->bgmode;
+	}
 
 	if ( data->backfill_enabled ) /* XXX: don't forget to set it when needed :) */
 	{
@@ -463,7 +473,7 @@ DEFSET
 				if (data->type == MV_Window_Type_Rootview)
 				{
 					data->bgmode = getprefslong(DSI_BACKGROUND_ROOT_BGRENDER);
-
+					BGLOG("Window %p: BgPen 0x%lx bgmode %lu\n", obj, data->bgpen, data->bgmode);
 				}
 				else
 				{
@@ -748,6 +758,12 @@ DEFSMETHOD(Window_FillBackground)
 DEFSMETHOD(Window_UpdateBackground)
 {
 	GETDATA;
+
+	if (data->is_root)
+	{
+		BGLOG("Window %p: UpdateBackground dtp %p bgmode %lu needsbackfill %lu (had dtp %p bgmode %lu)\n", obj, msg->dtp, msg->bgmode,
+			getv(data->viewobj, MA_View_NeedsBackfill), data->dtp, data->bgmode);
+	}
 
 	if (getv(data->viewobj, MA_View_NeedsBackfill))
 	{

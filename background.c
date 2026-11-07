@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: background.c,v 1.26 2025/08/14 19:07:30 jacadcaps Exp $
+ * $Id: background.c,v 1.26.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -29,6 +29,8 @@
 #include <intuition/extensions.h>
 #include <proto/dos.h>
 #include <proto/graphics.h>
+#include <cybergraphx/cybergraphics.h>
+#include <proto/cybergraphics.h>
 #include <proto/intuition.h>
 #include <datatypes/pictureclass.h>
 #include <graphics/rpattr.h>
@@ -65,6 +67,23 @@ struct bgfilectx {
 	ULONG          cnt;
 	ULONG          dircnt;
 };
+
+/************************************************************************/
+
+/*
+ * Should background bitmaps for this screen go to video memory?
+ *
+ * Disabled: with the wallpapers in vram, blending them (BltBitMapAlpha)
+ * causes a VSYNC loss when the transition ends, the whole screen blinks
+ * (seen on a Radeon with 256MB). Background bitmaps are kept in RAM and
+ * blended by the CPU until that is sorted out. The policy used to be:
+ * vram unless compositing, or with compositing when the card has more
+ * than MINIMUM_TRANSITIONS_VMEM.
+ */
+BOOL background_use_vmem( struct Screen *screen UNUSED )
+{
+	return FALSE;
+}
 
 /************************************************************************/
 
@@ -140,11 +159,13 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
  * Loads a background. Cannot be aborted due to the datatype's
  * design.
  */
-ULONG tr_background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR filename )
+ULONG tr_background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR filename, ULONG screenid )
 {
 	ULONG rc = TRUE;
 	THREAD;
 	CHECKOBJECT(obj);
+
+	BGLOG("tr_background_load: type %lu mode %lu screen %ld path '%s'\n", type, mode, (LONG)screenid, filename ? filename : "(null)");
 
 	if( mode != BGRENDER_Color )
 	{
@@ -162,6 +183,9 @@ ULONG tr_background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR filenam
 				case TV_Background_Load_Type_Root:
 					for (i = 0; i <= AMBIENT_MAX_EXTRA_SCREENS; i++)
 					{
+						if (screenid != TV_Background_Load_Screen_All && screenid != (ULONG)i)
+							continue;
+
 						screen = screen_lock_by_id(i);
 						if (screen)
 						{
@@ -203,8 +227,6 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 
 	if( Examine( lock, fib ) )
 	{
-		ULONG compositing = FALSE;
-
 		if( fib->fib_DirEntryType > 0 )
 		{
 			struct bgfilectx bgctx;
@@ -246,19 +268,14 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 			}
 		}
 
-		GetAttr( SA_CompositingLayers, (Object *) screen,&compositing );
+		ULONG vmem = background_use_vmem( screen );
 
 		if( mode == BGRENDER_Tiled )
 		{
 			if ( ( dtp = datatypes_picture_create( filename, PICTAG_Screen, screen,
-															 PICTAG_VMem, compositing ? FALSE : TRUE,
+															 PICTAG_VMem, vmem,
 															 TAG_DONE ) ) )
 			{
-				#ifdef DEBUG
-				if( !compositing )
-					gfx_bitmap_check_vmem( picture_getattr( dtp, PICTURE_BITMAP ) );
-				#endif
-
 				methodstack_push_sync( obj, 3, MM_Application_AddBackground, type, dtp );
 				retval = TRUE;
 			}
@@ -297,15 +314,11 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 											SCALETAG_Average, TRUE,
 											TAG_DONE ) )
 					{
-						if ( ( tbm = gfx_bitmap_create(txs, tys, BITMAPDEPTH_Clone, BITMAPTAG_VMem, compositing ? FALSE : TRUE, BITMAPTAG_ScreenFriend, screen, TAG_DONE ) ) )
+						if ( ( tbm = gfx_bitmap_create(txs, tys, BITMAPDEPTH_Clone, BITMAPTAG_VMem, vmem, BITMAPTAG_ScreenFriend, screen, TAG_DONE ) ) )
 						{
 							gfx_blit( bm, tbm, TAG_DONE );
 
-							#ifdef DEBUG
-							if (!compositing)
-								gfx_bitmap_check_vmem( tbm );
-							#endif
-						
+							gfx_bitmap_sync( tbm );
 							picture_set_bitmap( dtp, tbm );
 							methodstack_push_sync( obj, 3, MM_Application_AddBackground, type, dtp );
 							retval = TRUE;
@@ -371,16 +384,7 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 							SCALETAG_Average, TRUE,
 							TAG_DONE ) )
 					{
-						ULONG memory = 0;
-						Object *monitor = NULL;
-						GetAttr(SA_MonitorObject, (Object *)screen, (ULONG*)&monitor);
-						GetAttr(MA_MemorySize, monitor, &memory);
-
-						// On systems with lots of vmem, allow the bitmap to vmem in this case to allow for accelerated transitions
-						if (memory > MINIMUM_TRANSITIONS_VMEM)
-							compositing = FALSE;
-						
-						if ( ( tbm = gfx_bitmap_create( swidth, sheight, BITMAPDEPTH_Clone, BITMAPTAG_VMem, compositing ? FALSE : TRUE,BITMAPTAG_ScreenFriend, screen, TAG_DONE ) ) )
+						if ( ( tbm = gfx_bitmap_create( swidth, sheight, BITMAPDEPTH_Clone, BITMAPTAG_VMem, vmem, BITMAPTAG_ScreenFriend, screen, TAG_DONE ) ) )
 						{
 							LONG ox = 0;
 							LONG oy = 0;
@@ -403,11 +407,7 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 								BLITTAG_SrcY, oy,
 								TAG_DONE );
 
-							#ifdef DEBUG
-							if (!compositing)
-								gfx_bitmap_check_vmem( tbm );
-							#endif
-
+							gfx_bitmap_sync( tbm );
 							picture_set_bitmap( dtp, tbm );
 							methodstack_push_sync( obj, 3, MM_Application_AddBackground, type, dtp );
 							retval = TRUE;
@@ -429,6 +429,27 @@ STATIC ULONG background_load( APTR obj, ULONG type, ULONG mode, CONST_STRPTR fil
 					PICTAG_ARGB32, TRUE,
 					TAG_DONE ) ) ) /* some datatypes return formats that disturb cgx so we convert */
 			{
+				APTR bm = picture_getattr( dtp, PICTURE_BITMAP );
+
+				/*
+				 * Convert to the screen's own format once, here in the thread,
+				 * like the other modes do. Transitions refuse any format mismatch.
+				 * The datatype's bitmap is in RAM, so copy it to vram if wanted.
+				 */
+				if ( GetCyberMapAttr( gfx_bitmap_bm( bm ), CYBRMATTR_PIXFMT ) != GetCyberMapAttr( screen->RastPort.BitMap, CYBRMATTR_PIXFMT )
+					|| ( vmem && !gfx_bitmap_check_vram( bm ) ) )
+				{
+					APTR tbm;
+
+					if ( ( tbm = gfx_bitmap_create( gfx_bitmap_width( bm ), gfx_bitmap_height( bm ), BITMAPDEPTH_Clone, BITMAPTAG_VMem, vmem, BITMAPTAG_ScreenFriend, screen, TAG_DONE ) ) )
+					{
+						gfx_blit( bm, tbm, TAG_DONE );
+						gfx_bitmap_sync( tbm );
+						picture_set_bitmap( dtp, tbm );
+					}
+				}
+
+				BGLOG("background_load: centered %p pixfmt %lu screen pixfmt %lu\n", dtp, GetCyberMapAttr(gfx_bitmap_bm(picture_getattr(dtp, PICTURE_BITMAP)), CYBRMATTR_PIXFMT), GetCyberMapAttr(screen->RastPort.BitMap, CYBRMATTR_PIXFMT));
 				methodstack_push_sync(obj, 3, MM_Application_AddBackground, type, dtp);
 				retval = TRUE;
 			}

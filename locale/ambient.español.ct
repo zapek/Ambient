@@ -1,0 +1,5674 @@
+## version $VER: ambient.catalog 7.431 (16.05.2026)
+## language español
+## codeset 0
+;
+## chunk AUTH "Antonio Noguera" "Jaime Cagigal Bordonaba" "Hugo García Espiñeira" "Guido Mersmann"
+;
+;$Id: ambient.español.ct,v 1.132 2026/05/17 03:30:15 moats Exp $
+;
+; *** Please do not use these strings anymore.
+;
+MSG_OK
+Aceptar
+; Ok
+;
+MSG_CANCEL
+Cancelar
+; Cancel
+;
+MSG_NO
+No
+; No
+;
+MSG_YES
+Sí
+; Yes
+;
+MSG_SAVE
+Guardar
+; Save
+;
+MSG_USE
+Usar
+; Use
+;
+MSG_TEST
+Probar
+; Test
+;
+MSG_UNKNOWN
+Desconocido
+; Unknown
+;
+MSG_CLOSE
+Cerrar
+; Close
+;
+MSG_OK_REQ
+*Aceptar
+; *OK
+;
+MSG_YES_NO_REQ
+*Sí|No
+; *Yes|No
+;
+MSG_YESNO
+_Sí|_No
+; _Yes|_No
+;
+MSG_SELECT
+Seleccionar
+; Select
+;
+MSG_ADD
+Añadir
+; Add
+;
+MSG_REMOVE
+Quitar
+; Remove
+;
+MSG_REVERT
+Restaurar a ajustes anteriores
+; Revert
+;
+MSG_PERMSAVE
+Guardar ajustes de forma permanente
+; Save settings permanently
+;
+; Menus.c (menus.c)
+;
+MSG_MENU_WB_DEVICELIST
+Mi MorphOS...
+; My MorphOS...
+;
+MSG_MENU_WB_EXECUTE
+Ejecutar comando...
+; Execute Command...
+;
+MSG_MENU_WB_NEWSHELL
+Nueva consola Shell...
+; New Shell...
+;
+MSG_MENU_WB_LASTMESSAGE
+Último mensaje
+; Last Message
+;
+MSG_MENU_WB_ABOUT
+Acerca de...
+; About...
+;
+MSG_MENU_WB_ABOUTMOS
+Acerca de MorphOS...
+; About MorphOS...
+;
+MSG_MENU_WB_QUIT
+Salir
+; Quit
+;
+MSG_MENU_SHUTDOWN
+Apagar...
+; Shut Down...
+;
+MSG_MENU_EDIT
+Editar
+; Edit
+;
+MSG_MENU_EDIT_CUT
+Cortar
+; Cut
+;
+MSG_MENU_EDIT_COPY
+Copiar
+; Copy
+;
+MSG_MENU_EDIT_PASTE
+Pegar
+; Paste
+;
+MSG_MENU_EDIT_PASTEINTO
+Pegar en...
+; Paste Into...
+;
+MSG_MENU_EDIT_SELECTALL
+Seleccionar todo
+; Select All
+;
+MSG_MENU_EDIT_INVERT
+Invertir selección
+; Invert
+;
+MSG_MENU_VIEW
+Ver
+; View
+;
+MSG_MENU_VIEW_NEWDRAWER
+Crear directorio...
+; New Drawer...
+;
+MSG_MENU_VIEW_LIST
+Modo de listado
+; List Mode
+;
+MSG_MENU_VIEW_SORT
+Ordenar por
+; Sort By
+;
+MSG_MENU_VIEW_SORTBYNAME
+Nombre
+; Name
+;
+MSG_MENU_VIEW_SORTBYTYPE
+Tipo
+; Type
+;
+MSG_MENU_VIEW_SORTBYSIZE
+Tamaño
+; Size
+;
+MSG_MENU_VIEW_SORTBYDATE
+Fecha
+; Date
+;
+MSG_MENU_ICONS
+Iconos
+; Icons
+;
+MSG_MENU_ICONS_INFORMATION
+Información...
+; Information...
+;
+MSG_MENU_ICONS_PUTAWAY
+Quitar del escritorio
+; Put Away
+;
+MSG_MENU_ICONS_EJECT
+Expulsar
+; Eject
+;
+MSG_MENU_ICONS_RENAME
+Renombrar...
+; Rename...
+;
+MSG_MENU_ICONS_DELETE
+Eliminar
+; Delete
+;
+MSG_MENU_ICONS_FORMAT
+Formatear...
+; Format...
+;
+MSG_MENU_ICONS_TRASH
+Mover a la papelera
+; Move to Trashcan
+;
+MSG_MENU_ICONS_RESTORE
+Restaurar
+; Restore
+;
+MSG_MENU_ICONS_EMPTY
+Vaciar la papelera
+; Empty Trashcan
+;
+MSG_MENU_VIEW_NETWORKSSETTINGS
+Ajustes de recursos compartidos...
+; Share Settings...
+;
+MSG_MENU_VIEW_NETWORKSCONNECT
+Conexión remota...
+; Connect...
+;
+MSG_MENU_UTILITIES
+Utilidades
+; Utilities
+;
+MSG_MENU_UTILITIES_FORMAT
+Formatear disco...
+; Format Disk...
+;
+MSG_MENU_UTILITIES_FIND
+Buscar...
+; Find...
+;
+MSG_MENU_UTILITIES_SOUND
+Sonido...
+; Sound...
+;
+MSG_MENU_UTILITIES_SYSTEMINFO
+Monitor del sistema...
+; System Monitor...
+;
+MSG_MENU_UTILITIES_SYSTEMLOG
+Registro de eventos del sistema...
+; System Log...
+;
+MSG_MENU_UTILITIES_EXCHANGE
+Exchange - Gestor de Commodities...
+; Exchange...
+;
+MSG_MENU_SETTINGS
+Ajustes
+; Settings
+;
+MSG_MENU_SETTINGS_DESKTOP
+Ajustes de Ambient...
+; Ambient...
+;
+MSG_MENU_SETTINGS_SYSTEM
+Ajustes del sistema...
+; System...
+;
+MSG_MENU_SETTINGS_MUI
+Ajustes MUI de Ambient...
+; Ambient MUI...
+;
+MSG_MENU_SETTINGS_MUI_GLOBAL
+Ajustes MUI globales...
+; MUI...
+;
+MSG_MENU_SETTINGS_SAVE
+Guardar ajustes
+; Save Settings
+;
+MSG_MENU_TOOLS
+Herramientas
+; Tools
+;
+MSG_MENU_DEBUG
+Depuración
+; Debug
+;
+MSG_MENU_DEBUGACTION
+Acciones de depuración
+; Debug Actions
+;
+MSG_MENU_DEBUGACTION_MEMCHECK
+Comprobación de memoria
+; Memory Check
+;
+MSG_MENU_DEBUGACTION_MEMSTATS
+Volcar estadísticas de memoria
+; Dump Memory Stats
+;
+MSG_MENU_DEBUGACTION_MEMSTATS_ALL
+Volcar detalles de memoria
+; Dump Memory Details
+;
+MSG_MENU_DEBUGACTION_STARTMEMRECORD
+Comenzar registro de la memoria
+; Start Memory Recording
+;
+MSG_MENU_DEBUGACTION_STOPMEMRECORD
+Detener registro de la memoria
+; Stop Memory Recording
+;
+; PrefsWin_MainClass.c (prefswin_mainclass.c)
+;
+MSG_PREFSWIN_SAVE
+_Guardar
+; _Save
+;
+MSG_PREFSWIN_SAVE_HELP
+Los ajustes se guardarán de manera permanente y la ventana se cerrará.
+; All changes made in the preferences will be saved and the window will be closed.
+;
+MSG_PREFSWIN_USE
+_Usar
+; _Use
+;
+MSG_PREFSWIN_USE_HELP
+Los ajustes se usarán hasta el próximo reinicio y la ventana se cerrará.
+; All changes made in the preferences will stay active until next reboot and the window will be closed.
+;
+MSG_PREFSWIN_TEST
+_Probar
+; _Test
+;
+MSG_PREFSWIN_TEST_HELP
+Los ajustes efectuados se activarán temporalmente y la ventana permanecerá abierta.
+; All changes made in the preferences will become temporary active and the window stays open.
+;
+MSG_PREFSWIN_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_PREFSWIN_CANCEL_HELP
+Los ajustes no guardados se perderán y la ventana se cerrará.
+; All changes made in the preferences will reset to last saved state and the window will be closed.
+;
+; *** Preferences Window Tabs
+;
+MSG_PREFSWIN_TAB_BACKGROUNDS
+Imágenes de fondo
+; Backgrounds
+;
+MSG_PREFSWIN_TAB_ICONDISPLAY
+Visualización de icono
+; Icon Display
+;
+MSG_PREFSWIN_TAB_BOOKMARKS
+Marcadores
+; Bookmarks
+;
+MSG_PREFSWIN_TAB_MISCELLANEOUS
+Otras opciones
+; Miscellaneous
+;
+MSG_PREFSWIN_TAB_CLILAUNCHING
+Ejecución de CLI
+; CLI Launching
+;
+MSG_PREFSWIN_TAB_DRAGANDDROP
+Arrastrar y soltar
+; Drag & Drop
+;
+MSG_PREFSWIN_TAB_PANELS
+Paneles
+; Panels
+;
+MSG_PREFSWIN_TAB_LISTER
+Lista
+; Lister
+;
+MSG_PREFSWIN_TAB_MIME
+MIME
+; Mime
+;
+MSG_PREFSWIN_TAB_WINDOW
+Ventana
+; Window
+;
+MSG_PREFSWIN_TAB_KEYBOARD
+Teclado
+; Keyboard
+;
+MSG_PREFSWIN_TAB_ADVANCED
+Avanzado
+; Advanced
+;
+;MSG_PREFSWIN_TAB_TOOLBAR /* needed ???    <- yes, someday. (tokai)*/
+;Toolbar
+;Liîta
+;Dienstprogramm-Leiste  
+;Barre de navigation
+;Barra degli strumenti
+;Eszközsor
+;Pasek narzêdzi
+;Työkalupalkki
+;Verktygsfält
+;Toolbar
+;
+; PrefsWin_IconDisplay.c (prefswin_icondisplayclass.c)
+;
+MSG_PREFSWIN_ICONDISPLAY_MOUSEHOVER
+Real_zar el icono al pasar el puntero por encima
+; Icon _glows under mouse
+;
+MSG_PREFSWIN_ICONDISPLAY_MOUSEHOVER_HELP
+Esta opción permite que los iconos se realcen al situar el puntero sobre ellos.
+; The icon under the mouse pointer gets highlighted when moving over it.
+;
+MSG_PREFSWIN_ICONDISPLAY_SEPARATEFILES
+Separar ficheros y direc_torios
+; Separa_te files from drawers
+;
+;
+MSG_PREFSWIN_ICONDISPLAY_SEPARATEFILES_HELP
+Esta opción genera una separación visual entre directorios y ficheros dentro de la ventana. Una vez se muestran los directorios, empezando por la izquierda se inicia una nueva fila mostrando los ficheros.
+; Start a new row for files after last drawer icon in icon view.
+;
+MSG_PREFSWIN_ICONDISPLAY_FADEICONSONSTARTUP
+Aplicar _fundido suave de iconos al iniciar
+; Fade icon on sta_rtup
+;
+MSG_PREFSWIN_ICONDISPLAY_FADEICONSONSTARTUP_HELP
+Esta opción activa el fundido de los iconos al iniciar Ambient.
+; Enables icon fade when Ambient gets started.
+;
+MSG_PREFSWIN_ICONDISPLAY_DEFAULTICONSTRANSPARENT
+Mostrar iconos por _defecto semitransparentes
+; _Default icons transparent
+;
+MSG_PREFSWIN_ICONDISPLAY_DEFAULTICONSTRANSPARENT_HELP
+Esta opción activa un efecto de transparencia en los iconos por defecto.
+; Default icons are displayed transparent when this option is enabled.
+;
+MSG_PREFSWIN_ICONDISPLAY_APPICONIDENTIFIER
+Habilitar identificador de A_ppicon
+; A_ppicon identifier
+;
+MSG_PREFSWIN_ICONDISPLAY_APPICONIDENTIFIER_HELP
+Esta opción muestra una marca en todos los Appicon para ser reconocidos como tales.
+; Any application icon gets a little mark when this option is enabled.
+;
+MSG_PREFSWIN_ICONDISPLAY_SHORTCUTIDENTIFIER
+_Habilitar identificador de acceso directo
+; S_hortcut identifier
+;
+MSG_PREFSWIN_ICONDISPLAY_SHORTCUTIDENTIFIER_HELP
+Esta opción muestra una marca en los accesos directos para identificarlos como tales.
+; Any icon left out as shortcut will get marked by this option.
+;
+MSG_PREFSWIN_ICONDISPLAY_AUTOMATICSNAPSHOT
+Guardar posición _automáticamente
+; _Automatic snapshot
+;
+MSG_PREFSWIN_ICONDISPLAY_AUTOMATICSNAPSHOT_HELP
+Esta opción activa el guardado automático de la posición de los iconos.
+; Icons will automatically be fixed at their current position.
+;
+MSG_PREFSWIN_ICONDISPLAY_TWOSTATEPNGICONS
+Acti_var soporte para iconos PNG de dos estados
+; T_wo state PNG icons
+;
+MSG_PREFSWIN_ICONDISPLAY_TWOSTATEPNGICONS_HELP
+Esta opción habilita el soporte de iconos PNG de dos estados, con imágenes independientes para los estados seleccionado y no seleccionado.
+; This enables dual PNG icon support, which contain a separate image for unselected and selected state.
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVEINFORMATION
+_Información de la unidad:
+; Drive _info:
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVEINFORMATION_HELP
+Este elemento permite configurar la manera en que el icono de un dispositivo muestra la cantidad de espacio de almacenamiento disponible.
+; Specify the way device icons show available disk space.
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_NONE
+Ninguna
+; None
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_TEXT
+Texto
+; Text
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_GAUGE
+Indicador de capacidad
+; Gauge
+;
+MSG_PREFSWIN_ICONDISPLAY_DRIVE_TEXTGAUGE
+Texto e indicador
+; Text+Gauge
+;
+MSG_PREFSWIN_ICONDISPLAY_REGTITLE_DESKTOP
+Escritorio
+; Desktop
+;
+MSG_PREFSWIN_ICONDISPLAY_REGTITLE_WINDOW
+Ventana
+; Window
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_SOLID
+Sólido
+; Solid
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_CHECKERED
+A cuadros
+; Checkered
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAYMODE_TRANSPARENT
+Transparente
+; Transparent
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAY
+Visualización
+; Display
+;
+MSG_PREFSWIN_DRAGDROP_DRAGGING_EFFECT
+Efecto de arrastre (_D):
+; _Dragging effect:
+;
+MSG_PREFSWIN_DRAGDROP_DROPPING_MARK
+Al soltar (_M):
+; Dropping _mark:
+;
+; *** Progress Window
+;
+MSG_PROGRESS_MOVINGFILE_TITLE
+Ambient · Moviendo fichero...
+; Ambient · Moving file...
+;
+MSG_PROGRESS_MOVINGFILES_TITLE
+Ambient · Moviendo ficheros...
+; Ambient · Moving files...
+;
+MSG_PROGRESS_COPYINGFILE_TITLE
+Ambient · Copiando fichero...
+; Ambient · Copying file...
+;
+MSG_PROGRESS_COPYINGFILES_TITLE
+Ambient · Copiando ficheros...
+; Ambient · Copying files...
+;
+MSG_PROGRESS_DELETINGFILE_TITLE
+Ambient · Eliminando fichero...
+; Ambient · Deleting file...
+;
+MSG_PROGRESS_DELETINGFILES_TITLE
+Ambient · Eliminando ficheros...
+; Ambient · Deleting files...
+;
+MSG_PROGRESS_BUFFERING
+Almacenando en búfer...
+; Buffering...
+;
+MSG_PROGRESS_TIMEREMAINING
+Tiempo restante: %s. Velocidad: %s / s
+; Time remaining: %s.  Speed: %s/s
+;
+MSG_PROGRESS_DAY
+%ld día
+; %ld day
+;
+MSG_PROGRESS_DAYS
+%ld días
+; %ld days
+;
+MSG_PROGRESS_HOUR
+%ld hora
+; %ld hour
+;
+MSG_PROGRESS_HOURS
+%ld horas
+; %ld hours
+;
+MSG_PROGRESS_MINUTE
+%ld minuto
+; %ld minute
+;
+MSG_PROGRESS_MINUTES
+%ld minutos
+; %ld minutes
+;
+MSG_PROGRESS_SECOND
+%ld segundo
+; %ld second
+;
+MSG_PROGRESS_SECONDS
+%ld segundos
+; %ld seconds
+;
+MSG_PROGRESS_FILESDONE
+Ficheros procesados:
+; Files done:
+;
+MSG_PROGRESS_FILESDONE_HELP
+Muestra información detallada sobre el proceso.
+; Shows detailed progress information.
+;
+MSG_PROGRESS_STOP
+_Detener
+; _Stop
+;
+MSG_PROGRESS_STOP_HELP
+Cancela la acción en curso.
+; Abort current action.
+;
+; *** Format Window
+;
+MSG_FORMAT_WINDOW_TITLE
+Formatear volumen %s
+; Format Volume %s
+;
+MSG_FORMAT_MENU_PROJECT
+Formatear
+; Format
+;
+MSG_FORMAT_MENU_QUIT
+Salir
+; Quit
+;
+MSG_FORMAT_ERROR
+Error dando formato
+; Formatting error
+;
+MSG_FORMAT_FORMATING
+Formateando...
+; Formatting...
+;
+MSG_FORMAT_ERROR_RESERVED
+Esta etiqueta está reservada por el sistema. Por favor, use otro nombre.
+; This label is reserved by the system. Please use another name.
+;
+MSG_FORMAT_ERROR_NOTHING
+Debe introducir una etiqueta válida para\nel dispositivo que desea formatear.
+; You must supply a valid label name for\nthe device to format. You supplied nothing.
+;
+MSG_FORMAT_ERROR_CANNOT
+No se puede dar formato al dispositivo.
+; This device cannot be formatted.
+;
+MSG_FORMAT_REALLY
+¿Realmente desea formatear\n%s?
+; Do you really want to format\n%s ?
+;
+MSG_FORMAT_LABEL
+_Etiqueta:
+; _Label:
+;
+MSG_FORMAT_LABEL_HELP
+Este nombre se usará como etiqueta para el volumen.
+; This name will be used as name for the volume.
+;
+MSG_FORMAT_FILESYSTEM
+Sistema de ficheros:
+; Filesystem:
+;
+MSG_FORMAT_FILESYSTEM_HELP
+Se utilizará este sistema de ficheros.
+; This filesystem will be used.
+;
+MSG_FORMAT_STATUS
+Estado:
+; Status:
+;
+MSG_FORMAT_STATUS_HELP
+Este es el estado actual del volumen.
+; This is the current status of the volume.
+;
+MSG_FORMAT_GENERAL_GROUP
+General
+; General
+;
+MSG_FORMAT_CREATE_ICON
+Crear _icono
+; Create _icon
+;
+MSG_FORMAT_CREATE_ICON_HELP
+Al formatear la unidad, se creará un icono para ella.
+; An icon for the drive will be created during format process.
+;
+MSG_FORMAT_SPECIFIC_GROUP
+Específico
+; Specific
+;
+MSG_FORMAT_CASE_SENSITIVE
+Distinguir entre _mayúsculas y minúsculas
+; Case sensiti_ve
+;
+MSG_FORMAT_CASE_SENSITIVE_HELP
+Si se activa, el sistema distinguirá entre mayúsculas y minúsculas en los nombres de fichero. Por ejemplo, "Datos" y "datos" se considerarán nombres distintos.
+; Interpret filenames case sensitive (e.g. "Foobar" would be a different file / directory than "foobar").
+;
+MSG_FORMAT_RECYCLED
+Crear el directorio "._recycled"
+; _Recycled
+;
+MSG_FORMAT_RECYCLED_HELP
+Si se activa, se creará el directorio ".recycled". Este directorio contiene los últimos ficheros borrados. Su comportamiento puede configurarse para cada volumen usando los ajustes del sistema.
+; Create a ".recycled" directory. This directory contains all currently deleted files. Further configuration for each volume is possible in the MorphOS System Preferences.
+;
+MSG_FORMAT_SHOWRECYCLED
+Mostrar el directorio ".rec_ycled"
+; Show rec_ycled
+;
+MSG_FORMAT_SHOWRECYCLED_HELP
+Normalmente el directorio ".recycled" es invisible y solo es accesible desde la consola de comandos. Usando esta opción se hace visible.
+; Makes the ".recycled" directory visible or invisible. If its invisible it can only be accessed from command line.
+;
+MSG_FORMAT_FORMATTED
+Formateado
+; Formatted
+;
+MSG_FORMAT_UNFORMATTED
+Sin formato
+; Unformatted
+;
+MSG_FORMAT_PREPARING
+Preparando...
+; Preparing...
+;
+MSG_FORMAT_QUICK
+Forma_to rápido...
+; _Quick Format...
+;
+MSG_FORMAT_QUICK_HELP
+Solo se escribirán los datos esenciales. ATENCIÓN: ¡Con herramientas específicas es posible recuperar los datos de unidades a las que se les haya dado formato rápido!
+; Only the minimum required data will be written to media. ATTENTION: Special tools are able to retrieve data from such formatted drives!
+;
+MSG_FORMAT
+_Formatear...
+; _Format...
+;
+MSG_FORMAT_HELP
+¡Todos los datos se sobrescribirán completamente! Es un proceso lento, pero ELIMINA toda la información en la unidad.
+; The entire media will be overwritten! This will take a lot of time, but destroys all data on drive!
+;
+MSG_FORMAT_AND_VERIFY
+Formatear y _verificar...
+; Format & _Verify...
+;
+MSG_FORMAT_AND_VERIFY_HELP
+¡Todos los datos se sobrescribirán y serán ELIMINADOS completamente! Además, se comprobará la integridad de la unidad.
+; The entire media will be overwritten and old data will be wiped out! In addition to that the written data will be read back to check media integrity.
+;
+MSG_FORMAT_CLOSE
+_Cerrar
+; _Close
+;
+MSG_FORMAT_CLOSE_HELP
+La ventana se cerrará sin realizar ninguna acción.
+; Window gets closed without any action.
+;
+; *** Rename Window
+;
+MSG_RENAME_WINDOW_TITLE
+Renombrar
+; Rename
+;
+MSG_RENAME_NEW_NAME
+\033c\033bNuevo nombre:
+; \033c\033bNew name:
+;
+MSG_RENAME_NEW_NAME_HELP
+Por favor, introduzca aquí el nuevo nombre.
+; Enter the new name here.
+;
+MSG_RENAME_RENAME
+_Renombrar
+; _Rename
+;
+MSG_RENAME_RENAME_HELP
+El nuevo nombre especificado en este campo de texto reemplazará al anterior.
+; The name specified within the text field in this window will be used as new name.
+;
+MSG_RENAME_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_RENAME_CANCEL_HELP
+Cancela el cambio de nombre y cierra la ventana.
+; Aborts the rename operation. The window will be closed.
+;
+; *** Appclass
+;
+MSG_DELETE_TITLE
+Eliminando...
+; Deleting...
+;
+MSG_DELETE_CONFIRM
+¿Realmente desea eliminar\n%s?
+; Do you really want to delete\n%s ?
+;
+MSG_DELETE_CONFIRM_MULTIPLE
+¿Realmente desea eliminar\nlos %lu elementos seleccionados?
+; Do you really want to delete\nselected items (%lu) ?
+;
+MSG_TRASH_TITLE
+Moviendo a la papelera...
+; Moving to Trashcan...
+;
+MSG_TRASH_CONFIRM
+¿De verdad quiere enviar a la papelera \n%s ?
+; Do you really want to trash\n%s ?
+;
+MSG_TRASH_CONFIRM_MULTIPLE
+¿De verdad quiere enviar a la papelera\nlos elementos seleccionados (%lu) ?
+; Do you really want to trash\nselected items (%lu) ?
+;
+; *** Icon Information Window
+;
+MSG_INFOWIN_OLD_AMIGA_ICON
+\033cIcono clásico de Amiga
+; \033cClassic Amiga icon
+;
+MSG_INFOWIN_NEWICON
+\033cNewicon
+; \033cNewicon
+;
+MSG_INFOWIN_GLOWICON
+\033cGlowicon
+; \033cGlowicon
+;
+MSG_INFOWIN_PNGICON
+\033cIcono PNG
+; \033cPNG icon
+;
+MSG_INFOWIN_DATATYPEICON
+\033cIcono basado en Datatypes
+; \033cDatatype icon
+;
+MSG_INFOWIN_SVGICON
+\033cIcono SVG
+; \033cSVG icon
+;
+MSG_INFOWIN_TYPE_TOOL_PROJECT
+_Tipo:
+; _Type:
+;
+MSG_INFOWIN_TYPE_TOOL_PROJECT_HELP
+Una "Herramienta" es un programa ejecutable. Un "Proyecto" es un fichero creado por una herramienta, a la que se hace mención dentro del icono para que pueda ser abierto nuevamente.
+; A Tool is a program. A Project is a file created by a tool, whose path or name is embedded within the icon so it can be opened again.
+;
+MSG_INFOWIN_SCRIPT
+Secuenc_ia de comandos
+; Scr_ipt
+;
+MSG_INFOWIN_SCRIPT_HELP
+Una secuencia de comandos, o script, de MorphOS es un fichero que contiene órdenes de comandos que se ejecutan secuencialmente. Habitualmente se usan para automatizar tareas aunque pueden llegar a \
+formar pequeños "programas". Si se establece este bit se podrá ejecutar directamente.
+; A MorphOS script is a file containing batch commands. It is directly executable if that bit is set.
+;
+MSG_INFOWIN_ARCHIVED
+_Archivado
+; _Archived
+;
+MSG_INFOWIN_ARCHIVED_HELP
+El bit de archivado lo establecen los programas de copia de seguridad para indicar que el fichero ha sido procesado. Se desactiva automáticamente cuando se modifique el fichero, así se puede \
+saber rápidamente qué ficheros han cambiado.
+; The archived bit is set by archiving and backup programs to tell the file has been processed. It is automatically cleared when the file is modified so one can quickly know which files changed.
+;
+MSG_INFOWIN_READABLE
+Lectu_ra
+; _Readable
+;
+MSG_INFOWIN_READABLE_HELP
+El bit de lectura permite que un fichero sea legible. No tiene mucho sentido dejarlo desactivado.
+; The readable bit allows a file to be read. It doesn't make much sense to not have it set.
+;
+MSG_INFOWIN_WRITABLE
+_Escritura
+; _Writable
+;
+MSG_INFOWIN_WRITABLE_HELP
+El bit de escritura permite que un fichero pueda ser modificado. Se puede desactivar para evitar escribir accidentalmente en un fichero.
+; The writable bit allows a file to be written to. This can be used to prevent accidental writes to a file.
+;
+MSG_INFOWIN_EXECUTABLE
+E_jecución
+; _Executable
+;
+MSG_INFOWIN_EXECUTABLE_HELP
+El bit de ejecución permite que un fichero sea cargado y se ejecute (siempre y cuando se trate de un programa). No tiene mucho sentido tenerlo desactivado.
+; The executable bit allows a file to be loaded and run, provided it is a program. It doesn't make much sense to not have it set.
+;
+MSG_INFOWIN_DELETABLE
+_Borrado
+; Deleta_ble
+;
+MSG_INFOWIN_DELETABLE_HELP
+El bit de borrado permite que un fichero sea eliminado. Se emplea para evitar borrados accidentales. Sin embargo, sigue siendo posible sobrescribir el fichero.
+; The deletable bit allows a file to be deleted. This can be used to prevent accidental deletions. It is still possible to write to the file, though.
+;
+MSG_INFOWIN_TOOL
+Herramienta
+; Tool
+;
+MSG_INFOWIN_PROJECT
+Proyecto
+; Project
+;
+MSG_INFOWIN_DISK_DISK
+Disco:
+; Disk:
+;
+MSG_INFOWIN_DISK_DISK_HELP
+Muestra el nombre del disco.
+; Shows the disk name.
+;
+MSG_INFOWIN_DISK_SIZE
+Tamaño:
+; Size:
+;
+MSG_INFOWIN_DISK_SIZE_HELP
+Muestra el tamaño de la unidad.
+; Shows the size of the media.
+;
+MSG_INFOWIN_DISK_USED
+Usado:
+; Used:
+;
+MSG_INFOWIN_DISK_USED_HELP
+Muestra en bytes la cantidad de espacio de almacenamiento usado.
+; Shows number of bytes currently in use.
+;
+MSG_INFOWIN_DISK_FREE
+Libre:
+; Free:
+;
+MSG_INFOWIN_DISK_FREE_HELP
+Muestra en bytes la cantidad de espacio de almacenamiento disponible.
+; Shows number of bytes currently available.
+;
+MSG_INFOWIN_DISK_FILESYSTEM
+Sistema de ficheros:
+; Filesystem:
+;
+MSG_INFOWIN_DISK_FILESYSTEM_HELP
+Aquí se muestra el tipo de sistema de ficheros del volumen, siempre que pueda detectarse.
+; This is the filesystem type, if it can be detected.
+;
+MSG_INFOWIN_DISK_TYPE
+Tipo:
+; Type:
+;
+MSG_INFOWIN_DISK_TYPE_HELP
+Muestra el tipo de unidad.
+; Shows the media type.
+;
+MSG_INFOWIN_DISK_BLOCKSIZE
+Tamaño de bloque:
+; Blocksize:
+;
+MSG_INFOWIN_DISK_BLOCKSIZE_HELP
+Indica el tamaño de bloque del sistema de ficheros. Un bloque es la unidad mínima de almacenamiento y asignación de datos.
+; Granularity of the filesystem. A block is the minimum size taken by a file.
+;
+MSG_INFOWIN_DISK_STATUS
+Estado:
+; Status:
+;
+MSG_INFOWIN_DISK_STATUS_HELP
+El estado del sistema de ficheros puede ser uno de los siguientes:\n\n\033bProtegido contra escritura\033n\nEl volumen está físicamente protegido\ncontra escritura.\n\n\033bValidando\033n\nEl volumen \
+es inconsistente y el sistema de ficheros\nestá intentando recuperarlo a un estado seguro. El volumen\npuede ser leído pero no modificarse.\n\n\033bVálido\033n\nEl volumen es correcto y puede \
+utilizarse normalmente.
+; The filesystem status can be one of:\n\n\033bwrite protected\033n\nthe volume is physically protected\nagainst writes.\n\n\033bvalidating\033n\nthe volume is inconsistent and the\nfilesystem is \
+; currently trying to\nbring it to a safe state. The volume\ncan be read from but not written to.\n\n\033bvalidated\033n\nthe volume is valid and can be fully used.
+;
+MSG_INFOWIN_DISK_FEATURES
+Características:
+; Features:
+;
+MSG_INFOWIN_DISK_FEATURES_HELP
+Estas son las características actuales:\n\n\033bFicheros grandes\033n\nEl volumen admite ficheros mayores de 2GB.\n\n\033bDistingue mayúsculas de minúsculas\033n\nEl volumen distinguirá los caracteres \
+en mayúsculas\nde los que están en minúsculas.\nNo se recomienda el uso de este tipo de volúmenes.
+; This lists the current features:\n\n\033blarge files\033n\nthe volume supports files larger than 2GB.\n\n\033bcase sensitive\033n\nthe volume is case sensitive. It is\nnot recommended to use such \
+; volumes.
+;
+MSG_INFOWIN_FILES
+Ficheros:
+; Files:
+;
+MSG_INFOWIN_FILES_HELP
+Muestra el número de ficheros dentro del directorio.
+; Shows the number of files inside the directory.
+;
+MSG_INFOWIN_DIRS
+Directorios:
+; Dirs:
+;
+MSG_INFOWIN_DIRS_HELP
+Muestra el número de directorios que hay dentro.
+; Shows the number of directories inside.
+;
+MSG_INFOWIN_HARDLINKS
+Enlaces duros:
+; Hardlinks:
+;
+MSG_INFOWIN_HARDLINKS_HELP
+Muestra el número de enlaces duros dentro del directorio.
+; Shows the number of hardlinks inside the directory.
+;
+MSG_INFOWIN_SOFTLINKS
+Enlaces simbólicos:
+; Softlinks:
+;
+MSG_INFOWIN_SOFTLINKS_HELP
+Muestra el número de enlaces simbólicos dentro del directorio.
+; Shows the number of softlinks inside the directory.
+;
+MSG_INFOWIN_LAST_CHANGED
+Modificado:
+; Modified:
+;
+MSG_INFOWIN_LAST_CHANGED_HELP
+Muestra la última vez que se modificó el fichero, directorio o volumen.
+; Show when file, drawer or volume was changed the last time.
+;
+MSG_INFOWIN_COMMENT
+Comentario:
+; Comment:
+;
+MSG_INFOWIN_COMMENT_HELP
+Este es el comentario del fichero.
+; This is the DOS file comment.
+;
+MSG_INFOWIN_BLOCKS
+Bloques:
+; Blocks:
+;
+MSG_INFOWIN_BLOCKS_HELP
+Número de bloques del sistema de ficheros ocupados por el fichero. Normalmente un bloque ocupa 512 bytes.
+; Number of filesystem blocks taken by the file. A block is typically 512 bytes.
+;
+MSG_INFOWIN_SIZE
+Tamaño:
+; Size:
+;
+MSG_INFOWIN_SIZE_HELP
+Tamaño del fichero. Puede no coincidir exactamente con el tamaño real, ya que los sistemas de ficheros trabajan con bloques de tamaño fijo.
+; Size of the file. This might not be the exact size taken from the storage as filesystems usually work using fixed block sizes.
+;
+MSG_INFOWIN_SIZEONDISK
+Tamaño en disco:
+; Size on disk:
+;
+MSG_INFOWIN_SIZEONDISK_HELP
+Espacio real que ocupa el fichero en disco, según el tamaño del bloque.
+; Space really taken by the file on the disk, which depends on the blocksize.
+;
+MSG_INFOWIN_STACK
+Pila:
+; Stack:
+;
+MSG_INFOWIN_STACK_HELP
+El tamaño de pila del ejecutable, especificado en bytes. Una pila es un área de memoria utilizada por el programa para almacenar sus datos. Si este requiere un tamaño de pila determinado, esto aparecerá \
+reseñado en la documentación del programa. La mayoría de los programas configuran automáticamente la pila, por lo que normalmente no necesita preocuparse por este campo.
+; Stack size of the executable in bytes. A stack is an area of memory used by the executable to store private data. Special requirements regarding its size should be listed in the executable's \
+; documentation although most executables set the stack size by themselves so you don't have to bother about this field.
+;
+MSG_INFOWIN_CREATED
+Creado:
+; Created:
+;
+;
+MSG_INFOWIN_CREATED_HELP
+Fecha en que fue creado el volumen.
+; Date the volume was created.
+;
+MSG_INFOWIN_TOOLTYPES
+Parámetros del icono:
+; Tooltypes:
+;
+MSG_INFOWIN_TOOLTYPES_HELP
+Estos son los parámetros adicionales del icono.
+; These are the icons tool types.
+;
+MSG_INFOWIN_STATUS_WRITE_PROTECTED
+protegido contra escritura
+; write protected
+;
+MSG_INFOWIN_STATUS_VALIDATING
+validando
+; validating
+;
+MSG_INFOWIN_STATUS_VALIDATED
+válido
+; validated
+;
+MSG_INFOWIN_FLAGS_LARGE_FILES
+ficheros grandes
+; large files
+;
+MSG_INFOWIN_FLAGS_CASE_SENSITIVE
+distingue mayúsculas de minúsculas
+; case sensitive
+;
+MSG_INFOWIN_FLAGS_NONE
+ninguna
+; none
+;
+MSG_INFOWIN_TYPE_NOMEDIA
+No hay medios de almacenamiento
+; No media
+;
+MSG_INFOWIN_SIZE_UNKNOWN
+desconocido
+; unknown
+;
+MSG_INFOWIN_VERSION_SEARCHING
+Buscando...
+; Searching...
+;
+MSG_INFOWIN_VERSION
+_Versión:
+; _Version:
+;
+MSG_INFOWIN_VERSION_HELP
+Ofrece información sobre los números de versión y revisión, la fecha de creación y, si existe, información de copyright.
+; Scans the file for a version string which gives informations about the version and revision numbers, when the file was built and possible copyright informations.
+;
+MSG_INFOWIN_MD5_COMPUTING
+Calculando...
+; Computing...
+;
+MSG_INFOWIN_MD5SUM
+_MD5:
+; _MD5:
+;
+MSG_INFOWIN_MD5_HELP
+Calcula el valor MD5 del fichero. Es muy útil para verificaciones de integridad, ya que ficheros idénticos generan siempre el mismo valor.
+; Computes an MD5 hash of the file's content. Can be used to check the integrity of a file as the hash is always the same for exactly identical files.
+;
+MSG_INFOWIN_DEFAULT_TOOL
+Herramienta por de_fecto:
+; De_fault Tool:
+;
+MSG_INFOWIN_DEFAULT_TOOL_HELP
+Este programa se ejecutará con este fichero como argumento al abrir el icono.
+; This program will be started along with this file as argument when opening the file.
+;
+MSG_INFOWIN_DEFAULT_TOOL_SELECT
+Seleccione una herramienta por defecto
+; Select a default tool
+;
+MSG_INFOWIN_DEVICETYPE_DIRECT_ACCESS
+acceso directo
+; direct access
+;
+MSG_INFOWIN_DEVICETYPE_SEQUENTIAL_ACCESS
+acceso secuencial
+; sequential access
+;
+MSG_INFOWIN_DEVICETYPE_PRINTER
+Impresora
+; printer
+;
+MSG_INFOWIN_DEVICETYPE_PROCESSOR
+Procesador
+; processor
+;
+MSG_INFOWIN_DEVICETYPE_WORM
+Unidad WORM
+; worm
+;
+MSG_INFOWIN_DEVICETYPE_CDROM
+CD-ROM
+; CD-ROM
+;
+MSG_INFOWIN_DEVICETYPE_SCANNER
+Escáner
+; scanner
+;
+MSG_INFOWIN_DEVICETYPE_OPTICAL_DISK
+Disco óptico
+; optical disk
+;
+MSG_INFOWIN_DEVICETYPE_MEDIUM_CHANGER
+Cargador de discos múltiple
+; medium changer
+;
+MSG_INFOWIN_DEVICETYPE_NETWORK
+Red
+; network
+;
+MSG_INFOWIN_DEVICETYPE_GRAPHICS
+Gráficos
+; graphics
+;
+MSG_INFOWIN_DEVICETYPE_UNKNOWN
+Desconocido
+; unknown
+;
+MSG_INFOWIN_DEVICETYPE_NA
+N / D
+; N/A
+;
+MSG_INFOWIN_WINDOW_TITLE_VOLUME
+Información: %s (Volumen)
+; Info: %s (Volume)
+;
+MSG_INFOWIN_WINDOW_TITLE_DRAWER
+Información: %s (Directorio)
+; Info: %s (Drawer)
+;
+MSG_INFOWIN_WINDOW_TITLE_TOOL
+Información: %s (Herramienta)
+; Info: %s (Tool)
+;
+MSG_INFOWIN_WINDOW_TITLE_PROJECT
+Información: %s (Proyecto)
+; Info: %s (Project)
+;
+MSG_INFOWIN_BYTES
+%llu bytes
+; %llu bytes
+;
+MSG_INFOWIN_MBYTES_BYTES
+%s (%llu bytes)
+; %s (%llu bytes)
+;
+MSG_INFOWIN_NEW
+_Nuevo
+; _New
+;
+MSG_INFOWIN_NEW_HELP
+Añade un nuevo parámetro de icono a la lista.
+; Add new tool type to list.
+;
+MSG_INFOWIN_DEL
+Eli_minar
+; _Delete
+;
+MSG_INFOWIN_DEL_HELP
+Elimina el parámetro de icono seleccionado de la lista.
+; Remove active tool type from list.
+;
+MSG_INFOWIN_SCAN
+Capacidad total:
+; Total Size:
+;
+MSG_INFOWIN_SCAN_HELP
+Pulse aquí para realizar una exploración recursiva del directorio y obtener su capacidad, así como el número, tipo y tamaño total de los ficheros que contiene.
+; Does a recursive scan of the directory to compute the number, type and total size of the files it contains.
+;
+MSG_INFOWIN_SAVE
+_Guardar
+; _Save
+;
+MSG_INFOWIN_SAVE_HELP
+Guarda los ajustes realizados dentro del fichero del icono.
+; Store settings into icon file.
+;
+MSG_INFOWIN_CANCEL
+Cance_lar
+; Cance_l
+;
+MSG_INFOWIN_CANCEL_HELP
+Descarta cualquier ajuste realizado al icono y cierra la ventana.
+; Discard icon setup and close window.
+;
+MSG_INFOWIN_CREATE_ICON_REQ
+El guardado de metadatos requiere un icono.\n¿Desea crearlo ahora?
+; Saving meta data requires an icon file.\nReally create an icon now?
+;
+MSG_INFOWIN_CREATE_ICON_GAD
+Crear ic_ono
+; Create ic_on
+;
+MSG_INFOWIN_CREATE_ICON_HELP
+Crea un icono en el disco.
+; Create an icon file on disk.
+;
+MSG_INFOWIN_USE_DEFAULT_ICON_GAD
+Icono por defect_o
+; _Get default
+;
+MSG_INFOWIN_USE_DEFAULT_ICON_HELP
+Restaura el icono por defecto.
+; Reset to default icon.
+;
+; *** Make Directory Window
+;
+MSG_MAKEDIR_WINDOWTITLE
+Crear directorio
+; create a new directory
+;
+MSG_MAKEDIR_ENTERDIRECTORYNAME
+\033c\033bIntroduzca el nombre del directorio:
+; \033c\033bDirectory Name:
+;
+MSG_MAKEDIR_ENTER_DIRECTORYNAME_HELP
+Aquí se especifica el nombre del directorio a crear. Por favor, tenga en cuenta que no se permiten caracteres tales como "/" y ":".
+; Here the name of the new drawer gets specified. Please note, that characters like "/" and ":" are not allowed.
+;
+MSG_MAKEDIR_UNNAMED
+Directorio nuevo
+; Unnamed
+;
+MSG_MAKEDIR_WITHICON
+Con _icono
+; _With Icon
+;
+MSG_MAKEDIR_WITHICON_HELP
+Se creará un directorio con su correspondiente fichero de icono.
+; A drawer and icon combination will be created.
+;
+MSG_MAKEDIR_WITHOUTICON
+Sin ic_ono
+; With_out Icon
+;
+MSG_MAKEDIR_WITHOUTICON_HELP
+Se creará un directorio sin icono.
+; A drawer without icon will be created.
+;
+MSG_MAKEDIR_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_MAKEDIR_CANCEL_HELP
+La ventana se cerrará sin realizar ninguna acción.
+; The window get's closed without any further action.
+;
+MSG_MAKEDIR_TITLE
+Ambient · Crear directorio
+; Ambient · Create directory
+;
+MSG_MAKEDIR_ERRORMSG
+No se ha podido crear el directorio '%s'.\nError de DOS: %S (#%N).
+; Couldn't create directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_MAKEDIR_RETRYCANCEL
+*_Reintentar|_Cancelar
+; *_Retry|_Cancel
+;
+; *** Exchange Window
+;
+MSG_CX_MENU_PROJECT
+Exchange
+; Exchange
+;
+MSG_CX_MENU_QUIT
+Salir
+; Quit
+;
+MSG_CX_SHOW_INTERFACE
+Mo_strar interfaz
+; _Show Interface
+;
+MSG_CX_SHOW_INTERFACE_HELP
+Abre el GUI de la Commodity seleccionada.
+; Opens the GUI of the selected Commodity.
+;
+;
+MSG_CX_HIDE_INTERFACE
+_Ocultar interfaz
+; _Hide Interface
+;
+MSG_CX_HIDE_INTERFACE_HELP
+Cierra el GUI de la Commodity seleccionada.
+; Closes the GUI of the selected Commodity.
+;
+; MSG_CX_STATE is not displaced, so just use _x for hotkey support.
+MSG_CX_STATE
+_A
+; _A
+;
+MSG_CX_STATUS_HELP
+Activa o desactiva la Commodity seleccionada.
+; Here you can activate or deactivate the selected Commodity.
+;
+MSG_CX_ACTIVE
+Activada
+; Active
+;
+MSG_CX_INACTIVE
+Desactivada
+; Inactive
+;
+MSG_CX_REMOVE
+Finaliza_r
+; _Remove
+;
+MSG_CX_REMOVE_HELP
+Se finalizará la ejecución de la Commodity seleccionada si es posible.
+; The selected commodity will be removed if possible.
+;
+; *** Execute window
+;
+MSG_EXEC_TITLE
+Ambient · Ejecutar
+; Ambient · Execute
+;
+MSG_EXEC_INFO
+\033c\033bIntroduzca el comando y sus argumentos:
+; \033c\033bCommand and its arguments:
+;
+MSG_EXEC_ASL_TITLE
+Seleccione el comando
+; Find Command
+;
+MSG_EXEC_EXECUTE
+_Ejecutar
+; _Execute
+;
+MSG_EXEC_EXECUTE_HELP
+El comando introducido en el campo de texto será ejecutado.
+; The command typed into the text field will be executed.
+;
+MSG_EXEC_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_EXEC_CANCEL_HELP
+La ventana de ejecución se cerrará sin ninguna acción.
+; The execute window will be closed without any action.
+;
+MSG_EXEC_ERROR_TITLE
+Error de ejecución en Ambient
+; Ambient Execute Error
+;
+MSG_EXEC_ERROR_OPENOUTPUTSTREAMFAILED
+Ha fallado la apertura del dispositivo de redirección de salida.
+; Failed to open output stream.
+;
+MSG_EXEC_ERROR_OPENINPUTSTREAMFAILED
+Ha fallado la apertura del dispositivo de redirección de entrada.
+; Failed to open input stream.
+;
+MSG_EXEC_CMENU_HISTORY_TITLE
+Histórico de comandos
+; Command history
+;
+MSG_EXEC_CMENU_HISTORY_CLEARALL
+Borrar todo
+; Clear all
+;
+MSG_EXEC_CMENU_HISTORY_CLEARACTIVE
+Borrar activos
+; Clear active
+;
+MSG_EXEC_COMMAND_HELP
+Es posible utilizar comandos internos o externos (precedido de una comilla simple, por ejemplo 'Exchange) e incluso URLs como "http://", "ftp://", "gopher://", "https://", "telnet://", "irc://", \
+"news://", "mailto:", "ftp." o "www.".
+; You can use external commands and also internal commands (preceding with a single quote, f.e 'Exchange) or even open urls like "http://", "ftp://", "gopher://", "https://", "telnet://", "irc://", \
+; "news://", "mailto:", "ftp." or "www.".
+;
+; PrefsWin_BackGroundClass.c (prefswin_backgroundclass.c)
+;
+MSG_PREFSWIN_BACKGROUND_DESKTOP
+Escritorio
+; Desktop
+;
+MSG_PREFSWIN_BACKGROUND_MODE
+_Modo:
+; _Mode:
+;
+MSG_PREFSWIN_BACKGROUND_MODE_HELP
+Cambia la manera en que se muestra el fondo.
+; Changes the way the background is displayed.
+;
+MSG_PREFSWIN_BACKGROUND_MODE_COLOR
+Color
+; Color
+;
+MSG_PREFSWIN_BACKGROUND_MODE_COLOR_SELECT
+Seleccione el color del fondo
+; Select a background color
+;
+MSG_PREFSWIN_BACKGROUND_MODE_TILED
+Mosaico
+; Tiled
+;
+MSG_PREFSWIN_BACKGROUND_MODE_CENTERED
+Centrado
+; Centered
+;
+MSG_PREFSWIN_BACKGROUND_MODE_SCALED
+Escalado
+; Scaled
+;
+MSG_PREFSWIN_BACKGROUND_MODE_STRETCHED
+Ajustado a medida
+; Stretched
+;
+MSG_PREFSWIN_BACKGROUND_MODE_ZOOMED
+Ampliado
+; Zoomed
+;
+MSG_PREFSWIN_BACKGROUND_FILE
+_Fichero:
+; _File:
+;
+MSG_PREFSWIN_BACKGROUND_FILE_HELP
+Ubicación de la imagen que se mostrará como fondo. Especifique un directorio y seleccione una imagen.
+; Path to the picture to be displayed as background. Specify a directory and pick a picture of your choice from its content.
+;
+MSG_PREFSWIN_BACKGROUND_ROOT_REFRESH_DELAY
+C_ambiar fondo de pantalla cada:
+; C_hange background after:
+;
+MSG_PREFSWIN_BACKGROUND_ROOT_REFRESH_DELAY_HELP
+Si en lugar de una imagen como fondo de pantalla se establece un directorio, todas las imágenes presentes dentro de él se utilizarán de manera aleatoria. Al introducir un valor en este campo, las imágenes irán alternándose con la frecuencia indicada en el mismo.
+; If the background file is just a drawer all images inside will randomly used. By setting a refresh delay image will change after a specific amount of time.
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS
+Ventanas
+; Windows
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS_MODE
+M_odo:
+; M_ode:
+;
+MSG_PREFSWIN_BACKGROUND_WINDOWS_FILE
+F_ichero:
+; F_ile:
+;
+MSG_PREFSWIN_BACKGROUND_REQUESTER
+Seleccione el fondo de escritorio...
+; Background selection...
+;
+; bgrefreshdelaysliderclass.c
+;
+MSG_BGREFRESHSLIDERCLASS_NEVER
+Nunca
+; Never
+;
+MSG_BGREFRESHSLIDERCLASS_MINUTES
+%ld min(s)
+; %ld minute(s)
+;
+MSG_BGREFRESHSLIDERCLASS_HOURS
+%ld hora(s)
+; %ld hour(s)
+;
+MSG_BGREFRESHSLIDERCLASS_DAYS
+%ld día(s)
+; %ld day(s)
+;
+; *** Prefswin Icondisplay
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION
+Selección
+; Selection
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT
+Efecto al seleccionar:
+; Selection effect:
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT
+Tintar
+; Tint
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_REQ
+Seleccione el color para el efecto de tintado.
+; Select a color for tint effect.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_BLUR
+Desenfocar
+; Blur
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_BRIGHTEN
+Aclarar
+; Brighten
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_DELTA
+Delta
+; Delta
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_DARKEN
+Oscurecer
+; Darken
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_GREY
+Máscara gris
+; Grey
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_NEGATIVE
+Negativo
+; Negative
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_NEGATIVE_FADE
+Negativo con fundido
+; Negative Fade
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_FADE
+Tintado con fundido
+; Tint Fade
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTION_EFFECT_TINT_FADE_REQ
+Seleccione el color para el efecto de tintado con fundido.
+; Select a color for tintfade effect.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECTEFFECT_HELP
+Efecto a aplicar al seleccionar iconos.
+; Effect to apply to mark selected icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT
+Color al s_eleccionar un icono:
+; S_elect color:
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT_HELP
+Especifica el color al seleccionar un icono.
+; Specifies the color of an selected icon.
+;
+MSG_PREFSWIN_ICONDISPLAY_SELECT_TITLE
+Seleccione el color para los iconos seleccionados
+; Select 'Icon select' Color
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO
+Color del lazo de se_lección:
+; _Lasso color:
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO_HELP
+Especifica el color del lazo de selección que se utiliza para seleccionar varios iconos simultáneamente.
+; Color of the lasso used to select multiple icons with the mouse.
+;
+MSG_PREFSWIN_ICONDISPLAY_LASSO_TITLE
+Seleccione el color del lazo de selección
+; Select Lasso Color
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK
+Color al _soltar el icono:
+; Drop mar_k:
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK_HELP
+Especifica el color del icono cuando actúa como destino en una operación de arrastrar y soltar sobre él.
+; Specifies the color of active icon drop marks.
+;
+MSG_PREFSWIN_ICONDISPLAY_DROPMARK_TITLE
+Seleccione el color para soltar un icono
+; Select Drop Mark Color
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE
+Escalado
+; Resizing
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MINSIZE
+Tamaño mí_nimo:
+; Mi_nimum size:
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MINSIZE_HELP
+Establece el tamaño mínimo de los iconos. El icono se ajustará al tamaño definido si es necesario.
+; Minimum size of an icon. The icon will be stretched if needed.
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MAXSIZE
+Tamaño má_ximo:
+; Ma_ximum size:
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MAXSIZE_HELP
+Establece el tamaño máximo de los iconos. El icono se ajustará al tamaño definido si es necesario.
+; Maximum size of an icon. The icon will be shrank if needed.
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MICRO
+Diminuto  (16x16)
+; Micro   (16x16)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_SMALL
+Pequeño   (24x24)
+; Small   (24x24)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_MEDIUM
+Mediano   (32x32)
+; Medium   (32x32)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_LARGE
+Grande    (48x48)
+; Large   (48x48)
+;
+MSG_PREFSWIN_ICONDISPLAY_RESIZE_HUGE
+Enorme    (64x64)
+; Huge   (64x64)
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT
+Representación del texto
+; Text rendering
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE
+_Modo:
+; _Mode:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_HELP
+Cambia la manera en que se muestra el texto del icono.
+; Changes the way the icon text is displayed.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_NORMAL
+Normal
+; Normal
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_SHADOW
+Sombreado
+; Shadow
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_ALPHASHADOW
+Sombreado con máscara
+; Alpha Shadow
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_OUTLINE
+Contorno
+; Outline
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_BACKGROUND
+Fondo
+; Background
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_MULTICOLOR
+Multicolor
+; Multicolor
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_MODE_GRADIENT
+Gradiente
+; Gradient
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT
+Tipo de let_ra:
+; _Font:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT_HELP
+Tipo de letra utilizado para mostrar los iconos grandes.
+; Big icon display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_FONT_REQ
+Tipo de letra:
+; Font
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT
+Tipo de letra peque_ño:
+; Small font_:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT_HELP
+Tipo de letra utilizado para mostrar los iconos pequeños.
+; Small icon display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_SMALLFONT_REQ
+Tipo de letra pequeño:
+; Small font
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR
+C_olor:
+; C_olor:
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR_HELP
+Aquí puede seleccionar el color de texto de los iconos del escritorio.
+; Here you can select the icon text color for desktop icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTCOLOR_TITLE
+Seleccione el color del escritorio.
+; Select Desktop color.
+;
+; MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK is not visible, so just define a logic _x hotkey
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK
+_b
+; _b
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK_HELP
+Aquí puede seleccionar el color del fondo para los iconos del escritorio.
+; Here you can select the icon background color for desktop icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_DESKTEXTBACK_TITLE
+Color de fondo del escritorio
+; Desktop background color
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT
+Tipo de let_ra:
+; _Font:
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT_HELP
+Tipo de letra para las ventanas.
+; Window display font.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTFONT_REQ
+Tipo de letra
+; Font
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR
+C_olor:
+; C_olor:
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR_HELP
+Aquí puede seleccionar el color del texto de los iconos dentro de las ventanas.
+; Here you can select the icon text color for window icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTCOLOR_TITLE
+Seleccione el color del texto para las ventanas
+; Select Text Color for Windows
+;
+; MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK is not visible, to just define _x hotkey
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK
+_b
+; _b
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK_HELP
+Aquí puede seleccionar el color de fondo de los iconos dentro de las ventanas.
+; Here you can select the icon background color for window icons.
+;
+MSG_PREFSWIN_ICONDISPLAY_WINTEXTBACK_TITLE
+Seleccione el fondo del texto para las ventanas
+; Select Text Background for Windows
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_LABELSPACE
+Tamaño de _la etiqueta:
+; _Label space:
+;
+MSG_PREFSWIN_ICONDISPLAY_TEXT_LABELSPACE_HELP
+Tamaño en píxeles del espacio que separa el icono y el texto inferior.
+; Space in pixels between the bottom of the icon and the top of the text beneath.
+;
+MSG_PREFSWIN_ICONDISPLAY_EXTRA_FEATURES
+Características adicionales
+; Extra features
+;
+; PrefsWin_MiscellaneousClass.c (prefswin_miscellaneousclass.c)
+;
+MSG_PREFSWIN_WBSTARTUP
+Directorio de autoarranque
+; Startup
+;
+MSG_PREFSWIN_WBSTARTUP_PATH
+Ruta de_l directorio de autoarranque:
+; _Path to startup directory:
+;
+MSG_PREFSWIN_WBSTARTUP_PATH_HELP
+Indica la ruta del directorio de autoarranque. Los ficheros contenidos en este directorio se ejecutan automáticamente al iniciar el sistema.
+; Path to the Startup directory. Files in that directory are automatically executed upon system boot.
+;
+MSG_PREFSWIN_WBSTARTUP_PATH_REQ
+Ruta del directorio de autoarranque
+; Path to startup directory
+;
+MSG_PREFSWIN_WBSTART_REMEMBER
+Ambient puede recordar:
+; Remember:
+;
+MSG_PREFSWIN_WBSTART_REMEMBER_HELP
+Después de reiniciar el sistema, Ambient puede recordar cualquiera de estas opciones
+; After restarting the system the following will be remembered.
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDIRECTORIES
+D_irectorios abiertos
+; Dra_wers
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDIRECTORIES_HELP
+Esta opción recuerda la disposición de las ventanas de directorio abiertas en Ambient. Tras reiniciar el sistema, estas ventanas se abrirán nuevamente.
+; Remembers opened Ambient drawers. After restarting the system these drawers will be open again.
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDOCUMENTS
+Docu_mentos abiertos
+; Docu_ments
+;
+MSG_PREFSWIN_WBSTART_REMEMBERDOCUMENTS_HELP
+Esta opción recuerda la disposición de los documentos abiertos en Ambient. Tras reiniciar el sistema, estos documentos se abrirán nuevamente.
+; Remembers in Ambient opened documents. After restarting the system these documents will be open again.
+;
+MSG_PREFSWIN_DEFICONS
+Iconos por defecto
+; Default Icons
+;
+MSG_PREFSWIN_DEFICONS_PATH
+Ruta de los iconos por defec_to:
+; Path _to default icons:
+;
+MSG_PREFSWIN_DEFICONS_PATH_HELP
+Indica la ruta de los iconos por defecto del sistema. Estos iconos por defecto se usan para los diferentes tipos de ficheros, directorios y dispositivos.
+; Path to the default icons of the system. These icons are used as default for various filetypes, directories and devices.
+;
+MSG_PREFSWIN_DEFICONS_PATH_REQ
+Ruta de los iconos por defecto
+; Path to default icons
+;
+MSG_PREFSWIN_MISCELLANEOUS
+Otras opciones
+; Miscellaneous
+;
+MSG_PREFSWIN_MISCELLANEOUS_DISPLAYMYMORPHOS
+Mostrar el icono "Mi Morp_hOS"
+; Display M_yMorphOS icon
+;
+MSG_PREFSWIN_MISCELLANEOUS_DISPLAYMYMORPHOS_HELP
+Esta opción permite mostrar u ocultar el icono "Mi MorphOS" en el escritorio.
+; Enables and disables the MyMorphOS icon on desktop.
+;
+MSG_PREFSWIN_MISCELLANEOUS_DOUBLECLICKMYMORPHOS
+Realizar una _doble pulsación en el escritorio abre "Mi MorphOS"
+; _Double click on desktop opens MyMorphOS window
+;
+MSG_PREFSWIN_MISCELLANEOUS_DOUBLECLICKMYMORPHOS_HELP
+Esta opción establece que una doble pulsación en el escritorio abre "Mi MorphOS".
+; Any double click on desktop opens MyMorphOS window.
+;
+MSG_PREFSWIN_MISCELLANEOUS_DRAGDROPMOVE
+_Arrastrar y soltar mueve el fichero en lugar de copiarlo
+; Drag&drop moves files instead of copy
+;
+MSG_PREFSWIN_MISCELLANEOUS_DRAGDROPMOVE_HELP
+Esta opción establece que los ficheros arrastrados y soltados se muevan en lugar de copiarse.
+; Drag & drop moves files instead of copy.
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMOREDEFAULTTOOL
+Reemplazar "M_ore" como herramienta por defecto
+; _Override More default tool
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMOREDEFAULTTOOL_HELP
+Si un icono usa "MORE" como herramienta por defecto, esta opción permite reemplazarla por el visor de texto interno de Ambient.
+; If icons contain the default tool MORE, this option allows to override with Ambient internal text viewer instead.
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMULTIVIEWDEFAULTTOOL
+Reemplazar "Multi_View" como herramienta por defecto
+; Override Multi_View default tool
+;
+MSG_PREFSWIN_MISCELLANEOUS_OVERRIDEMULTIVIEWDEFAULTTOOL_HELP
+Si un icono usa "MULTIVIEW" como herramienta por defecto, esta opción permite reemplazarla por el visor interno de Ambient.
+; If icons contain the default tool MULTIVIEW, this option allows to override with Ambient internal viewer instead.
+;
+MSG_PREFSWIN_MISCELLANEOUS_SHOWCONTEXTIMAGES
+Mo_strar imágenes en el menú contextual
+; S_how images in context menu
+;
+MSG_PREFSWIN_MISCELLANEOUS_SHOWCONTEXTIMAGES_HELP
+Esta opción habilita o deshabilita la visualización de imágenes en el menú contextual.
+; Images in context can be turned off by disabling this option.
+;
+MSG_PREFSWIN_MISCELLANEOUS_CREATEICONFORNEWDRAWER
+C_rear un icono para cada nuevo directorio
+; C_reate icon for new drawer by default
+;
+MSG_PREFSWIN_MISCELLANEOUS_CREATEICONFORNEWDRAWER_HELP
+Esta opción establece que con cada nuevo directorio creado, se creará también su icono.
+; New drawer will automatically get a default drawer icon if this option is enabled.
+;
+MSG_PREFSWIN_MISCELLANEOUS_HIDEDOTFILENAMES
+Ocultar los ficheros cuyo nombre comienzan con un _punto ( . )
+; Hide filenames beginning with a dot ( _. )
+;
+MSG_PREFSWIN_MISCELLANEOUS_HIDEDOTFILENAMES_HELP
+Está opción hace que Ambient no muestre aquellos ficheros cuyo nombre comience con un punto.
+; This option makes Ambient hide any files whose names begin with a dot.
+;
+; *** Prefswin CLI launching
+;
+MSG_PREFSWIN_CLI_COMMANDLINE
+Ajustes de la línea de comandos
+; Command Line Settings
+;
+MSG_PREFSWIN_CLI_DEVICE
+_Ventana de salida:
+; _Output window:
+;
+MSG_PREFSWIN_CLI_DEVICE_HELP
+Dispositivo usado para los mensajes de salida del DOS. Normalmente suele ser CON:
+; Device to use to output DOS messages. Usually a CON:
+;
+MSG_PREFSWIN_CLI_STACKSIZE
+_Tamaño de la pila:
+; Stacksi_ze:
+;
+MSG_PREFSWIN_CLI_STACKSIZE_HELP
+El tamaño de la pila en bytes se utiliza para la ejecución de programas basados en la línea de comandos.
+; Stacksize in bytes to use when launching CLI programs.
+;
+MSG_PREFSWIN_CLI_NEWSHELL
+Argumentos de _NewShell:
+; _Newshell arguments:
+;
+MSG_PREFSWIN_CLI_NEWSHELL_HELP
+Estos argumentos se aplican cuando se lanza una consola Shell desde Ambient.
+; Arguments to use when launching a shell from Ambient.
+;
+; *** Preferences Window - Drag & Drop
+;
+MSG_PREFSWIN_DRAGDROP_DISPLAY_HELP
+Efecto que se aplicará a los iconos que intervienen en una operación de arrastrar y soltar.
+; Effect to apply to icons becoming active for a drag & drop operation.
+;
+; *** Preferences Window - Main
+;
+MSG_PREFSWIN_MAIN_TITLE
+Ajustes de Ambient
+; Ambient Settings
+;
+MSG_PREFSWIN_MAIN_CLIPBOARD_FRAMEIMAGE
+Portapapeles para marcos e imágenes
+; Frame and Image Clipboard
+;
+MSG_PREFSWIN_MAIN_CLIPBOARD_FRAMEIMAGE_HELP
+Este elemento puede utilizarse como un portapapeles para almacenar los marcos y las imágenes. Simplemente arrastre y suelte.
+; This gadget can be used as a clipboard to store the frame and image. Use drag & drop.
+;
+; *** Soundwin
+;
+MSG_SOUNDWIN_PLAY
+Reproducir
+; Play
+;
+MSG_SOUNDWIN_STOP
+Detener
+; Stop
+;
+; *** Mimegroup
+;
+MSG_MIMEGROUP_ADD
+Añadir...
+; Add...
+;
+MSG_MIMEGROUP_COPY
+Copiar
+; Copy
+;
+MSG_MIMEGROUP_EDIT
+Editar...
+; Edit...
+;
+MSG_MIMEGROUP_REMOVE
+Quitar
+; Remove
+;
+; *** Preferences Window - Mimeadjustgroup
+;
+MSG_MIMEGROUPADJUST_ADD
+Añadir...
+; Add...
+;
+MSG_MIMEGROUPADJUST_EDIT
+Editar...
+; Edit...
+;
+MSG_MIMEGROUPADJUST_REMOVE
+Quitar
+; Remove
+;
+; *** Preferences Window - Toolbar
+;
+MSG_PREFSWIN_TOOLBAR_ENABLE
+_Modo explorador
+; _Browser mode
+;
+MSG_PREFSWIN_TOOLBAR_ENABLE_HELP
+Esta casilla de verificación establece el modo de barra de herramientas.
+; This check mark enables the toolbar mode.
+;
+MSG_PREFSWIN_TOOLBAR_TOOLBUTTONS_GROUP
+Botones de herramientas
+; Tool buttons
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE
+_Apariencia:
+; _Appearance:
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_HELP
+Aquí puede configurar la apariencia de la barra de herramientas.
+; The appearance of the tool bar can be configured here.
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME
+Marco del _botón:
+; Button _Frame:
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME_HELP
+Aquí puede especificar el tipo de marco y el aspecto de los botones de la barra de herramientas.
+; Allows to specify the frame type and look for the tool buttons.
+;
+MSG_PREFSWIN_TOOLBAR_BUTTONFRAME_WINTITLE
+Seleccionar el marco del botón
+; Select Button Frame
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_IMAGETEXT
+Texto con imagen
+; Image With Text
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_IMAGE
+Solo imagen
+; Image Only
+;
+MSG_PREFSWIN_TOOLBAR_DISPLAYMODE_TEXT
+Solo texto
+; Text Only
+;
+MSG_PREFSWIN_TOOLBAR_CURRENT_GROUP
+Barra de herramientas actual
+; Current Toolbar
+;
+MSG_PREFSWIN_TOOLBAR_CURRENT_HELP
+Estos son los botones de la barra de herramientas actual.
+; These are the current tool bar buttons.
+;
+MSG_PREFSWIN_TOOLBAR_AVAILABLE_GROUP
+Botones disponibles
+; Available Buttons
+;
+MSG_PREFSWIN_TOOLBAR_AVAILABLE_HELP
+Estos son los botones disponibles para la barra de herramientas.
+; These are the available buttons for the tool bar.
+;
+MSG_PREFSWIN_TOOLBAR_DEVICE_LIST
+Lista de dispositivos
+; Device List
+;
+MSG_PREFSWIN_TOOLBAR_DEVICE_LIST_HELP
+Mostrar lista de dispositivos.
+; Display Device List.
+;
+MSG_PREFSWIN_TOOLBAR_COPY
+Copiar
+; Copy
+;
+MSG_PREFSWIN_TOOLBAR_COPY_HELP
+Copiar fichero o directorio.
+; Copy file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_COPY_AS
+Copiar como
+; Copy As
+;
+MSG_PREFSWIN_TOOLBAR_COPY_AS_HELP
+Copiar como fichero o directorio.
+; Copy As File or Directory.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE
+Mover
+; Move
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_HELP
+Mover un fichero o directorio.
+; Move a file or a directory.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_AS
+Mover como
+; Move As
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_AS_HELP
+Mover y renombrar un fichero o directorio.
+; Move and rename file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_DELETE
+Borrar
+; Delete
+;
+MSG_PREFSWIN_TOOLBAR_DELETE_HELP
+Borrar fichero o directorio.
+; Delete file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_TRASH
+Papelera
+; Trash
+;
+MSG_PREFSWIN_TOOLBAR_TRASH_HELP
+Mover el fichero o directorio a la papelera.
+; Move file or directory to Trashcan.
+;
+MSG_PREFSWIN_TOOLBAR_COPY_TO_CLIPBOARD
+Copiar al portapapeles
+; Copy To Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_COPY_TO_CLIPBOARD_HELP
+Copiar fichero o directorio al portapapeles.
+; Copy file or directory to clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_TO_CLIPBOARD
+Mover al portapapeles
+; Move To Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_MOVE_TO_CLIPBOARD_HELP
+Mover fichero o directorio al portapapeles.
+; Move file or directory to clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD
+Pegar desde el portapapeles
+; Paste From Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_HELP
+Pegar el contenido del portapapeles.
+; Paste content of clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_AS
+'Pegar como' desde el portapapeles
+; Paste As From Clipboard
+;
+MSG_PREFSWIN_TOOLBAR_PASTE_FROM_CLIPBOARD_AS_HELP
+Pegar desde el portapapeles y renombrar.
+; Paste and rename content of clipboard.
+;
+MSG_PREFSWIN_TOOLBAR_SELECT
+Seleccionar
+; Select
+;
+MSG_PREFSWIN_TOOLBAR_SELECT_HELP
+Seleccionar fichero(s) o directorio(s).
+; Select file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_ICONINFO
+Información del icono
+; Icon Info
+;
+MSG_PREFSWIN_TOOLBAR_ICONINFO_HELP
+Mostrar ventana con la información del icono.
+; Display the Icon Information window
+;
+MSG_PREFSWIN_TOOLBAR_FORMAT
+Formatear
+; Format
+;
+MSG_PREFSWIN_TOOLBAR_FORMAT_HELP
+Formatear un sistema de ficheros.
+; Format a filesystem.
+;
+MSG_PREFSWIN_TOOLBAR_MAKEDIR
+Crear directorio nuevo
+; Add directory
+;
+MSG_PREFSWIN_TOOLBAR_MAKEDIR_HELP
+Crear un directorio.
+; Create a directory.
+;
+MSG_PREFSWIN_TOOLBAR_MAKELINK
+Añadir enlace
+; Add link
+;
+MSG_PREFSWIN_TOOLBAR_MAKELINK_HELP
+Crear un enlace.
+; Add a link.
+;
+MSG_PREFSWIN_TOOLBAR_RENAME
+Renombrar
+; Rename
+;
+MSG_PREFSWIN_TOOLBAR_RENAME_HELP
+Renombrar fichero o directorio.
+; Rename file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_FIND
+Buscar
+; Find
+;
+MSG_PREFSWIN_TOOLBAR_FIND_HELP
+Buscar ficheros y directorios.
+; Finds files and directories.
+;
+MSG_PREFSWIN_TOOLBAR_PARENT
+Anterior
+; Parent
+;
+MSG_PREFSWIN_TOOLBAR_PARENT_HELP
+Ir al directorio anterior.
+; Parent directory.
+;
+MSG_PREFSWIN_TOOLBAR_BACK
+Atrás
+; Back
+;
+MSG_PREFSWIN_TOOLBAR_BACK_HELP
+Atrás.
+; Previous in history.
+;
+MSG_PREFSWIN_TOOLBAR_FORWARD
+Adelante
+; Next
+;
+MSG_PREFSWIN_TOOLBAR_FORWARD_HELP
+Adelante.
+; Next in history.
+;
+MSG_PREFSWIN_TOOLBAR_SWITCH_VIEW
+Cambiar vista
+; Switch view
+;
+MSG_PREFSWIN_TOOLBAR_SWITCH_VIEW_HELP
+Cambiar el modo de visualización.
+; Change view display mode.
+;
+MSG_PREFSWIN_TOOLBAR_BOOKMARKS
+Marcadores
+; Bookmarks
+;
+MSG_PREFSWIN_TOOLBAR_BOOKMARKS_HELP
+Insertar un marcador a un fichero o directorio.
+; Bookmark file or directory.
+;
+MSG_PREFSWIN_TOOLBAR_SPACE
+Espacio
+; Space
+;
+MSG_PREFSWIN_TOOLBAR_SPACE_HELP
+Pequeño espacio en blanco entre grupos de botones.
+; Add a space to toolbar.
+;
+MSG_PREFSWIN_TOOLBAR_FLEXIBLE_SPACE
+Espacio flexible
+; Flexible space
+;
+MSG_PREFSWIN_TOOLBAR_FLEXIBLE_SPACE_HELP
+Espacio flexible entre  grupos de botones.
+; Add a flexible space to toolbar.
+;
+MSG_PREFSWIN_TOOLBAR_SEPARTOR
+Separador
+; Separator
+;
+MSG_PREFSWIN_TOOLBAR_SEPARTOR_HELP
+Separador entre grupos de botones.
+; Separator between group of buttons.
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULTDIMENSIONS_GROUP
+Dimensiones por defecto
+; Default Dimensions and Position
+;
+MSG_PREFSWIN_TOOLBAR_PLACEUNDERMOUSE
+Situar la ventana bajo el _puntero del ratón
+; _Place the window under mouse pointer
+;
+MSG_PREFSWIN_TOOLBAR_PLACEUNDERMOUSE_HELP
+Esta opción habilita que las nuevas ventanas en Ambient aparezcan bajo el puntero del ratón.
+; If checkbox is on the window will be placed under mouse pointer.
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW
+Obtener coord_enadas...
+; _Get From Window...
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_HELP
+Permite usar las coordenadas de una ventana como valores por defecto.
+; Allows to select a window and use its coordinates as default.
+;
+MSG_PREFSWIN_TOOLBAR_COORDS
+Izquierda: %ld  Extremo superior: %ld  Anchura: %ld  Altura: %ld
+; Left: %ld  Top: %ld  Width: %ld  Height: %ld
+;
+MSG_PREFSWIN_TOOLBAR_COORDS_HELP
+Actualmente, estas son las dimensiones por defecto de la ventana.
+; These are the current default window dimensions.
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_TITLE
+Ambient · Definir ventana
+; Ambient · Define Window
+;
+MSG_PREFSWIN_TOOLBAR_GETFROMWINDOW_TEXT
+\033cMueva y modifique el tamaño de la venatana a su gusto, luego ciérrela.
+; Resize and place window as desired, then close it.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR
+Barra de estado
+; Status Bar
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT
+F_ormato:
+; F_ormat:
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_HELP
+Permite crear una barra de estado personalizada.
+; Allows to set-up your own status bar.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_0
+%tf% - número de ficheros en el directorio actual.
+; %tf% - number of files in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_1
+%td% - número de directorios en el directorio actual.
+; %td% - number of directories in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_2
+%i% - número de ficheros de icono (.info) en el directorio actual.
+; %i% - number of icon files (.info) in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_3
+%l% - número de enlaces simbólicos / duros en el directorio actual.
+; %l% - number of soft/hard links in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_4
+%du% - espacio ocupado por los ficheros en el directorio actual.
+; %du% - disk space used by files in the current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_5
+%ns% - número de ficheros seleccionados en el directorio actual.
+; %ns% - number of selected files in current directory.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_FORMAT_6
+%sdu% - espacio ocupado por los ficheros y directorios seleccionados.
+; %sdu% - space occupied by selected files and directories.
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_GROUP
+Modo de visualización
+; View Behaviour
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEW
+Visualización por defecto:
+; Default view:
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEW_HELP
+Selecciona qué visualización debe aplicarse por defecto.
+; Select which view should be used by default.
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEWMODE
+Modo de vista por defecto:
+; Default view mode:
+;
+MSG_PREFSWIN_TOOLBAR_DEFAULT_VIEWMODE_HELP
+Selecciona qué modo de visualización debe aplicarse por defecto.
+; Select which view mode should be used by default.
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_ICON
+Icono
+; Icon
+;
+MSG_PREFSWIN_TOOLBAR_VIEW_LIST
+Lista
+; List
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEW
+Visualización heredada
+; Inherit view
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEW_HELP
+Cuando se pulsa en un directorio, Ambient decide si debe aplicar la visualización actual o el modo por defecto.
+; When clicking a directory, decides if the current view or the default view should be applied.
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEWMODE
+Visualización heredada
+; Inherit view mode
+;
+MSG_PREFSWIN_TOOLBAR_INHERIT_VIEWMODE_HELP
+Cuando se pulsa en un directorio, decide si se aplica el modo de visualización actual o el modo por defecto.
+; When clicking a directory, decides if the current view mode or the default view mode should be applied.
+;
+; *** System Information Window
+;
+MSG_SYSINFOWIN_TITLE
+Ambient · Monitor del Sistema
+; Ambient · System Monitor
+;
+MSG_SYSINFOWIN_MENU_PROJECT
+Monitor del Sistema
+; System Monitor
+;
+MSG_SYSINFOWIN_MENU_QUIT
+Salir
+; Quit
+;
+MSG_SYSINFOWIN_INFO_REGTITLE
+Detalles del sistema
+; System Details
+;
+MSG_SYSINFOWIN_MONITOR_REGTITLE
+Monitor de sistema
+; System Monitor
+;
+MSG_SYSINFOWIN_SYSTEM_GROUP
+Sistema
+; System
+;
+MSG_SYSINFOWIN_CPULOAD
+Carga de la CPU
+; CPU load
+;
+MSG_SYSINFOWIN_MEMORY
+Memoria del sistema: %ld%%%%
+; System memory: %ld%%%%
+;
+MSG_SYSINFOWIN_MACHINE
+Máquina:
+; Machine:
+;
+MSG_SYSINFOWIN_MACHINE_HELP
+Muestra el tipo de máquina sobre la que corre el sistema.
+; This is the main board type and its vendor.
+;
+MSG_SYSINFOWIN_CPUCOUNT
+Número de CPUs:
+; CPU count:
+;
+MSG_SYSINFOWIN_CPUCOUNT_HELP
+Muestra el número de núcleos / procesadores encontrados.
+; This is the number of CPUs available.
+;
+MSG_SYSINFOWIN_SYSTEMMEMORY
+Memoria del sistema:
+; System memory:
+;
+MSG_SYSINFOWIN_SYSTEMMEMORY_HELP
+Muestra la memoria (RAM) total del sistema.
+; This is the systems total memory (RAM).
+;
+MSG_SYSINFOWIN_BCLOCK
+Frecuencia del bus:
+; Bus clock:
+;
+MSG_SYSINFOWIN_BCLOCK_HELP
+Muestra la frecuencia del bus del sistema.
+; This is the systems bus clock.
+;
+MSG_SYSINFOWIN_TTICKS
+Pulsos del temporizador:
+; Timer ticks:
+;
+MSG_SYSINFOWIN_TTICKS_HELP
+Muestra el número de pulsos del temporizador.
+; This is the number of timer ticks.
+;
+MSG_SYSINFOWIN_COMPUTERON
+Ordenador encendido:
+; Computer turned on:
+;
+MSG_SYSINFOWIN_COMPUTERON_HELP
+¿Está el sistema encendido?
+; Is the system turned on?
+;
+MSG_SYSINFOWIN_CPU_GROUP
+CPU
+; CPU
+;
+MSG_SYSINFOWIN_CPU_TITLE
+CPU %ld
+; CPU %ld
+;
+MSG_SYSINFOWIN_MODEL
+Modelo:
+; Model:
+;
+MSG_SYSINFOWIN_MODEL_HELP
+Muestra el tipo de CPU que lleva el sistema.
+; This type of CPU is built into the system.
+;
+MSG_SYSINFOWIN_DATASTREAM
+Flujo de datos:
+; Datastream:
+;
+MSG_SYSINFOWIN_DATASTREAM_HELP
+¿Soporta la CPU flujos de datos?
+; Is the CPU supporting datastreams?
+;
+MSG_SYSINFOWIN_ALTIVEC
+AltiVec:
+; AltiVec:
+;
+MSG_SYSINFOWIN_ALTIVEC_HELP
+¿Tiene la CPU una unidad de cálculo vectorial?
+; Does the CPU contain a vector processing unit?
+;
+MSG_SYSINFOWIN_PMON
+Monitor de rendimiento:
+; Performance monitor:
+;
+MSG_SYSINFOWIN_PMON_HELP
+¿Soporta la CPU un monitor de rendimiento?
+; Is the CPU supporting a performance monitor?
+;
+MSG_SYSINFOWIN_CPUCACHE_GROUP
+Caché de la CPU
+; CPU Cache
+;
+MSG_SYSINFOWIN_CACHESIZE
+Tamaño de caché %s:
+; %s cache size:
+;
+MSG_SYSINFOWIN_CACHESIZE_HELP
+Muestra el tamaño de la caché de la CPU.
+; This shows the CPU cache size.
+;
+MSG_SYSINFOWIN_CACHESPECS
+Especificaciones de la caché %s:
+; %s cache specs:
+;
+MSG_SYSINFOWIN_CACHESPECS_HELP
+Muestra las especificaciones de la caché de la CPU.
+; This shows the CPU cache specifications.
+;
+MSG_SYSINFOWIN_AMBIENT_GROUP
+Ambient
+; Ambient
+;
+MSG_SYSINFOWIN_SNDDRIVER
+Controlador de sonido:
+; Sound driver:
+;
+MSG_SYSINFOWIN_SNDDRIVER_HELP
+Muestra el controlador de sonido utilizado.
+; This is the audio driver system used.
+;
+MSG_SYSINFOWIN_SNDDRIVER_NONE_INFO
+Ninguno
+; None
+;
+MSG_SYSINFOWIN_CACHESPECSDETAILS1_INFO
+%lU kB (instrucciones) / %lU kB (datos)
+; %lU kB (instruction) / %lU kB (data)
+;
+MSG_SYSINFOWIN_CACHESPECSDETAILS2_INFO
+%lU kB
+; %lU kB
+;
+MSG_SYSINFOWIN_BATTERYCHARGING_INFO
+Batería: %ld mAh (cargando)
+; Battery: %ld mAh (charging)
+;
+MSG_SYSINFOWIN_BATTERY_INFO
+Batería: %ld mAh
+; Battery: %ld mAh
+;
+MSG_SYSINFOWIN_BATTERY_MISSING
+No se ha encontrado batería
+; No battery found
+;
+; *** MakeLinkWinClass (makelinkwinclass.c)
+;
+MSG_MAKELINKWINCLASS_TITLE
+Ambient · Atajos de teclado
+; Ambient · Shortcut
+;
+MSG_MAKELINKWINCLASS_ENTERSHORTCUT
+\033cAtajo de teclado:
+; \033cShortcut:
+;
+MSG_MAKELINKWINCLASS_OK
+Aceptar
+; Ok
+;
+MSG_MAKELINKWINCLASS_CANCEL
+Cancelar
+; Cancel
+; *** AboutWinClass.c (aboutwinclass.c)
+;
+MSG_ABOUTWIN_WEBSUPPORT
+Soporte por Internet:
+; Web Support:
+;
+MSG_ABOUTWIN_MUI
+Sin \033bMUI\033n, Ambient no existiría.
+; Without \033bMUI\033n, Ambient wouldn't exist.
+;
+MSG_ABOUTWIN_MD5
+Contiene software derivado de RSA Data Security, Inc.\n\033bMD5\033n Algoritmo Message-Digest.
+; Contains software derived from the RSA Data Security, Inc.\n\033bMD5\033n Message-Digest Algorithm.
+;
+MSG_ABOUTWIN_ALTIVEC
+Ambient utiliza las instrucciones \033bAltiVec\033n siempre que el hardware lo permita.
+; Uses \033bAltiVec\033n instructions when available.
+;
+MSG_ABOUTWIN_MOSDESKTOP
+El escritorio de MorphOS
+; The MorphOS Desktop
+;
+MSG_ABOUTWIN_VERSION
+Versión
+; version
+;
+MSG_ABOUTWIN_ALLRIGHTS
+Todos los derechos reservados
+; All Rights Reserved
+;
+MSG_ABOUTWIN_GPL
+Licencia Pública General (GPL)
+; General Public License
+;
+MSG_ABOUTWIN_AMBIENTTEAM
+El Equipo de Ambient
+; The Ambient Team
+;
+MSG_ABOUTWIN_SCROLLINFO
+Quizá no se haya percatado, pero se puede desplazar este texto arriba y abajo usando la rueda central del ratón y detener el autodesplazamiento pulsando el botón izquierdo del ratón.
+; Perhaps you didn't know it but you can scroll that text up and down using the mouse wheel and stop the autoscroll with the left mouse button.
+;
+MSG_ABOUTWIN_SCROLLRESTART
+Reanudar desplazamiento
+; scroll restart
+;
+MSG_ABOUTWIN_AMBIENTTITLE
+Ambient · Acerca de
+; Ambient · About
+;
+; *** AboutMosWinClass.c (aboutmoswinclass.c)
+;
+MSG_ABOUTWIN_DEVSUPPORT
+Soporte al desarrollador:
+; Developer Support:
+;
+MSG_ABOUTWIN_MAILSUPPORT
+Soporte por correo electrónico:
+; Mail Support:
+;
+MSG_ABOUTWIN_MOSRELEASE
+Versión de MorphOS: %lu.%lu
+; MorphOS release: %lu.%lu
+;
+MSG_ABOUTWIN_PROGRAMMERS
+Programadores
+; Programmers
+;
+MSG_ABOUTWIN_GRAPHICS
+Artistas gráficos
+; Graphic Artists
+;
+MSG_ABOUTWIN_DOCS
+Documentación
+; Documentation
+;
+MSG_ABOUTWIN_MISC
+Otras cosas que a nadie importan
+; Miscellaneous stuff no one cares about
+;
+; *** Ambient main
+;
+MSG_SHUTDOWN_SELECT
+¿Qué desea hacer?
+; What do you want to do?
+;
+MSG_SHUTDOWN_REBOOT_CANCEL
+_Reiniciar|_Cancelar
+; _Reboot|_Cancel
+;
+MSG_SHUTDOWN_SHUTDOWN_REBOOT_CANCEL
+_Apagar|_Reiniciar|_Cancelar
+; _Shutdown|_Reboot|_Cancel
+;
+MSG_MAIN_SCREENMODE
+Necesita un modo de pantalla de miles de colores para usar Ambient.\nPor favor seleccione otro modo de pantalla.
+; You need a hi/true-color screen to use Ambient.\nPlease select another screenmode.
+;
+MSG_MAIN_SCREENMODE_ACTION
+Abrir modo de pantalla|Abrir una consola Shell|Cancelar
+; Run ScreenMode|Run Shell|Cancel
+;
+MSG_MAIN_PREFERENCES_START_ERROR
+No se pudieron abrir los ajustes del sistema.\nSe ha intentado abrir mossys:prefs/Preferences (el fichero existe).\nPruebe a ejecutar una consola Shell.
+; Couldn't start the system preferences.\nI tried to start mossys:prefs/Preferences (the file is here).\nTrying to run a shell then.
+;
+MSG_MAIN_PREFERENCES_FIND_ERROR
+No se pudieron encontrar los ajustes del sistema.\nSe ha intentado abrir mossys:prefs/Preferences\ny el fichero sys:prefs/Preferences.\nPruebe a ejecutar una consola Shell.
+; Couldn't find the system preferences.\nI tried the file mossys:prefs/Preferences\nand the file sys:prefs/Preferences.\nTrying to run a shell then.
+;
+MSG_MAIN_RUN_SHELL
+Ejecutar consola Shell
+; Run Shell
+;
+; *** StatusBarClass.c (statusbarclass.c)
+;
+MSG_STATUSBAR_PATTERN_NORMAL
+%du% en %td% directorio(s) y %tf% fichero(s). (%sdu% en %ns% seleccionados).
+; %du% in %td% directories and %tf% files. (%sdu% in %ns% selected).
+;
+MSG_STATUSBAR_PATTERN_SELECTED
+(%lu seleccionados)
+; (%lu selected)
+;
+; PanelSliderSizeClass.c (panelslidersizeclass.c)
+;
+MSG_PANELSLIDERSIZECLASS_16PIXEL
+16 píxeles
+; 16 pixels
+;
+MSG_PANELSLIDERSIZECLASS_24PIXEL
+24 píxeles
+; 24 pixels
+;
+MSG_PANELSLIDERSIZECLASS_32PIXEL
+32 píxeles
+; 32 pixels
+;
+MSG_PANELSLIDERSIZECLASS_48PIXEL
+48 píxeles
+; 48 pixels
+;
+MSG_PANELSLIDERSIZECLASS_64PIXEL
+64 píxeles
+; 64 pixels
+;
+; *** ListViewClass.c (listviewclass.c)
+;
+MSG_LISTVIEWCLASS_WINTITLE
+%s - %s libre, %s / %s usado, %ld%% ocupado
+; %s - %s free, %s/%s used, %ld%% full
+;
+; *** DeviceListClass.c (devicelistclass.c)
+;
+;MSG_MISC_HIDDEN_DRIVES
+;Hidden drives
+;Skrytá zaêízení
+;Versteckte Laufwerke
+;Disques cachés
+;Periferiche nascoste
+;Rejtett meghajtók
+;Ukryj napêdy
+;Piilotetut asemat
+;Hidden drives
+;Impulsiones ocultadas
+;
+MSG_DEVICELISTCLASS_HIDDENDRIVESCOLUMN
+Nombre de la unidad
+; Drive name
+;
+; *** PrefsWin_ListerClass.c (prefswin_listerclass.c)
+;
+MSG_PREFSWIN_LISTER_FILES
+Propiedades del fichero
+; File Properties
+;
+MSG_PREFSWIN_LISTER_DEVICES
+Propiedades del dispositivo
+; Device Properties
+;
+MSG_PREFSWIN_LISTER_ICONSIZEFILES
+Tamaño de los _iconos:
+; _Icons size:
+;
+MSG_PREFSWIN_LISTER_ICONSIZEFILES_HELP
+Tamaño del icono en lista de ficheros.
+; Icon size in file list.
+;
+MSG_PREFSWIN_LISTER_ICONSIZEDEVICES
+_Tamaño de los iconos:
+; Icons si_ze:
+;
+MSG_PREFSWIN_LISTER_ICONSIZEDEVICES_HELP
+Tamaño de los iconos en la lista de ficheros.
+; Icons size in file list.
+;
+MSG_PREFSWIN_LISTER_ICON_SMALL
+Pequeño   (20x20)
+; Small   (20x20)
+;
+MSG_PREFSWIN_LISTER_ICON_MEDIUM
+Mediano   (32x32)
+; Medium  (32x32)
+;
+MSG_PREFSWIN_LISTER_ICON_LARGE
+Grande    (48x48)
+; Large   (48x48)
+;
+MSG_PREFSWIN_LISTER_ICON_HUGE
+Enorme    (64x64)
+; Huge    (64x64)
+;
+MSG_PREFSWIN_LISTER_MODES
+_Modo:
+; _Mode:
+;
+MSG_PREFSWIN_LISTER_MODES_HELP
+Define el tipo de visualización del modo lista: todos los ficheros, iconos o miniaturas.
+; Defines the display type of list mode: all files, icons, or thumbnails.
+;
+MSG_PREFSWIN_LISTER_COMPACT_SIZE
+Activar modo com_pacto
+; Compact size displa_y
+;
+MSG_PREFSWIN_LISTER_COMPACT_SIZE_HELP
+Esta opción activa que el tamaño de fichero se muestre de forma compacta.
+; Size is shown in compact form if this switch is enabled.
+;
+MSG_PREFSWIN_LISTER_DISPLAY_ASSIGNS
+Mostrar _asignaciones
+; Display _assigns
+;
+MSG_PREFSWIN_LISTER_DISPLAY_ASSIGNS_HELP
+Esta opción permite que las asignaciones aparezcan en la lista de dispositivos.
+; In device list assigns will be shown, if this gadget is activated.
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MODE
+Edición en línea (_T):
+; Inline edi_ting:
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MODE_HELP
+Permite editar los nombres de fichero sin necesidad de abrir una ventana adicional.
+; Using the given action allows to edit names without an additional context.
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_DISABLED
+Deshabilitado
+; Disabled
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_MIDDLEBUTTON
+Botón central
+; Middle Button
+;
+MSG_PREFSWIN_LISTER_INLINE_EDIT_LONG_LEFTBUTTON
+Botón izquierdo (pulsación larga)
+; Left Button (long)
+;
+MSG_PREFSWIN_LISTER_COLORS
+Colores
+; Colors
+;
+MSG_PREFSWIN_LISTER_FILE
+_Fichero:
+; _File:
+;
+MSG_PREFSWIN_LISTER_FILE_HELP
+Este color se utiliza para mostrar los ficheros en la lista.
+; This color is used to display files within the lister.
+;
+MSG_PREFSWIN_LISTER_FILE_COLOR
+Color de los ficheros
+; File color
+;
+MSG_PREFSWIN_LISTER_DIRECTORY
+_Directorio:
+; _Directory:
+;
+MSG_PREFSWIN_LISTER_DIRECTORY_HELP
+Este color se utiliza para mostrar los directorios en la lista.
+; This color is used to display drawers within the lister.
+;
+MSG_PREFSWIN_LISTER_DIRECTORY_COLOR
+Color de los directorios
+; Directory color
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE
+Fichero se_leccionado:
+; Se_lected file:
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE_HELP
+Este color se utiliza para mostrar los ficheros seleccionados en la lista.
+; This color is used to display selected files within the lister.
+;
+MSG_PREFSWIN_LISTER_SELECTED_FILE_COLOR
+Color de los ficheros seleccionados
+; Selected file color
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY
+Directori_o seleccionado:
+; Sel_ected directory:
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY_HELP
+Este color se utiliza para mostrar los directorios seleccionados en la lista.
+; This color is used to display selected drawers within the lister.
+;
+MSG_PREFSWIN_LISTER_SELECTED_DIRECTORY_COLOR
+Color de los directorios seleccionados
+; Selected directory color
+;
+MSG_PREFSWIN_LISTER_SOFTLINK
+_Enlace simbólico:
+; Softlin_k:
+;
+MSG_PREFSWIN_LISTER_SOFTLINK_HELP
+Este color se utiliza para mostrar los enlaces simbólicos en la lista.
+; This color is used to display softlinks within the lister.
+;
+MSG_PREFSWIN_LISTER_SOFTLINK_COLOR
+Color de los enlaces simbólicos
+; Softlink color
+;
+MSG_PREFSWIN_LISTER_HARDLINK
+Enlace du_ro:
+; _Hardlink:
+;
+MSG_PREFSWIN_LISTER_HARDLINK_HELP
+Este color se utiliza para mostrar los enlaces duros en la lista.
+; This color is used to display hardlinks within the lister.
+;
+MSG_PREFSWIN_LISTER_HARDLINK_COLOR
+Color de los enlaces duros
+; Hardlink color
+;
+MSG_PREFSWIN_LISTER_VOLUME
+_Volumen:
+; _Volume:
+;
+MSG_PREFSWIN_LISTER_VOLUME_HELP
+Este color se utiliza para mostrar los volúmenes en la lista.
+; This color is used to display volumes within the lister.
+;
+MSG_PREFSWIN_LISTER_VOLUME_COLOR
+Color de los volúmenes
+; Volume color
+;
+MSG_PREFSWIN_LISTER_ASSIGN
+A_signación:
+; Assi_gn:
+;
+MSG_PREFSWIN_LISTER_ASSIGN_HELP
+Este color se utiliza para mostrar las asignaciones en la lista.
+; This color is used to display assigns within the lister.
+;
+MSG_PREFSWIN_LISTER_ASSIGN_COLOR
+Color de las asignaciones
+; Assign color
+;
+MSG_PREFSWIN_LISTER_COLUMN
+Colum_na:
+; Colum_n:
+;
+MSG_PREFSWIN_LISTER_COLUMN_HELP
+Este color se utiliza para mostrar columnas en la lista.
+; This color is used to display columns within the lister.
+;
+MSG_PREFSWIN_LISTER_COLUMN_COLOR
+Color de columna
+; Column color
+;
+MSG_PREFSWIN_LISTER_USEWINDOWBACKGROUND
+_Habilitar fondo de ventana
+; Use _window background
+;
+MSG_PREFSWIN_LISTER_USEWINDOWBACKGROUND_HELP
+Esta opción permite que el fondo de la ventana se muestre cuando está activado el modo lista.
+; When activated the normal window background is displayed in list mode.
+;
+MSG_PREFSWIN_LISTER_SHOWICONS
+Mostrar _iconos
+; Show _icons
+;
+MSG_PREFSWIN_LISTER_SHOWICONS_HELP
+Especifica si los iconos deben ser mostrados o no.
+; Specifies if icons should be displayed.
+;
+MSG_PREFSWIN_LISTER_FONT
+Tipo de letra:
+; Font:
+;
+MSG_PREFSWIN_LISTER_FONT_HELP
+Especifica el tipo de letra que será utilizado en modo lista.
+; Specifies the font to be used in list view.
+;
+MSG_PREFSWIN_LISTER_FONT_REQ
+Tipo de letra
+; Font
+;
+MSG_PREFSWIN_LISTER_BOLD_DIRECTORIES
+Mostrar directorios en negrita
+; Bold directories
+;
+MSG_PREFSWIN_LISTER_BOLD_DIRECTORIES_HELP
+Esta opción habilita que los directorios se muestren en negrita.
+; When activated, directories are shown in bold style.
+;
+MSG_PREFSWIN_LISTER_ALTERNATED_ROWS
+Aplicar cebrado de filas en modo "lista"
+; Alternated rows
+;
+MSG_PREFSWIN_LISTER_ALTERNATED_ROWS_HELP
+Esta opción habilita una alternancia en el color de fondo de los elementos en la ventana, mejorando la legibilidad.
+; When activated, every other line is 10% brighter.
+;
+MSG_PREFSWIN_LISTER_SELECTION_MODES
+Modo de selección:
+; Selection mode:
+;
+MSG_PREFSWIN_LISTER_SELECTION_MODES_HELP
+Esta opción permite elegir entre un modo de selección normal de ficheros y un modo "sticky" similar al existente en Directorio Opus
+; This mode allows to choose between the default selection mode and the sticky selection mode (DirectoryOpus-like)
+;
+MSG_PREFSWIN_LISTER_SELECTION_DEFAULT
+Por defecto
+; Default
+;
+MSG_PREFSWIN_LISTER_SELECTION_ALWAYS
+Siempre
+; Always
+;
+MSG_PREFSWIN_LISTER_HILIGHTED_SORTING_COLUMN
+Destacar columna seleccionada
+; Highlighted sorting column
+;
+MSG_PREFSWIN_LISTER_HILIGHTED_SORTING_COLUMN_HELP
+Esta opción realza la columna seleccionada destacando entre las demás.
+; When activated, the currently sorting column is brighter than other ones.
+;
+; *** PrefsWin_KeyboardClass.c (prefswin_keyboardclass.c)
+;
+MSG_PREFSWIN_KEYBOARDCLASS_BUILTINGROUP
+Atajos de teclado internos
+; Builtin commands hotkeys
+;
+MSG_PREFSWIN_KEYBOARDCLASS_CUSTOMGROUP
+Atajos de teclado definidos por el usuario
+; Custom commands hotkeys
+;
+MSG_PREFSWIN_KEYBOARDCLASS_ADDAHOTKEY
+Añadir un atajo de teclado personalizado
+; Add a Hotkey
+;
+MSG_PREFSWIN_KEYBOARDCLASS_NEWSHORTCUT
+Añada aquí su nuevo atajo de teclado
+; new shortcut
+;
+; *** KeyShortCutClass.c (keyshortcutclass.c)
+;
+MSG_KEYSHORTCUTCLASS_ACTION
+Editar comando...
+; Edit Command...
+;
+MSG_KEYSHORTCUTCLASS_ACTION_HELP
+Abre la ventana del editor de acciones, que le permite configurar las acciones para este atajo de teclado.
+; Opens the action editor window, which allows you to configure the actions for this hotkey.
+;
+MSG_KEYSHORTCUTCLASS_REMOVE
+Quitar
+; Remove
+;
+MSG_KEYSHORTCUTCLASS_REMOVE_HELP
+Elimine de la configuración este atajo de teclado junto con su acción asociada.
+; Remove this hotkey along with the defined action from the configuration.
+;
+MSG_KEYSHORTCUTCLASS_LABEL_FORMAT
+%s:
+; %s:
+;
+; *** KeyShortCuts.c (keyshortcuts.c)
+;
+MSG_KEYSHORTCUT_DELETE
+Eliminar
+; Delete
+;
+MSG_KEYSHORTCUT_RENAME
+Renombrar
+; Rename
+;
+MSG_KEYSHORTCUT_INFORMATION
+Información
+; Information
+;
+MSG_KEYSHORTCUT_PARENT
+Anterior
+; Parent
+;
+MSG_KEYSHORTCUT_LEAVEOUT
+Dejar fuera
+; Leave out
+;
+MSG_KEYSHORTCUT_PUTAWAY
+Quitar
+; Put away
+;
+MSG_KEYSHORTCUT_SELECTALL
+Seleccionar todo
+; Select all
+;
+MSG_KEYSHORTCUT_SELECTNONE
+Deseleccionar todo
+; Deselect all
+;
+MSG_KEYSHORTCUT_SELECTINVERT
+Invertir selección
+; Invert selection
+;
+MSG_KEYSHORTCUT_SELECTPATTERN
+Seleccionar mediante un patrón
+; Select with pattern
+;
+MSG_KEYSHORTCUT_CLIPBOARDCOPY
+Copiar al portapapeles
+; Copy to clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDCUT
+Cortar al portapapeles
+; Cut to clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDPASTE
+Pegar desde el portapapeles
+; Paste from clipboard
+;
+MSG_KEYSHORTCUT_CLIPBOARDPASTEAS
+Pegar desde el portapapeles como
+; Paste from clipboard as
+;
+MSG_KEYSHORTCUT_CYCLEMODE
+Modo cíclico
+; Cycle Mode
+;
+MSG_KEYSHORTCUT_CYCLESUBMODE
+Submodo cíclico
+; Cycle Submode
+;
+MSG_KEYSHORTCUT_FINDFILES
+Buscar ficheros
+; Find files
+;
+; *** Find Window
+;
+MSG_FINDCLASS_TITLE
+Buscar
+; Find
+;
+MSG_FINDCLASS_MENU_PROJECT
+Buscar
+; Find
+;
+MSG_FINDCLASS_MENU_QUIT
+Salir
+; Quit
+;
+MSG_FINDCLASS_NAME
+Nombre:
+; Name:
+;
+MSG_FINDCLASS_NAME_HELP
+Nombre del fichero o ficheros a buscar.
+; Name of the file(s) to search.
+;
+MSG_FINDCLASS_TEXT
+Texto:
+; Text:
+;
+MSG_FINDCLASS_TEXT_HELP
+Texto a buscar en los contenidos de los ficheros.
+; Text to search within files.
+;
+MSG_FINDCLASS_TYPE
+Tipo:
+; Type:
+;
+MSG_FINDCLASS_TYPE_HELP
+Tipo de ficheros a buscar.
+; Filetype of the files to search.
+;
+MSG_FINDCLASS_COMMENT
+Comentario:
+; Comment:
+;
+MSG_FINDCLASS_COMMENT_HELP
+Comentario del fichero a buscar.
+; Filecomment of the files to search.
+;
+MSG_FINDCLASS_ADDSTRING_HELP
+Se pueden introducir rutas nuevas aquí.
+; New locations can be entered here.
+;
+MSG_FINDCLASS_ADD
+_Añadir
+; _Add
+;
+MSG_FINDCLASS_ADD_HELP
+Añade la ruta especificada a la lista de rutas.
+; This gadget adds the specified location to the location list.
+;
+MSG_FINDCLASS_REMOVE
+Quita_r
+; _Remove
+;
+MSG_FINDCLASS_REMOVE_HELP
+Este botón quita el elemento seleccionado de la lista de rutas.
+; This button removes the selected item from location list.
+;
+MSG_FINDCLASS_LOCATIONS
+Rutas
+; Locations
+;
+MSG_FINDCLASS_LOCATIONS_HELP
+Rutas donde se buscarán los ficheros.
+; These locations will be searched.
+;
+MSG_FINDCLASS_RESULTS
+Resultados
+; Results
+;
+MSG_FINDCLASS_RESULTS_HELP
+Aquí se mostrarán los resultados de la búsqueda.
+; Here the search results will be displayed.
+;
+MSG_FINDCLASS_SEARCH
+Bu_scar
+; _Search
+;
+MSG_FINDCLASS_SEARCH_HELP
+Comienza la búsqueda con los parámetros definidos.
+; Start search with the given parameters.
+;
+MSG_FINDCLASS_STOP
+De_tener
+; S_top
+;
+MSG_FINDCLASS_STOP_HELP
+Detiene la búsqueda inmediatamente.
+; Stop search right now.
+;
+MSG_FINDCLASS_FINISHED
+Finalizado
+; Finished
+;
+; FindResultList.c (findresultlist.c)
+;
+MSG_FINDRESULTLISTCLASS_NAME
+Nombre
+; Name
+;
+MSG_FINDRESULTLISTCLASS_CONTAINER
+Ruta al fichero
+; Container
+;
+MSG_FINDRESULTLISTCLASS_COMMENT
+Comment
+; Comment
+;
+;
+; *** Icons
+;
+MSG_ICON_MYMORPHOS
+Mi MorphOS
+; My MorphOS
+;
+; *** Icon view window (lister and normal)
+;
+MSG_ICONVIEW_SCANNING_LOCATION
+- Explorando...
+; - Scanning location...
+;
+; *** contextmenu.c (ContextMenu.c)
+;
+MSG_CMENUTITLE_PROPERTIES
+Propiedades
+; Properties
+;
+MSG_CMENUTITLE_ICON
+Icono
+; Icon
+;
+MSG_CMENUTITLE_ICONS
+Iconos
+; Icons
+;
+MSG_CMENUTITLE_APPICON
+AppIcon
+; AppIcon
+;
+MSG_CMENUTITLE_FILE
+Fichero
+; File
+;
+MSG_CMENUTITLE_FILES
+Ficheros
+; Files
+;
+MSG_CMENUTITLE_PANELGROUP
+Panel
+; Panel
+;
+MSG_CMENUTITLE_PANELBUTTON
+Botón del panel
+; Panel Button
+;
+MSG_CMENUTITLE_PANELSPACER
+Espaciador del panel
+; Panel Spacer
+;
+MSG_CMENUTITLE_PANELSEPARATOR
+Separador de paneles
+; Panel Separator
+;
+MSG_CMENUTITLE_PANELPOPUP
+Emergente
+; Popup
+;
+MSG_CMENUTITLE_PANELPOPUPAPPICONS
+Appicons
+; Appicons
+;
+MSG_CMENUTITLE_PANELPOPUPBOOKMARKS
+Marcadores
+; Bookmarks
+;
+MSG_CMENUTITLE_PANELPOPUPVIEWS
+Vistas
+; Views
+;
+MSG_CMENUTITLE_PANELGROUPSUB
+Elemento del panel
+; Panel Item
+;
+MSG_CMENUTITLE_VIEW
+Ver
+; View
+;
+MSG_CMENU_ABOUT
+Acerca de...
+; About...
+;
+MSG_CMENU_ADDTOPANEL
+Añadir al panel...
+; Add to Panel...
+;
+MSG_CMENU_CUT
+Cortar
+; Cut
+;
+MSG_CMENU_CUT_SHORTCUT
+X
+; X
+;
+MSG_CMENU_COPY
+Copiar
+; Copy
+;
+MSG_CMENU_COPY_SHORTCUT
+C
+; C
+;
+MSG_CMENU_PASTE
+Pegar
+; Paste
+;
+MSG_CMENU_PASTE_SHORTCUT
+V
+; V
+;
+MSG_CMENU_PASTEINTO
+Pegar en
+; Paste Into
+;
+MSG_CMENU_PASTEAS
+Pegar como...
+; Paste As...
+;
+MSG_CMENU_PASTEASINTO
+Pegar en como...
+; Paste as Into...
+;
+MSG_CMENU_DELETE
+Eliminar
+; Delete
+;
+MSG_CMENU_DELBUTTON
+Eliminar botón
+; Delete Button
+;
+MSG_CMENU_STAYOPEN
+Permanecer abierto
+; Stay Open
+;
+MSG_CMENU_PANELDELFROM
+Eliminar elemento...
+; Remove Item...
+;
+MSG_CMENU_PANELDEL
+Eliminar panel...
+; Delete...
+;
+MSG_CMENU_PANELCREATE
+Crear panel
+; Create New
+;
+MSG_CMENU_PANELSAVE
+Guardar Panel
+; Save
+;
+MSG_CMENU_PANELPREFS
+Ajustes de panel...
+; Configure...
+;
+MSG_CMENU_FORMAT
+Formatear...
+; Format...
+;
+MSG_CMENU_EJECT
+Expulsar
+; Eject
+;
+MSG_CMENU_EJECT_SHORTCUT
+J
+; J
+;
+MSG_CMENU_HELP
+Ayuda...
+; Help...
+;
+MSG_CMENU_INFO
+Información...
+; Information...
+;
+MSG_CMENU_INFO_SHORTCUT
+I
+; I
+;
+MSG_CMENU_INVERT
+Invertir
+; Invert
+;
+MSG_CMENU_INVERT_SHORTCUT
+\000
+; \000
+;
+MSG_CMENU_LOCKED
+Bloqueado
+; Locked
+;
+MSG_CMENU_MOVE
+Cambiar posición
+; Move Item
+;
+MSG_CMENU_MOVE_SHORTCUT
+\000
+; \000
+;
+MSG_CMENU_MANAGEAPPLETS
+Administrar Applets...
+; Manage Applets...
+;
+MSG_CMENU_NEWDRAWER
+Nuevo directorio...
+; New Drawer...
+;
+MSG_CMENU_PANEL
+Panel
+; Panel
+;
+MSG_CMENU_SNAPSHOT
+Congelar
+; Snapshot
+;
+MSG_CMENU_PROPERTIES
+Propiedades...
+; Properties...
+;
+MSG_CMENU_PUTAWAY
+Quitar
+; Put Away
+;
+MSG_CMENU_RENAME
+Renombrar...
+; Rename...
+;
+MSG_CMENU_RENAME_SHORTCUT
+R
+; R
+;
+MSG_CMENU_SELECTALL
+Seleccionar todo
+; Select All
+;
+MSG_CMENU_SELECTALL_SHORTCUT
+A
+; A
+;
+MSG_CMENU_SHOW
+Mostrar
+; Show
+;
+MSG_CMENU_SNAPSHOTWIN
+Congelar ventana
+; Snapshot Window
+;
+MSG_CMENU_UNSNAPSHOTWIN
+Descongelar ventana
+; UnSnapshot Window
+;
+MSG_CMENU_SORT
+Ordenar por
+; Sort By
+;
+MSG_CMENU_SORT_BYDATE
+Fecha
+; Date
+;
+MSG_CMENU_SORT_BYNAME
+Nombre
+; Name
+;
+MSG_CMENU_SORT_BYSIZE
+Tamaño
+; Size
+;
+MSG_CMENU_SORT_BYTYPE
+Tipo
+; Type
+;
+MSG_CMENU_UNSNAPSHOT
+Descongelar
+; UnSnapshot
+;
+MSG_CMENU_VIEW
+Ver
+; View
+;
+MSG_CMENU_WINDOW
+Ventana
+; Window
+;
+MSG_CMENU_ALL
+Todo
+; All
+;
+MSG_CMENU_ICONS
+Solo iconos
+; Icons
+;
+MSG_CMENU_LISTTITLE_GETDIRECTORYSIZES
+Obtener tamaños de los directorios
+; Get Directory Sizes
+;
+MSG_CMENU_LISTTITLE_RESETTODEFAULTFORMAT
+Volver al formato por defecto
+; Reset to Default Format
+;
+; *** CMENU Items (mimetype.c)
+;
+MSG_CMENU_MIME_OPEN
+Abrir
+; Open
+;
+MSG_CMENU_MIME_OPENINNEWWINDOW
+Abrir en una nueva ventana...
+; Open in New Window...
+;
+MSG_CMENU_MIME_OPENANDCLOSEOLD
+Abrir y cerrar el anterior
+; Open and Close Old
+;
+MSG_CMENU_MIME_OPENINDESTINATION
+Abrir en destino
+; Open in Destination
+;
+MSG_CMENU_MIME_OPENSHELL
+Abrir Shell...
+; Open Shell...
+;
+MSG_CMENU_MIME_FIND
+Buscar...
+; Find...
+;
+MSG_CMENU_MIME_COPYTO
+Copiar a ...
+; Copy To...
+;
+MSG_CMENU_MIME_MOVETO
+Mover a ...
+; Move To...
+;
+; *** Listview Title (listviewlistclass.c)
+;
+MSG_CMENU_LVTITLES_NAME
+Nombre
+; Name
+;
+MSG_CMENU_LVTITLES_SIZE
+Tamaño
+; Size
+;
+MSG_CMENU_LVTITLES_DATE
+Fecha
+; Date
+;
+MSG_CMENU_LVTITLES_ATTRS
+Atributos
+; Attrs
+;
+MSG_CMENU_LVTITLES_COMMENT
+Comentario
+; Comment
+;
+MSG_CMENU_LVTITLES_FILETYPE
+Tipo de fichero
+; Filetype
+;
+MSG_CMENU_LVTITLES_VERSION
+Versión
+; Version
+;
+MSG_CMENU_LVTITLES_FULLDATE
+Fecha y hora
+; Date & Time
+;
+MSG_CMENU_LVTITLES_UID
+Usuario
+; User
+;
+MSG_CMENU_LVTITLES_GID
+Grupo
+; Group
+;
+MSG_CMENU_LVTITLES_MD5
+MD5
+; MD5
+;
+MSG_CMENU_LVTITLES_VOLUMENAME
+Nombre del volumen
+; Volume Name
+;
+MSG_CMENU_LVTITLES_FREE
+Libre
+; Free
+;
+MSG_CMENU_LVTITLES_TOTAL
+Total
+; Total
+;
+MSG_CMENU_LVTITLES_DOSTYPE
+Tipo de DOS
+; DOS Type
+;
+MSG_CMENU_TRASH
+Enviar a la papelera...
+; Move to Trashcan...
+;
+MSG_CMENU_RESTORE
+Restaurar
+; Restore
+;
+MSG_CMENU_EMPTY
+Vaciar papelera
+; Empty Trashcan
+;
+;
+MSG_CMENU_NETWORKSSETTINGS
+Ajustes de recursos compartidos...
+; Share Settings...
+;
+MSG_CMENU_NETWORKSCONNECT
+Conectar...
+; Connect...
+;
+MSG_LISTVIEWLISTCLASS_EMPTY
+<Vacío>
+; <Empty>
+;
+MSG_LISTVIEWLISTCLASS_DIRECTORY
+<Directorio>
+; <Directory>
+;
+MSG_LISTVIEWLISTCLASS_LINK
+<Enlace>
+; <Link>
+;
+MSG_LISTVIEWLISTCLASS_ASSIGN
+<Asignación>
+; <Assign>
+;
+; *** Column type descriptors (columnslistclass.c)
+;
+MSG_COLUMNSLIST_ICON
+Icono
+; Icon
+;
+MSG_COLUMNSLIST_SORTBY
+Ordenar por
+; Sort By
+;
+MSG_COLUMNSLIST_NAME
+Nombre
+; Name
+;
+MSG_COLUMNSLIST_HIDDEN
+Oculto
+; Hidden
+;
+; *** Mime Type Descriptors (mimetype.c)
+;
+MSG_MIMETYPE_MORPHOSEXECUTABLE
+Ejecutable MorphOS
+; MorphOS Executable
+;
+MSG_MIMETYPE_AMIGAOS68KEXECUTABLE
+Ejecutable AmigaOS 68k
+; AmigaOS 68k Executable
+;
+MSG_MIMETYPE_AMIGAOS4PPCEXECUTABLE
+Ejecutable OS4
+; OS4 Executable
+;
+MSG_MIMETYPE_SCRIPT
+Secuencia de comandos
+; Script
+;
+MSG_MIMETYPE_OGGVORBIS
+Sonido Ogg Vorbis
+; Ogg Vorbis Audio
+;
+MSG_MIMETYPE_MPEGLAYER3
+Sonido MPEG Layer-3
+; MPEG Layer-3 Audio
+;
+MSG_MIMETYPE_MULTIMEDIAOBJECT
+Objeto multimedia
+; Multimedia Object
+;
+MSG_MIMETYPE_DEVICE
+Dispositivo
+; Device
+;
+MSG_MIMETYPE_DIRECTORY
+Directorio
+; Directory
+;
+MSG_MIMETYPE_DATATYPE
+Tipo de datos
+; Datatype
+;
+MSG_MIMETYPE_PROJECT
+Proyecto
+; Project
+;
+; *** Internal filetype (actionlistclass.c)
+;
+MSG_FILETYPE_INTERNAL
+Este tipo de fichero es una definición interna de Ambient y\n,por lo tanto, no es editable. No obstante, puede sobrescribirse\nesta definición creando otra definición que la reemplace.
+; This filetype is an internal definition in Ambient and\nis therefore not editable. You can however override this\nfiletype by defining one that overrides it.
+;
+; ** mouse over icon bubble strings (metadata.c)
+;
+MSG_METADATA_UNKNOWN
+Desconocido
+; Unknown
+;
+MSG_METADATA_TYPE
+Tipo: %s
+; Type: %s
+;
+MSG_METADATA_DATESIZE
+\nFecha: %s, %s\nTamaño: %s
+; \nDate: %s, %s\nUsed: %s
+;
+; ** View names (viewapi.c)
+;
+MSG_VIEW_ICON
+Icono
+; Icon
+;
+MSG_VIEW_ICONS
+Iconos
+; Icons
+;
+MSG_VIEW_ALLFILES
+Todos los ficheros
+; All Files
+;
+MSG_VIEW_THUMB
+Miniaturas
+; Thumbnails
+;
+MSG_VIEW_LIST
+Lista
+; List
+;
+MSG_VIEW_SCALED
+Escalado
+; Scaled
+;
+MSG_VIEW_NORMAL
+Real
+; Normal
+;
+; ** File size capacity (capacity.c)
+;
+MSG_CAPACITY_FORMAT_BYTES
+%u bytes
+; %u bytes
+;
+MSG_CAPACITY_FORMAT_KBYTES
+%u.%u KB
+; %u.%u KB
+;
+MSG_CAPACITY_FORMAT_MBYTES
+%u.%u MB
+; %u.%u MB
+;
+MSG_CAPACITY_FORMAT_GBYTES
+%u.%u GB
+; %u.%u GB
+;
+MSG_CAPACITY_FORMAT_TBYTES
+%u.%u TB
+; %u.%u TB
+;
+MSG_CAPACITY_FORMAT_COMPACT_BYTES
+%u bytes
+; %u bytes
+;
+MSG_CAPACITY_FORMAT_COMPACT_KBYTES
+%uKB
+; %uKB
+;
+MSG_CAPACITY_FORMAT_COMPACT_MBYTES
+%uMB
+; %uMB
+;
+MSG_CAPACITY_FORMAT_COMPACT_GBYTES
+%uGB
+; %uGB
+;
+MSG_CAPACITY_FORMAT_COMPACT_TBYTES
+%uTB
+; %uTB
+;
+; ** SmartReq (smartreq.c)
+;
+MSG_SMARTREQUEST_AMBIENTREQUEST
+Petición de Ambient
+; Ambient Request
+;
+MSG_SMARTREQUEST_AMBIENTDOSERROR
+Error de DOS de Ambient
+; Ambient DOS Error
+;
+MSG_SMARTREQUEST_AMBIENTIOERROR
+Error de E / S de Ambient
+; Ambient I/O Error
+;
+MSG_SMARTREQUEST_SOURCE
+Origen
+; Source
+;
+MSG_SMARTREQUEST_TARGET
+Destino
+; Target
+;
+MSG_SMARTREQUEST_VERSION
+Versión
+; Version
+;
+MSG_SMARTREQUEST_MD5
+MD5
+; MD5
+;
+MSG_SMARTREQUEST_CHECKING
+Comprobando...
+; Checking...
+;
+MSG_SMARTREQUEST_UNKNOWN
+desconocido
+; unknown
+;
+; ** FileAction  (fileaction.c )
+;
+MSG_FILEACTION_DELETETITLE
+Ambient · Eliminar
+; Ambient · Delete
+;
+MSG_FILEACTION_DELETEMSG
+No se puede eliminar '%s'.\n\nError de DOS: %S\n(nº %N).
+; Couldn't delete '%s'.\n\nDOS error: %S\n(#%N).
+;
+MSG_FILEACTION_OVERWRITETITLE
+Ambient · Sobrescribir
+; Ambient · Overwrite
+;
+MSG_FILEACTION_OVERWRITEMSG
+El fichero '%s'\nestá protegido contra escritura.
+; File '%s'\nis protected from overwrite.
+;
+MSG_FILEACTION_PROTECTBUTTONS
+*_Desproteger|Desproteger todos|_Saltar|Saltar todos|_Cancelar
+; *_Unprotect|Unprotect All|_Skip|Skip All|_Cancel
+;
+MSG_FILEACTION_PROTECTIONERROR
+No se puede establecer el modo de protección de '%s'.\n\nError de DOS: %S\n(nº %N).
+; Couldn't set the protection mode of '%s'.\n\nDOS error: %S\n(#%N).
+;
+MSG_FILEACTION_COPYTITLE
+Ambient · Copiar
+; Ambient · Copy
+;
+MSG_FILEACTION_MOVETITLE
+Ambient · Mover
+; Ambient · Move
+;
+MSG_FILEACTION_REPLACEMSG
+El fichero '%s'\nya existe y será reemplazado.
+; File '%s'\nalready exists and will be replaced.
+;
+MSG_FILEACTION_REPLACEBUTTONS
+*_Reemplazar|Reemplazar todos|_Saltar|Saltar todos|_Cancelar
+; *_Replace|Replace All|_Skip|Skip All|_Cancel
+;
+; ** FindVer (findver.c)
+;
+MSG_FINDVER_RETRIEVINGVERSION
+obteniendo cadena de versión...
+; retrieving version string...
+;
+MSG_FINDVER_VERSIONNOTFOUND
+No se encuentra la cadena de versión
+; Couldn't find version string
+;
+; ** MD5Sum.c (md5sumc.c)
+;
+MSG_MD5SUM_COMPUTINGMD5SUM
+calculando suma MD5...
+; computing MD5 sum...
+;
+; ** Devices.c  (devices.c)
+;
+MSG_DEVICES_FREE
+%s, %s libre
+; %s, %s free
+;
+; PanelGroupClass.c (panelgroupclass.c)
+;
+MSG_PANELGROUPCLASS_TITLE
+Panel de Ambient
+; Ambient Panel
+;
+MSG_PANELGROUPCLASS_DELETEMSG
+¿Desea eliminar el panel?
+; Do you really want to delete the panel?
+;
+MSG_PANELGROUPCLASS_DELETECANCEL
+Eliminar|Cancelar
+; Delete|Cancel
+;
+; Rename.c (rename.c)
+;
+MSG_RENAME_TITLE
+Ambient · Renombrar
+; Ambient · Rename
+;
+MSG_RENAME_FILEISADIRECTORY
+'%s' es un directorio
+; File '%s' is a directory
+;
+MSG_RENAME_FILECANTBERENAMED
+El fichero '%s' no puede renombrarse.\nError de DOS: %S (#%N).
+; File '%s' can't be renamed.\nDOS error: %S (#%N).
+;
+MSG_RENAME_CANTBERENAMED
+'%s' no puede renombrarse.\nError de DOS: %S (#%N).
+; '%s' can't be renamed.\nDOS error: %S (#%N).
+;
+MSG_RENAME_SKIPCANCEL
+*_Saltar|Cancelar
+; *_Skip|Cancel
+;
+MSG_RENAME_OK
+*_Aceptar
+; *_OK
+;
+; MoveDir.c (movedir.c)
+;
+MSG_MOVEDIR_TITLE
+Ambient · Copiar
+; Ambient · Copy
+;
+MSG_MOVEDIR_ERRORWHILEMOVING
+Error durante la copia de '%s'
+; Error while copying '%s'
+;
+MSG_MOVEDIR_ERRORISAFILE
+'%s' es un fichero
+; '%s' is a file
+;
+MSG_MOVEDIR_RETRYSKIPCANCEL
+*_Reintentar|Saltar|Cancelar
+; *_Retry|Skip|Cancel
+;
+MSG_MOVEDIR_REPLACECANCEL
+*_Reemplazar|Cancelar
+; *_Replace|Cancel
+;
+; Clipboard.c (clipboard.c)
+;
+MSG_CLIPBOARD_TITLE
+Ambient · Portapapeles
+; Ambient · Clipboard
+;
+MSG_CLIPBOARD_COPYCANCEL
+*_Copiar|Cancelar
+; *_Copy|Cancel
+;
+MSG_CLIPBOARD_COPIED
+copiados
+; copied
+;
+MSG_CLIPBOARD_CUT
+cortados
+; cut
+;
+MSG_CLIPBOARD_FILESWILLBE
+Los siguientes \033b%d\033n ficheros están en el portapapeles y\nvan a ser \033b%s\033n a "\033b%s\033n" :\n\n
+; The following \033b%d\033n files are in the clipboard and\nwill be \033b%s\033n to "\033b%s\033n" :\n\n
+;
+; PanelSpacerClass.c (panelspacerclass.c)
+;
+MSG_PANELITEM_SPACER
+Espaciador
+; Spacer
+;
+MSG_PANELITEM_SPACERDESC
+Inserta un área vacía entre elementos.
+; Inserts empty area between items.
+;
+; PanelSeparatorClass.c (panelseparatorclass.c)
+;
+MSG_PANELITEM_SEPARATOR
+Separador
+; Separator
+;
+MSG_PANELITEM_SEPARATORDESC
+Permite agrupar visualmente elementos del panel como por ejemplo, botones.
+; Allows to optically group other panel objects, like e.g. buttons.
+;
+; PanelViewWatcherClass.c (panelviewwatcherclass.c)
+;
+MSG_PANELITEM_VIEWWATCHER
+Ver lista de ventanas
+; View Watcher
+;
+MSG_PANELITEM_VIEWWATCHERDESC
+Muestra una lista de las ventanas abiertas y permite cambiar de una a otra.
+; Shows a list of the opened views and allows to switch between them.
+;
+MSG_PANELITEM_VIEWWATCHER_SHORTHELP
+Viewwatcher
+; Viewwatcher
+;
+; PanelBookmarksClass.c (panelbookmarksclass.c)
+;
+MSG_PANELITEM_BOOKMARKS
+Marcadores
+; Bookmarks
+;
+MSG_PANELITEM_BOOKMARKSDESC
+Muestra una lista de marcadores.
+; Shows a list of bookmarked locations.
+;
+MSG_PANELITEM_BOOKMARKS_SHORTHELP
+Marcadores
+; Bookmarks
+;
+; PanelDirPanelClass.c (paneldirpanelclass.c)
+;
+MSG_PANELITEM_DIRPANEL
+Directorio
+; Directory
+;
+MSG_PANELITEM_DIRPANELDESC
+Muestra todos los iconos de un directorio en un subpanel.
+; Shows all icons within a directory in a sub panel.
+;
+; PanelSubPanelClass.c (panelsubpanelclass.c)
+;
+MSG_PANELITEM_SUBPANEL
+Subpanel
+; Sub Panel
+;
+MSG_PANELITEM_SUBPANELDESC
+Permite agrupar iconos en subpaneles de manera organizada.
+; Allows to group icons in sub panels.
+;
+MSG_PANELITEM_SUBPANEL_SHORTHELP
+Subpanel
+; Subpanel
+;
+; PanelItemWinClass.c
+;
+MSG_PANELITEMWINCLASS_DESCGROUPTITLE
+Descripción
+; Description
+;
+MSG_PANELITEMWINCLASS_NONE
+Ninguno
+; None
+;
+MSG_PANELITEMWINCLASS_UNKNOWN
+Desconocido
+; Unknown
+;
+; ActionEditorWinClass.c (actioneditorwinclass.c)
+;
+MSG_ACTIONEDITORWINCLASS_TITLE
+Ambient · Editor de acciones
+; Ambient · Action Editor
+;
+; ActionEditorClass.c (actioneditorclass.c)
+;
+MSG_ACTIONEDITORCLASS_TYPE
+Tipo
+; Type
+;
+MSG_ACTIONEDITORCLASS_TYPE_HELP
+Este es el tipo de acción para el elemento actual.
+; This is the type of action for the current entry.
+;
+MSG_ACTIONEDITORCLASS_COMMANDSTRING
+Cadena de comando
+; Command String
+;
+MSG_ACTIONEDITORCLASS_INTERNAL
+Interno
+; Internal
+;
+MSG_ACTIONEDITORCLASS_AMIGADOS
+AmigaDOS
+; AmigaDOS
+;
+MSG_ACTIONEDITORCLASS_WORKBENCH
+Workbench
+; Workbench
+;
+MSG_ACTIONEDITORCLASS_SCRIPT
+Fichero de secuencia de comandos
+; Script
+;
+MSG_ACTIONEDITORCLASS_AREXX
+ARexx
+; Arexx
+;
+MSG_ACTIONEDITORCLASS_UNKNOWN
+Desconocido
+; Unknown
+;
+MSG_ACTIONEDITORCLASS_COMMANDGROUP
+Comando
+; Command
+;
+MSG_ACTIONEDITORCLASS_NAME
+_Nombre :
+; _Name :
+;
+MSG_ACTIONEDITORCLASS_NAME_HELP
+Nombre de la acción.
+; Name of the action.
+;
+MSG_ACTIONEDITORCLASS_ADD
+A_ñadir
+; _Add
+;
+MSG_ACTIONEDITORCLASS_ADD_HELP
+Añade una nueva acción a la lista.
+; Add a new action to the list.
+;
+MSG_ACTIONEDITORCLASS_REMOVE
+Quita_r
+; _Remove
+;
+MSG_ACTIONEDITORCLASS_REMOVE_HELP
+Elimina la acción activa de la lista.
+; Removes the current active action.
+;
+MSG_ACTIONEDITORCLASS_ACTIONLIST_HELP
+Esta lista contiene todas las acciones posibles.
+; This list contains all actions.
+;
+MSG_ACTIONEDITORCLASS_UP_HELP
+Mueve el elemento seleccionado hacia arriba en la lista de acciones.
+; Moves the selected entry up the action list.
+;
+MSG_ACTIONEDITORCLASS_DOWN_HELP
+Mueve el elemento seleccionado hacia abajo en la lista de acciones.
+; Moves the selected entry down the action list.
+;
+MSG_ACTIONEDITORCLASS_COMMAND_HELP
+Comando a ejecutar.\n\nUtilice:\n%sp para introducir la ruta completa.\n%sf para introducir el nombre del fichero.\n%S para ver la ruta de origen.\n%Si para usar la vista como origen.\n%D para la ruta \
+destino.\n%Di para usar la vista como destino.
+; Command to be executed.\n\nUse:\n%sp for entry full path.\n%sf for entry file part.\n%S for source view path.\n%Si for source view identifier.\n%D for destination view path.\n%Di for destination view \
+; identifier.
+;
+MSG_ACTIONEDITORCLASS_EVENTTYPE
+Tipo de _evento:
+; _Event type:
+;
+MSG_ACTIONEDITORCLASS_EVENTTYPE_HELP
+Permite especificar el tipo de evento que causa esta acción.
+; Allows to specify the type of event causing this action.
+;
+MSG_ACTIONEDITORCLASS_EVENTDOUBLE
+Doble pulsación
+; DoubleClick
+;
+MSG_ACTIONEDITORCLASS_EVENTMENU
+Menú
+; Menu
+;
+MSG_ACTIONEDITORCLASS_EVENTDRAGNDROP
+Arrastrar y soltar
+; Drag'n'Drop
+;
+MSG_ACTIONEDITORCLASS_QUALIFIER
+_Modificador:
+; _Qualifier :
+;
+MSG_ACTIONEDITORCLASS_QUALNONE
+Ninguno
+; None
+;
+MSG_ACTIONEDITORCLASS_QUALSHIFT
+Mayúsculas
+; Shift
+;
+MSG_ACTIONEDITORCLASS_QUALALT
+Alt
+; Alt
+;
+MSG_ACTIONEDITORCLASS_QUALCONTROL
+Control
+; Control
+;
+MSG_ACTIONEDITORCLASS_SORTBYPARENT
+Ordenar por tipo principal
+; Sort by parent
+;
+MSG_ACTIONEDITORCLASS_SORTBYPARENT_HELP
+El nombre del elemento principal se utilizará para ordenar los elementos del menú.
+; The name of the parent element will be used to sort menu items.
+;
+MSG_ACTIONEDITORCLASS_PARENTNAME
+Nombre del menú principal
+; Parent Menu Name
+;
+MSG_ACTIONEDITORCLASS_PARENTNAME_HELP
+Especifica el nombre del menú principal.
+; Specify the name of the parent menu.
+;
+MSG_ACTIONEDITORCLASS_CDTOSOURCE
+Cambiar directorio de trabajo al _origen
+; Change working directory to _source
+;
+MSG_ACTIONEDITORCLASS_CDTOSOURCE_HELP
+Antes de ejecutar la acción, el directorio actual se cambiará al directorio origen.
+; Before the action take place the current dir will be changed to source drawer.
+;
+MSG_ACTIONEDITORCLASS_CDTODESTINATION
+Cambiar directorio de trabajo al _destino
+; Change working directory to _destination
+;
+MSG_ACTIONEDITORCLASS_CDTODESTINATION_HELP
+Antes de ejecutar la acción, el directorio actual será cambiado al directorio destino.
+; Before the action take place the current dir will be changed to destination drawer.
+;
+MSG_ACTIONEDITORCLASS_DONTQUOTEARGS
+No entrecomi_llar argumentos
+; Don't _quote arguments
+;
+MSG_ACTIONEDITORCLASS_DONTQUOTEARGS_HELP
+Si se activa, los argumentos no se entrecomillarán.
+; Don't surround arguments by a quotation mark if this switch is enabled.
+;
+MSG_ACTIONEDITORCLASS_ACTIONMULTIPLEFILES
+A_grupar selección
+; _Merge selection
+;
+MSG_ACTIONEDITORCLASS_ACTIONMULTIPLEFILES_HELP
+Agrupa los nombres de los ficheros seleccionados en una sola cadena de texto.
+; Merge selected files in a single string.
+;
+MSG_ACTIONEDITORCLASS_OK
+_Aceptar
+; _Ok
+;
+MSG_ACTIONEDITORCLASS_OK_HELP
+Se utilizará la configuración actual.
+; The current setup will be used.
+;
+MSG_ACTIONEDITORCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_ACTIONEDITORCLASS_CANCEL_HELP
+Se descartará la configuración actual.
+; The current setup will be rejected.
+;
+MSG_ACTIONEDITORCLASS_SPECIFYCOMMANDHERE
+Especifique el comando aquí.
+; Specify command here.
+;
+; *** MimeAdjustListClass.c (mimeadjustlistclass.c)
+;
+MSG_MIMEADJUSTLISTCLASS_NAME
+Nombre
+; Name
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTTYPE
+Tipo de evento
+; Event Type
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTDOUBLE
+Doble pulsación
+; DoubleClick
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTMENU
+Menú
+; Menu
+;
+MSG_MIMEADJUSTLISTCLASS_EVENTDRAGNDROP
+Arrastrar y soltar
+; Drag'n'Drop
+;
+MSG_MIMEADJUSTLISTCLASS_QUALSHIFT
+[Mayús]
+; [Shift]
+;
+MSG_MIMEADJUSTLISTCLASS_QUALALT
+[Alt]
+; [Alt]
+;
+MSG_MIMEADJUSTLISTCLASS_QUALCONTROL
+[Control]
+; [Control]
+;
+MSG_MIMEADJUSTLISTCLASS_INHERITEDACTION
+[acción heredada]\033i
+; [inherited action]\033i
+;
+; *** MimeGroupClass.c (mimegroupclass.c)
+;
+MSG_MIMEGROUPCLASS_ADD
+_Añadir
+; _Add
+;
+MSG_MIMEGROUPCLASS_ADD_HELP
+Añade una acción a la lista de acciones.
+; Adds an action to action list.
+;
+MSG_MIMEGROUPCLASS_COPY
+Copiar (Y)
+; Cop_y
+;
+MSG_MIMEGROUPCLASS_COPY_HELP
+Copia el elemento actual.
+; Copies the current entry.
+;
+MSG_MIMEGROUPCLASS_EDIT
+_Editar
+; _Edit
+;
+MSG_MIMEGROUPCLASS_EDIT_HELP
+Edita el elemento seleccionado.
+; Edit the current active entry.
+;
+MSG_MIMEGROUPCLASS_REMOVE
+Quita_r
+; _Remove
+;
+MSG_MIMEGROUPCLASS_REMOVE_HELP
+Quita el elemento seleccionado.
+; Remove the current entry.
+;
+MSG_MIMEGROUPCLASS_SEARCH
+Buscar
+; Search
+;
+MSG_MIMEGROUPCLASS_SEARCH_HELP
+Abre el sistema de búsqueda de tipos MIME.
+; Opens the mime search context.
+;
+; *** MimeAdjustWinClass.c (mimeadjustwinclass.c)
+;
+MSG_MIMEADJUSTWINCLASS_TITLE
+Ambient · Editor de tipos MIME
+; Ambient · MIME Editor
+;
+; *** MimeAdjustGroupClass.c (mimeadjustgroupclass.c)
+;
+MSG_MIMEADJUSTGROUPCLASS_ICON_HELP
+Arrastre y suelte un icono sobre esta imagen para reemplazar el tipo de icono MIME por defecto.
+; Simply drag and drop an icon onto this image to replace the default mime type icon.
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMETYPE
+Tipo _MIME:
+; _Mimetype:
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMETYPE_HELP
+Tipo utilizado para identificar un fichero.
+; Type used to identify a file.
+;
+MSG_MIMEADJUSTGROUPCLASS_MIMESUBTYPE_HELP
+Subtipo utilizado para identificar un fichero.
+; Subtype used to identify a file.
+;
+MSG_MIMEADJUSTGROUPCLASS_PRIORITY
+_Prioridad:
+; _Priority:
+;
+MSG_MIMEADJUSTGROUPCLASS_PRIORITY_HELP
+Especifica la prioridad en la lista de tipos MIME.
+; Specifies the priority in the mime type list.
+;
+MSG_MIMEADJUSTGROUPCLASS_DESCRIPTION
+_Descripción:
+; _Description:
+;
+MSG_MIMEADJUSTGROUPCLASS_DESCRIPTION_HELP
+Descripción del tipo MIME actual.
+; Description of the current mime type.
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONS_GROUP
+Acciones
+; Actions
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONS_HELP
+Estas acciones corresponden al tipo MIME actual.
+; These actions are currently defined for the current mime type.
+;
+MSG_MIMEADJUSTGROUPCLASS_ADD
+_Añadir...
+; _Add...
+;
+MSG_MIMEADJUSTGROUPCLASS_ADD_HELP
+Añade una acción.
+; Adds an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_EDIT
+_Editar...
+; _Edit...
+;
+MSG_MIMEADJUSTGROUPCLASS_EDIT_HELP
+Permite editar una acción.
+; Allows to edit an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_REMOVE
+Quita_r
+; _Remove
+;
+MSG_MIMEADJUSTGROUPCLASS_REMOVE_HELP
+Quita una acción de la lista.
+; Removes an action.
+;
+MSG_MIMEADJUSTGROUPCLASS_UP_HELP
+Mueve el elemento seleccionado hacia arriba en la lista de acciones.
+; Moves the selected entry up the list.
+;
+MSG_MIMEADJUSTGROUPCLASS_DOWN_HELP
+Mueve el elemento seleccionado hacia abajo en la lista de acciones.
+; Moves the selected entry down the list.
+;
+MSG_MIMEADJUSTGROUPCLASS_OK
+_Aceptar
+; _Ok
+;
+MSG_MIMEADJUSTGROUPCLASS_OK_HELP
+Se utilizarán los ajustes efectuados en esta ventana.
+; All selections made in this window will be used.
+;
+MSG_MIMEADJUSTGROUPCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_MIMEADJUSTGROUPCLASS_CANCEL_HELP
+Se descartarán los ajustes efectuados en esta ventana.
+; All selections made in this window will be rejected.
+;
+MSG_MIMEADJUSTGROUPCLASS_ACTIONSTOPERFORM_HELP
+Acciones que se deben llevar a cabo. Pueden ser acciones primarias (que se ejecutan al efectuar una doble pulsación sobre el icono con el ratón) o acciones secundarias (por ejemplo, menú o arrastrar y \
+soltar).
+; Actions to perform. It can be a primary action (doubleclick) or secondary action (eg. menu, drag'n'drop).
+;
+MSG_MIMEADJUSTGROUPCLASS_DISABLED_HELP
+Las acciones están deshabilitadas ya que no hay un tipo de fichero válido en la cadena de tipo MIME.
+; Actions are disabled because there's no valid mimetype in the mimetype string above.
+;
+MSG_MIMEADJUSTGROUPCLASS_TITLE_REQ
+Ambient · Descriptores MIME
+; Ambient · MIME Types
+;
+MSG_MIMEADJUSTGROUPCLASS_OK_REQ
+*Aceptar
+; *OK
+;
+MSG_MIMEADJUSTGROUPCLASS_COULDNTSAVEFILETYPEDESC
+No se puede guardar el descriptor del tipo "%s".
+; Couldn't save "%s" filetype descriptor.
+;
+MSG_MIMEADJUSTGROUPCLASS_COULDNTSAVEDEFAULTICON
+No se puede guardar "%s" como icono por defecto.
+; Couldn't save "%s" default icon.
+;
+; *** AppletsWinClass.c (appletswinclass.c)
+;
+MSG_APPLETSWINCLASS_TITLE
+Administrar Applets
+; Manage applets
+;
+MSG_APPLETSWINCLASS_GROUP_WHITELIST
+Lista blanca
+; White list
+;
+MSG_APPLETSWINCLASS_GROUP_BLACKLIST
+Lista negra
+; Black list
+;
+MSG_APPLETSWINCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_APPLETSWINCLASS_USE
+_Usar
+; _Use
+;
+; *** Prefs_Advanced_ListClass.c (prefs_advanced_listclass.c)
+;
+MSG_PREFSADVANCEDLISTCLASS_VARIABLE
+Variable
+; Variable
+;
+MSG_PREFSADVANCEDLISTCLASS_STATUS
+Estado
+; Status
+;
+MSG_PREFSADVANCEDLISTCLASS_INIT
+Inicialización
+; Init
+;
+MSG_PREFSADVANCEDLISTCLASS_TYPE
+Tipo
+; Type
+;
+MSG_PREFSADVANCEDLISTCLASS_VALUE
+Valor
+; Value
+;
+MSG_PREFSADVANCEDLISTCLASS_DEFAULTVALUE
+Valor por defecto
+; Default Value
+;
+; *** Prefs_Advanced_GroupClass.c (prefs_advanced_groupclass.c)
+;
+MSG_PREFSADVANCEDGROUPCLASS_VALUE
+Valor
+; Value
+;
+MSG_PREFSADVANCEDGROUPCLASS_RESETTODEFAULT
+_Restablecer valores por defecto
+; _Reset to Default
+;
+MSG_PREFSADVANCEDGROUPCLASS_RESETTODEFAULT_HELP
+Se establecerá el valor por defecto para el elemento seleccionado.
+; The value of the selected item will be reset to its default.
+;
+MSG_PREFSADVANCEDGROUPCLASS_ON
+Activado
+; On
+;
+MSG_PREFSADVANCEDGROUPCLASS_OFF
+Desactivado
+; Off
+;
+; *** MimeListTreeClass.c (mimelisttreeclass.c)
+;
+MSG_MIMELISTTREECLASS_TYPE
+Tipo
+; Type
+;
+MSG_MIMELISTTREECLASS_NAME
+Nombre
+; Name
+;
+; *** SearchBarClass.c (searchbarclass.c)
+;
+MSG_SEARCHBARCLASS_SEARCH
+Bu_scar
+; S_earch
+;
+MSG_SEARCHBARCLASS_SEARCH_HELP
+Introduzca el texto que desea buscar.
+; Enter the string to search for.
+;
+MSG_SEARCHBARCLASS_CASESENSITIVE
+Disti_nguir mayúsculas de minúsculas:
+; Case se_nsitive:
+;
+MSG_SEARCHBARCLASS_CASESENSITIVE_HELP
+Si se activa, se distinguirán mayúsculas y minúsculas en los nombres de fichero. Por ejemplo, el nombre "DATOS" (en mayúscula) diferirá de "datos" (en minúscula).
+; If activated "foo" is different to "FOO".
+;
+MSG_SEARCHBARCLASS_PREV
+Anterior
+; Prev
+;
+MSG_SEARCHBARCLASS_NEXT
+Siguiente
+; Next
+;
+MSG_SEARCHBARCLASS_TEXTNOTFOUND
+Texto no encontrado.
+; Text not found.
+;
+; *** PatternRenameWinClass.c (patternrenamewinclass.c)
+;
+MSG_PATTERNRENAMEWINCLASS_WINDOWTITLE
+Renombrar
+; Rename
+;
+MSG_PATTERNRENAMEWINCLASS_OLDNAME
+\033c\033bNombre o patrón original:
+; \033c\033bSource name or pattern:
+;
+MSG_PATTERNRENAMEWINCLASS_OLDNAME_HELP
+Nombre o patrón para el nombre original.
+; Name or pattern for original name.
+;
+MSG_PATTERNRENAMEWINCLASS_NEWNAME
+\033c\033bNuevo _nombre o patrón:
+; \033c\033bDesti_nation name or pattern:
+;
+MSG_PATTERNRENAMEWINCLASS_NEWNAME_HELP
+Nuevo nombre o patrón.
+; Name or pattern for new name.
+;
+MSG_PATTERNRENAMEWINCLASS_RENAME
+_Renombrar
+; _Rename
+;
+MSG_PATTERNRENAMEWINCLASS_RENAME_HELP
+El nombre especificado en el campo de texto de esta ventana será utilizado como nuevo nombre.
+; The name specified within the text field in this window will be used as new name.
+;
+MSG_PATTERNRENAMEWINCLASS_SKIP
+_Saltar
+; _Skip
+;
+MSG_PATTERNRENAMEWINCLASS_SKIP_HELP
+Salta el fichero actual y continúa con el siguiente fichero.
+; Skip the current file and continue with the next file.
+;
+MSG_PATTERNRENAMEWINCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_PATTERNRENAMEWINCLASS_CANCEL_HELP
+Cancela la operación de cambio de nombre y cierra la ventana.
+; Aborts the rename operation. The window will be closed.
+;
+; *** Print.c (print.c)
+;
+MSG_PRINT_REQUESTERTITLE
+Imprimir
+; Print
+;
+MSG_PRINT_OK
+_Aceptar
+; _OK
+;
+MSG_PRINT_COULDNOTFINDPRINTER
+No se puede encontrar la impresora.
+; Could not find printer.
+;
+; BookMarkListClass.c (bootmarklistclass.c)
+;
+MSG_BOOKMARK_NAME_LISTTITLE
+Nombre
+; Name
+;
+MSG_BOOKMARK_LOCATION_LISTTITLE
+Ruta
+; Location
+;
+MSG_BOOKMARK_UNNAMED
+Sin nombre
+; Unnamed
+;
+; PrefsWin_BookmarksClass.c (prefswin_bookmarksclass.c)
+;
+MSG_PREFSWIN_BOOKMARKS_GROUP
+Marcadores
+; Bookmarks
+;
+MSG_PREFSWIN_BOOKMARKS_HELP
+Muestra los marcadores actuales.
+; List of the currently defined bookmarks.
+;
+MSG_PREFSWIN_BOOKMARKS_ADD
+_Añadir
+; _Add
+;
+MSG_PREFSWIN_BOOKMARKS_ADD_HELP
+Añade un nuevo marcador a la lista.
+; Adds a new bookmark to the list.
+;
+MSG_PREFSWIN_BOOKMARKS_REMOVE
+Quita_r
+; _Remove
+;
+MSG_PREFSWIN_BOOKMARKS_REMOVE_HELP
+Seleccione un marcador de la lista y pulse en este botón para eliminarlo.
+; The active bootmark will be removed from list.
+;
+MSG_PREFSWIN_BOOKMARKS_LOCATION
+Ru_ta
+; _Location
+;
+MSG_PREFSWIN_BOOKMARKS_LOCATION_HELP
+Esta ruta especifica el lugar donde apunta el marcador.
+; This path specifies the location the bookmark is leading to.
+;
+MSG_PREFSWIN_BOOKMARKS_NAME
+_Nombre
+; _Name
+;
+MSG_PREFSWIN_BOOKMARKS_NAME_HELP
+El nombre introducido aquí se usa en los menús contextuales para identificar el marcador.
+; The name entered here is used in context menus to identify the bootmark.
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAY_GROUP
+Ajustes de visualización
+; Display Options
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS
+_Mostrar como:
+; _Display as:
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_HELP
+Solo la información especificada será mostrada en las listas de marcadores.
+; Only the specified information will be shown in bookmark lists.
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_NAMESANDLOCATIONS
+Nombre y ruta
+; Name & Location
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_NAMES
+Nombre
+; Name
+;
+MSG_PREFSWIN_BOOKMARKS_DISPLAYAS_LOCATIONS
+Ruta
+; Location
+;
+; Bookmarks.c (bookmarks.c)
+;
+MSG_BOOKMARKS_MENUTITLE
+Marcador
+; Bookmark
+;
+MSG_BOOKMARKS_ADD
+Añadir marcador...
+; Add Bookmark...
+;
+MSG_BOOKMARKS_ADD_TEMPORARY
+Añadir marcador temporal...
+; Add Temporary Bookmark...
+;
+; AddBookmarkWinClass.c (addbookmarkwinclass.c)
+;
+MSG_ADDBOOKMARKWINCLASS_WINDOWTITLE
+Marcadores
+; Bookmark
+;
+MSG_ADDBOOKMARKWINCLASS_ENTERBOOKMARKNAME
+\033c\033bIntroduzca nombre para el marcador
+; \033c\033bEnter bookmark name
+;
+MSG_ADDBOOKMARKWINCLASS_OK
+_Aceptar
+; _Ok
+;
+MSG_ADDBOOKMARKWINCLASS_OK_HELP
+El marcador será añadido a la lista.
+; Bookmark will be added to bookmark list.
+;
+MSG_ADDBOOKMARKWINCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_ADDBOOKMARKWINCLASS_CANCEL_HELP
+La creación del marcador será cancelada.
+; The bookmark creation will be aborted.
+;
+; SelectWinClass.c (selectwinclass.c)
+;
+MSG_SELECTWINCLASS_WINDOWTITLE
+Selección de patrón
+; Pattern Selection
+;
+MSG_SELECTWINCLASS_ENTERSELECTIONPATTERN
+\033cEscriba el patrón de selección de ficheros:
+; \033cEnter file selection pattern:
+;
+MSG_SELECTWINCLASS_OK
+_Aceptar
+; _Ok
+;
+MSG_SELECTWINCLASS_OK_HELP
+Se seleccionarán los ficheros que coincidan con el patrón.
+; Files matching the pattern will be selected.
+;
+MSG_SELECTWINCLASS_CANCEL
+_Cancelar
+; _Cancel
+;
+MSG_SELECTWINCLASS_CANCEL_HELP
+Cancelar la selección sin realizar más acciones.
+; Abort the selection without any action.
+;
+; DeleteDir.c (deletedir.c)
+;
+MSG_DELETEDIR_TITLE
+Ambient · Borrar directorio
+; Ambient · Delete directory
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGFILE
+No se puede borrar el fichero '%s'.\nError de DOS: %S (#%N).
+; Couldn't delete file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGDIRECTORY
+No se puede borrar el directorio '%s'.\nError de DOS: %S (#%N).
+; Couldn't delete directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORWHILEDELETINGDIRECTORYICON
+No se puede borrar el icono del directorio '%s'.\nError de DOS: %S (#%N).
+; Couldn't delete icon of directory '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_ERRORUNABLETOSETPROTECTON
+No se puede marcar '%s' como protegido.\nError de DOS: %S (#%N).
+; Couldn't set the protection mode of '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEDIR_SKIPSKIPALWAYSRETRYABORT
+_Saltar|Saltar todos|*_Reintentar|_Abortar
+; _Skip|Skip Always|*_Retry|_Abort
+;
+MSG_DELETEDIR_RETRYCANCEL
+*_Reintentar|_Cancelar
+; *_Retry|_Cancel
+;
+MSG_DELETEDIR_RETRYSKIPICONCANCEL
+*_Reintentar|_Saltar icono|_Cancelar
+; *_Retry|_Skip Icon|_Cancel
+;
+; DeleteFile.c (deletefile.c)
+;
+MSG_DELETEFILE_TITLE
+Ambient · Borrar fichero
+; Ambient · Delete file
+;
+MSG_DELETEFILE_ERRORWHILEDELETINGFILE
+No se puede borrar el fichero '%s'.\nError de DOS: %S (#%N).
+; Couldn't delete file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEFILE_ERRORWHILEDELETINGFILEICON
+No se puede borrar el icono del fichero '%s'.\nError de DOS: %S (#%N).
+; Couldn't delete icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_DELETEFILE_RETRYCANCEL
+*_Reintentar|_Cancelar
+; *_Retry|_Cancel
+;
+MSG_DELETEFILE_RETRYSKIPICONCANCEL
+*_Reintentar|_Saltar icono|_Cancelar
+; *_Retry|_Skip Icon|_Cancel
+;
+; trashcan.c
+;
+MSG_TRASHFILE_TITLE
+Ambient · Enviar fichero a la papelera
+; Ambient · Trash file
+;
+MSG_TRASHFILE_ERRORWHILEDELETINGFILE
+No se puede mover el fichero '%s' a la papelera.\nError de DOS: %S (#%N).
+; Couldn't trash file '%s'.\nDOS error: %S (#%N).
+;
+MSG_TRASHFILE_ERRORWHILEDELETINGFILEICON
+No se puede mover el icono del fichero '%s' a la papelera.\nError de DOS: %S (#%N).
+; Couldn't trash icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_TRASHFILE_RETRYCANCEL
+*_Reintentar|_Cancelar
+; *_Retry|_Cancel
+;
+MSG_TRASHFILE_RETRYSKIPICONCANCEL
+*_Reintentar|_Saltar icono|_Cancelar
+; *_Retry|_Skip Icon|_Cancel
+;
+MSG_RESTOREFILE_TITLE
+Ambient · Restaurar fichero
+; Ambient · Restore file
+;
+MSG_RESTOREFILE_ERRORWHILEDELETINGFILE
+No se puede restaurar desde la papelera el fichero '%s'.\nError de DOS: %S (#%N).
+; Couldn't restore trashed file '%s'.\nDOS error: %S (#%N).
+;
+MSG_RESTOREFILE_ERRORWHILEDELETINGFILEICON
+No se puede restaurar desde la papelera el icono del fichero '%s'.\nError de DOS: %S (#%N).
+; Couldn't restore trashed icon of file '%s'.\nDOS error: %S (#%N).
+;
+MSG_RESTOREFILE_RETRYCANCEL
+*_Reintentar|_Cancelar
+; *_Retry|_Cancel
+;
+MSG_RESTOREFILE_RETRYSKIPICONCANCEL
+*_Reintentar|_Saltar icono|_Cancelar
+; *_Retry|_Skip Icon|_Cancel
+;
+;
+; *** PanelWinClass.c (panelwinclass.c)
+;
+MSG_PANELWIN_NAME_LOOK
+Nombre y aspecto
+; Name & Look
+;
+MSG_PANELWIN_BEHAVIOUR
+Comportamiento
+; Behaviour
+;
+MSG_PANELWIN_NAME
+Nombre:
+; Name:
+;
+MSG_PANELWIN_NAME_HELP
+Personalice aquí el nombre del panel.
+; Name for panel in prefswin and on disk.
+;
+MSG_PANELWIN_BACKGROUND
+Fondo:
+; Background:
+;
+MSG_PANELWIN_BACKGROUND_HELP
+Seleccione aquí el fondo que desee para el panel, ya sea un color o una imagen.
+; Background for panelwindow.
+;
+MSG_PANELWIN_BACKMODE_COLOR
+Color
+; Color
+;
+MSG_PANELWIN_BACKMODE_IMAGE
+Imagen
+; Image
+;
+MSG_PANELWIN_ALPHA
+Transparencia:
+; Alpha:
+;
+MSG_PANELWIN_ALPHA_HELP
+Este valor define la opacidad del fondo del panel usando un canal alfa. A mayor valor, menor opacidad.
+; Global alpha for panel.
+;
+MSG_PANELWIN_DEPTHS_NORMAL
+Normal
+; Normal
+;
+MSG_PANELWIN_DEPTHS_BACK
+Siempre al fondo
+; Always to Back
+;
+MSG_PANELWIN_DEPTHS_FRONT
+Siempre en primer plano
+; Always to Front
+;
+MSG_PANELWIN_PLACEMENTH_NONE
+Sin elementos de arrastre
+; None
+;
+MSG_PANELWIN_PLACEMENTH_BEGINNING
+Izquierda
+; Beginning
+;
+MSG_PANELWIN_PLACEMENTH_END
+Derecha
+; End
+;
+MSG_PANELWIN_PLACEMENTH_BOTH
+Ambos
+; Both
+;
+MSG_PANELWIN_ORIENTATION
+_Orientación:
+; _Orientation:
+;
+MSG_PANELWIN_ORIENTATION_HELP
+Cambia la orientación del panel, que puede ser tanto horizontal como vertical.
+; Changes the orientation of the panel.
+;
+MSG_PANELWIN_TITLES_VERTICAL
+Vertical
+; Vertical
+;
+MSG_PANELWIN_TITLES_HORIZONTAL
+Horizontal
+; Horizontal
+;
+MSG_PANELWIN_POSITIONING
+_Posición:
+; _Positioning:
+;
+MSG_PANELWIN_POSITIONING_HELP
+Define si el panel será flotante, tendrá una posición fija o se alineará con los bordes de la pantalla como estos si fueran imanes.
+; Makes the screen borders act as a kind of magnet.
+;
+MSG_PANELWIN_MODES_FLOATING
+Flotante
+; Floating
+;
+MSG_PANELWIN_MODES_ATTACHED
+Atraído por los bordes
+; Attached to Borders
+;
+MSG_PANELWIN_MODES_FIXED
+Posición fija
+; Fixed to position
+;
+MSG_PANELWIN_SIZE
+Tama_ño:
+; S_ize:
+;
+MSG_PANELWIN_SIZE_HELP
+Cambia el tamaño del panel.
+; Changes the size of the panel.
+;
+MSG_PANELWIN_DEPTH_ARRANGEMENT
+Profundidad _delante / detrás:
+; _Depth arrangement:
+;
+MSG_PANELWIN_DEPTH_ARRANGEMENT_HELP
+Indica cómo se comportará un panel respecto a su posición delante o detrás de otras ventanas.
+; Tells how a panel should behave regarding depth arrangement with other windows.
+;
+MSG_PANELWIN_DRAG_GADGET
+Elementos de a_rrastre:
+; Drag _gadget:
+;
+MSG_PANELWIN_DRAG_GADGET_HELP
+Los elementos de arrastre se sitúan en uno o ambos\nde los lados cortos del panel y permiten tanto\nretraer el panel como cambiar su posición en el\nescritorio.
+; Changes the place and number of dragging gadgets, which allow to drag the panel around.
+;
+MSG_PANELWIN_ALLOW_ZIPPING
+Pa_nel retráctil
+; Allow _zipping
+;
+MSG_PANELWIN_ALLOW_ZIPPING_HELP
+Haciendo clic en el elemento de arrastre, permite retraer el panel.
+; Allows to reduce the panel to its minimal size by clicking on a drag gadget.
+;
+MSG_PANELWIN_AUTO_ZIPPING
+Retracción _automática
+; _Autozipping
+;
+MSG_PANELWIN_AUTO_ZIPPING_HELP
+Retrae automáticamente el panel cuando el ratón salga del mismo.
+; Zip panel when mouse enters and leaves panel.
+;
+MSG_PANELWIN_HIDE_DRAGBAR
+Ocultar elemento de arrastre
+; Hide Dragbar
+;
+MSG_PANELWIN_HIDE_DRAGBAR_HELP
+Permite ocultar automáticamente los elementos de arrastre, que solo se muestren al pasar el puntero por los lados cortos del panel.
+; Only show dragbar(s) when under mousepointer.
+;
+; *** PanelBaseButtonClass.c (panelbasebuttonclass.c)
+;
+MSG_PANELBASEBUTTON_ICON
+Icono:
+; Icon:
+;
+MSG_PANELBASEBUTTON_ICON_HELP
+Icono mostrado en el panel padre.
+; Icon displayed in parent panel.
+;
+MSG_PANELBASEBUTTON_ICON_DEFAULT
+Por defecto
+; Default
+;
+MSG_PANELBASEBUTTON_ICON_CUSTOM
+Personalizado
+; Custom
+;
+; (unused???)
+MSG_PANELBASEBUTTON_ICON_FILE
+Fichero
+; File
+;
+; *** PanelSubWinClass.c (panelsubwinclass.c)
+;
+MSG_PANELSUBWIN_BUTTON_FRAME
+Botón
+; Button
+;
+MSG_PANELSUBWIN_PANEL_FRAME
+Panel
+; Panel
+;
+MSG_PANELSUBWIN_BACKGROUND
+Fondo:
+; Background:
+;
+MSG_PANELSUBWIN_BACKGROUND_HELP
+Fondo del panel.
+; Background for panel.
+;
+MSG_PANELSUBWIN_ALPHA
+Canal alfa
+; Alpha
+;
+MSG_PANELSUBWIN_ALPHA_HELP
+Canal alfa global del subpanel.
+; Global alpha for sub panel.
+;
+MSG_PANELSUBWIN_BACKMODE_COLOR
+Color
+; Color
+;
+MSG_PANELSUBWIN_BACKMODE_IMAGE
+Imagen
+; Image
+;
+MSG_PANELSUBWIN_BACKMODE_CLONE
+Clonar padre
+; Clone Parent
+;
+; *** PanelDirPanelButtonClass.c (panelsubwinclass.c)
+;
+MSG_PANELDIRPANELBUTTON_DIRECTORY
+Directorio:
+; Directory:
+;
+MSG_PANELDIRPANELBUTTON_DIRECTORY_HELP
+Directorio a mostrar en el subpanel.
+; Directory to be shown in a sub panel.
+;
+MSG_PANELDIRPANELBUTTON_SHORTHELP
+Directorio
+; Directory
+;
+; *** PrefsWinPanelClass.c (prefswin_panelclass.c)
+;
+MSG_PREFSWIN_PANEL_PANELS
+Paneles
+; Panels
+;
+MSG_PREFSWIN_PANEL_GLOBAL
+Ajustes adicionales
+; Global
+;
+MSG_PREFSWIN_PANEL_NEW
+Crear panel
+; New Panel
+;
+MSG_PREFSWIN_PANEL_NEW_HELP
+Crea un nuevo panel.
+; Creates new panel.
+;
+MSG_PREFSWIN_PANEL_DELETE
+Eliminar elemento
+; Delete
+;
+MSG_PREFSWIN_PANEL_DELETE_HELP
+De la lista superior, seleccione un panel o un elemento del panel y pulse en este botón para eliminarlo.
+; Delete panel or panelitem.
+;
+MSG_PREFSWIN_PANEL_LIST_HELP
+Esta es la lista de elementos disponibles para añadir a un panel.\nArrastre los elementos que desee añadir a cualquiera de los paneles que aparecen en la lista de la izquierda.\nRecuerde que deberá haber creado al menos un panel para poder arrastrar elementos sobre él.
+; Drag object into listtree.
+;
+MSG_PREFSWIN_PANEL_RESCAN
+Refrescar
+; Rescan
+;
+MSG_PREFSWIN_PANEL_RESCAN_HELP
+Refresca las clases añadidas y actualiza la lista de elementos disponibles.
+; Rescan for added classes and update the class list.
+;
+MSG_PREFSWIN_PANEL_ZIPSPEED
+Velocidad de retracción:
+; Zipping speed:
+;
+MSG_PREFSWIN_PANEL_ZIPSPEED_HELP
+Establece la velocidad de la animación al retraer el panel.
+; Sets the animation speed of the panels' zipping effect.
+;
+MSG_PREFSWIN_PANEL_LAYOUT
+Disposición
+; Layout
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE
+Autoguardado
+; Autosave
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DROP
+Al arrastrar un icono dentro del panel
+; Icon dropped into window
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DROP_HELP
+Esta opción activa el guardado automático del panel tras arrastrar un icono dentro.
+; Save the panel when icon is added by dropping it onto panel.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DELETE
+Al borrar algún elemento del panel
+; Icon deleted
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_DELETE_HELP
+Esta opción activa el guardado automático del panel al borrar cualquiera de sus elementos desde el menú contextual.
+; Save the panel when icon is deleted from contextmenu.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_MOVE
+Al reorganizar los elementos dentro del panel
+; Icon moved inside window
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_MOVE_HELP
+Esta opción activa el guardado automático del panel al reorganizar la posición de cualquiera de sus elementos.
+; Save the panel when icon is moved.
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_WINDOWPOS
+Al cambiar la posición de panel en la pantalla
+; Panel moved on screen
+;
+MSG_PREFSWIN_PANEL_AUTOSAVE_WINDOWPOS_HELP
+Esta opción activa el guardado automático del panel cuando se cambia su posición en la pantalla.
+; Save the panel when panel is dragged to a new position.
+;
+MSG_PREFSWIN_PANEL_EFFECTS
+Efectos de icono
+; Icon effects
+;
+MSG_PREFSWIN_PANEL_HIGHLIGHT
+Realzar:
+; Highlight:
+;
+MSG_PREFSWIN_PANEL_HIGHLIGHT_HELP
+Aplica un efecto al icono cuando el puntero del ratón se sitúa sobre él.
+; Effect on icon when mouse is hovering over it.
+;
+MSG_PREFSWIN_PANEL_DRAGDROP_EFFECT
+Arrastrar y soltar:
+; Drag&Drop:
+;
+MSG_PREFSWIN_PANEL_DRAGDROP_EFFECT_HELP
+Aplica un efecto al icono cuando se arrastra un objeto sobre él.
+; Effect on icon when object is dragged over it.
+;
+MSG_PREFSWIN_PANEL_SELECTED_EFFECT
+Seleccionado:
+; Selected:
+;
+MSG_PREFSWIN_PANEL_SELECTED_EFFECT_HELP
+Aplica un efecto al elemento cuando este es seleccionado.
+; Effect on icon when object is selected.
+;
+MSG_PREFSWIN_PANEL_EFFECT_NONE
+Ninguno
+; None
+;
+MSG_PREFSWIN_PANEL_EFFECT_CLONE_ICONVIEW
+Usar la configuración definida en 'Visualización de icono'
+; Clone from iconview
+;
+MSG_PREFSWIN_PANEL_EFFECT_LASSO
+Lazo
+; Lasso
+;
+MSG_PREFSWIN_PANEL_EFFECT_BRIGHTEN
+Aclarado
+; Brighten
+;
+MSG_PREFSWIN_PANEL_EFFECT_DARKEN
+Oscurecido
+; Darken
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT
+Tintado
+; Tint
+;
+MSG_PREFSWIN_PANEL_EFFECT_BLUR
+Desenfocado
+; Blur
+;
+MSG_PREFSWIN_PANEL_EFFECT_GREY
+Máscara gris
+; Grey
+;
+MSG_PREFSWIN_PANEL_EFFECT_NEGATIVE
+Negativo
+; Negative
+;
+MSG_PREFSWIN_PANEL_EFFECT_NEGATIVE_FADE
+Negativo con fundido
+; Negative Fade
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_FADE
+Tintado con fundido
+; Tint Fade
+;
+MSG_PREFSWIN_PANEL_EFFECT_DELTA
+Delta
+; Delta
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_REQ
+Seleccione el color para el efecto de tintado.
+; Select a color for tint effect.
+;
+MSG_PREFSWIN_PANEL_EFFECT_TINT_FADE_REQ
+Seleccione el color para el efecto de tintado con fundido.
+; Select a color for tintfade effect.
+;
+MSG_PREFSWIN_PANEL_FORCE_GRID
+Ajustar iconos al tamaño del panel.
+; Force icons into square grid.
+;
+MSG_PREFSWIN_PANEL_FORCE_GRID_HELP
+Los elementos de panel basados en iconos se ajustan siempre al ancho y alto del panel, independientemente del tamaño original del icono.
+; Icon based panel objects will always use space where width and height are the panelsize instead of adapting one to the icon's aspect ratio.
+;
+MSG_PREFSWIN_PANEL_CLASS_NAME
+\033bNombre:
+; \033bName:
+;
+MSG_PREFSWIN_PANEL_CLASS_NAME_HELP
+Nombre del elemento del panel seleccionado.
+; Name of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_VERSION
+\033bVersión:
+; \033bVersion:
+;
+MSG_PREFSWIN_PANEL_CLASS_VERSION_HELP
+Versión del elemento del panel seleccionado.
+; Version of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_AUTHOR
+\033bAutor:
+; \033bAuthor:
+;
+MSG_PREFSWIN_PANEL_CLASS_AUTHOR_HELP
+Autor del elemento del panel seleccionado.
+; Author of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_DESCGROUPTITLE
+Descripción
+; Description
+;
+MSG_PREFSWIN_PANEL_CLASS_DESCGROUPTITLE_HELP
+Descripción del elemento del panel seleccionado.
+; Description of the selected panel item.
+;
+MSG_PREFSWIN_PANEL_CLASS_NOPREFSAVAILABLE
+No hay ajustes disponibles.
+; No preferences available.
+;
+; PanelSliderSpeedClass.c (Panelsliderspeedclass.c)
+;
+MSG_PREFSWIN_PANEL_SPEED_SLOW
+Lenta
+; Slow
+;
+MSG_PREFSWIN_PANEL_SPEED_MEDIUM
+Normal
+; Medium
+;
+MSG_PREFSWIN_PANEL_SPEED_FAST
+Rápida
+; Fast
+;
+MSG_PREFSWIN_PANEL_SPEED_INSTANT
+Instantánea
+; Instant
+;
+; Information requesters
+;
+MSG_PROGRAM_NOT_STARTED_REQ
+No se pudo iniciar el programa\n%s.
+; Couldn't start program\n%s.
+;
+MSG_PROJECT_NOT_STARTED_REQ
+No se pudo iniciar el proyecto %s.\nHerramienta: %s.
+; Couldn't start project %s.\nTool: %s.
+;
+MSG_WBSTARTUP_PATH_ERROR_REQ
+No se ha establecido la ruta WBStartup. Por favor\n, configúrela desde el menú 'Ajustes de Ambient', en la pestaña 'Otras opciones'.
+; WBStartup path not set, please configure it\nfrom the menu Settings/Ambient settings.../Miscellaneous.
+;
+MSG_REQUESTER_OK_GAD
+*Aceptar
+; *OK
+;
+MSG_AMBIENT_REQ
+Ambient
+; Ambient
+;
+MSG_WBSTARTUP_REQ
+Ambient WBStartup
+; Ambient WBStartup
+;
+MSG_TOOLBAR_CLASS_VIEWMODE_ICONS_HELP
+Conmutar a vista de iconos
+; Switch to Icons viewmode
+;
+MSG_TOOLBAR_CLASS_VIEWMODE_LIST_HELP
+Conmutar a modo lista. ¡Use la rueda del ratón para ampliar o reducir el tamaño de los iconos!
+; Switch to List viewmode. Use the mouse wheel to zoom!
+;
+MSG_IMAGEVIEW_CLASS_HOTKEYS_HELP
+\033c\033u\033bFuncionalidades disponibles:\033n\n\
+\033c(acciones disponibles solo en modo "Real")\033n\n\n\
+\033l\033bImprimir pantalla:\033n Imprime la imagen\n\
+\033l\033bCtrl / Mayús / Alt + cursores:\033n Si la imagen no cabe en la ventana, use los cursores para moverla\n\
+\033l\033bInicio / Fin:\033n Si la imagen no cabe en la ventana, desplaza la imagen al principio o final\n\
+\033l\033bPágina Arriba / Abajo:\033n Muestra la imagen anterior o siguiente\n\
+\033l\033bL / R:\033n Rota la imagen a izquierda o derecha\n\
+\033l\033bRueda del ratón adelante / atrás:\033n Desplaza la imagen algunos píxeles arriba o abajo\n\
+\033l\033bBotón izquierdo y central del ratón:\033n Si la imagen no cabe en la ventana, puede moverla con el botón izquierdo o el central
+; \033c\033u\033bAvailable Controls:\033n\n\
+; \033c(Movements only available in "normal" mode!)\033n\n\n\
+; \033l\033bPRTSCREEN:\033n Print the image\n\
+; \033l\033bCTRL/SHIFT/ALT + Cursor keys:\033n Scroll the image\n\
+; \033l\033bHome/End:\033n Scroll to the top/bottom of the image\n\
+; \033l\033bWheel Up/Down:\033n Scroll some pixels up/down\n\
+; \033l\033bPage Up/Down:\033n Show the prev/next image\n\
+; \033l\033bL/R:\033n Rotate the image to the left/right\n\n\
+; \033lYou can drag the image around using the left or middle mousebutton.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR
+Colo_r:
+; Colo_r:
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR_HELP
+Este color se usa para mostrar el texto de la barra de estado.
+; This color is used to display the status bar text.
+;
+MSG_PREFSWIN_TOOLBAR_STATUSBAR_COLOR_WINTITLE
+Color de la barra de estado
+; Status bar text color
+;
+; MoveList.c (movelist.c)
+;
+MSG_MOVELIST_TITLE
+Ambient · Copiar
+; Ambient · Copy
+;
+MSG_MOVELIST_ERRORWHILEMOVING
+Error al copiar '%s'
+; Error while copying '%s'
+;
+MSG_MOVELIST_BUTS_RETRYSKIPSKIPALLCANCEL
+*_Reintentar|Saltar|Saltar todos|Cancelar
+; *_Retry|Skip|Skip all|Cancel
+;
+; FastCopy.c (fastcopy.c)
+;
+MSG_FASTCOPY_BUTS_OK
+*_Aceptar
+; *_Ok
+;
+MSG_FASTCOPY_BUTS_DELETEKEEP
+*Borrar(_D)|Conservar
+; *_Delete|Keep
+;
+MSG_FASTCOPY_DESTISDIR
+El destino '%s' es un directorio.
+; Destination '%s' is a directory.
+;
+MSG_FASTCOPY_FILECANTBEDELETEDDOSERROR
+El fichero '%s' no puede ser borrado.\nError de DOS: %S (#%N).
+; File '%s' can't be deleted.\nDOS error: %S (#%N).
+;
+MSG_FASTCOPY_FILEINCOMPLETE
+El fichero '%s' no está completo.
+; File '%s' is not complete.
+;
+MSG_FASTCOPY_FILEINCOMPLETEDOSERROR
+El fichero '%s' no está completo.\nError de DOS: %S (#%N).
+; File '%s' is not complete.\nDOS error: %S (#%N).
+;
+; MakeLink.c (makelink.c)
+;
+MSG_MAKELINK_TITLE
+Ambient · Crear enlace
+; Ambient · Makelink
+;
+MSG_MAKELINK_BUTS_RETRYCANCEL
+*_Reintentar|Cancelar
+; *_Retry|Cancel
+;
+MSG_MAKELINK_COULDNTCREATELINKDOSERROR
+No se pudo crear el enlace '%s'.\nError de DOS: %S (#%N).
+; Couldn't create link '%s'.\nDOS error: %S (#%N).
+;
+MSG_CMENU_PANELOPENPARENT
+Abrir padre
+; Open Parent
+;
+MSG_PREFSWIN_BACKGROUND_TRANSITION
+Activar efectos
+; Enable effects
+;
+MSG_PREFSWIN_BACKGROUND_TRANSITION_HELP
+Activar efectos de transición entre imágenes
+; Enable transition effects
+;
+MSG_RECOGNITION_DB_START
+Configurar acción para tipos de fichero...
+; Configure Filetype Actions...
+;
+MSG_RECOGNITION_DB_0001
+Abrir
+; Open
+;
+MSG_RECOGNITION_DB_0002
+Extraer
+; Extract
+;
+MSG_RECOGNITION_DB_0003
+Extraer en...
+; Extract To...
+;
+MSG_RECOGNITION_DB_0004
+Montar...
+; Mount...
+;
+MSG_RECOGNITION_DB_0005
+Montar
+; Mount
+;
+MSG_RECOGNITION_DB_0006
+Insertar (sin montar)
+; Insert (no mount)
+;
+MSG_RECOGNITION_DB_0007
+Grabar a disco...
+; Burn to Disc...
+;
+MSG_RECOGNITION_DB_0008
+Abrir con...
+; Open With...
+;
+MSG_RECOGNITION_DB_0009
+Abrir con VPDF...
+; Open with VPDF...
+;
+MSG_RECOGNITION_DB_0010
+Abrir con Apdf...
+; Open with Apdf...
+;
+MSG_RECOGNITION_DB_0011
+Abrir con Multiview...
+; Open with Multiview...
+;
+MSG_RECOGNITION_DB_0012
+Abrir con OpenURL...
+; Open with OpenURL...
+;
+MSG_RECOGNITION_DB_0013
+Ejecutar con RX...
+; Execute with RX...
+;
+MSG_RECOGNITION_DB_0014
+Ejecutar con LuaX...
+; Execute with LuaX...
+;
+MSG_RECOGNITION_DB_0015
+Crear fichero LhA...
+; Create LhA Archive...
+;
+MSG_RECOGNITION_DB_0016
+Descomprimri con Bz2...
+; UnCompress with Bz2...
+;
+MSG_RECOGNITION_DB_0017
+Extrar con UnRAR...
+; Extract with UnRAR...
+;
+MSG_RECOGNITION_DB_0018
+Purgar...
+; Flush...
+;
+MSG_RECOGNITION_DB_0019
+Versión...
+; Version...
+;
+MSG_RECOGNITION_DB_0020
+Reproducir...
+; Play...
+;
+MSG_RECOGNITION_DB_0021
+Reproducir con Multiview...
+; Play with Multiview...
+;
+MSG_RECOGNITION_DB_0022
+Ver en Multiview...
+; View with Multiview...
+;
+MSG_RECOGNITION_DB_0023
+Multiview...
+; Multiview...
+;
+MSG_RECOGNITION_DB_0024
+ShowCase...
+; ShowCase...
+;
+MSG_RECOGNITION_DB_0025
+MysticView...
+; Mysticview...
+;
+MSG_RECOGNITION_DB_0026
+Editar con Sketch...
+; Edit with Sketch...
+;
+MSG_RECOGNITION_DB_0027
+More...
+; More...
+;
+MSG_RECOGNITION_DB_0028
+Editar...
+; Edit...
+;
+; CONTEXT SUB MENU NAMES
+;
+MSG_RECOGNITION_DB_0029
+Abrir con
+; Open With
+;
+MSG_RECOGNITION_DB_0030
+Ver con
+; View With
+;
+;
+; COMMAND TEXTS
+;
+MSG_RECOGNITION_DB_0031
+Elegir destino...
+; Select Destination...
+;

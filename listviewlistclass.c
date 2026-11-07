@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: listviewlistclass.c,v 1.60 2026/01/25 17:36:24 kronos Exp $
+ * $Id: listviewlistclass.c,v 1.60.2.1 2026/07/09 20:05:08 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -1053,13 +1053,13 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 		{
 			/* column 0 - name */
 
-			return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+			return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_DEVICE_COL_DEVICE )
 		{
 			/* column 1 - device name */
 			if ( !e2->un.dev.devname && !e1->un.dev.devname  )
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			else if ( !e2->un.dev.devname )
 				return 1;
 			else if ( !e1->un.dev.devname )
@@ -1076,7 +1076,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( (e1->un.dev.total- e1->un.dev.full ) < (e2->un.dev.total - e2->un.dev.full) )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_DEVICE_COL_TOTAL )
 		{
@@ -1087,7 +1087,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.dev.total < e2->un.dev.total )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_DEVICE_COL_DOSTYPE )
 		{
@@ -1098,7 +1098,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.dev.dostype < e2->un.dev.dostype )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_DEVICE_COL_ICON )
 		{
@@ -1116,7 +1116,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 		{
 			/* column 0 - name */
 
-			return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+			return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_SIZE )
 		{
@@ -1140,11 +1140,11 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 					else if ( size1 < size2 )
 						return -1;
 					else
-						return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+						return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 				}
 				else
 				{
-					return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+					return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 				}
 			}
 			else
@@ -1154,7 +1154,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 				else if ( e1->un.file.size < e2->un.file.size )
 					return -1;
 				else
-					return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+					return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			}
 		}
 		else if ( col == LISTVIEW_FILE_COL_DATE || col == LISTVIEW_FILE_COL_FULLDATE )
@@ -1166,7 +1166,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.file.date < e2->un.file.date )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_ATTRS )
 		{
@@ -1177,7 +1177,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.file.protection < e2->un.file.protection )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_COMMENT )
 		{
@@ -1190,7 +1190,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( !e1->un.file.comment )
 				return -1;
 			else
-				return StrnCmp(locale, e1->un.file.comment, e2->un.file.comment, -1, SC_ASCII);
+				return StrnCmp(locale, e1->un.file.comment, e2->un.file.comment, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_FILETYPE )
 		{
@@ -1202,7 +1202,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			int ret = 0;
 
 			if ( !mimetype1 && !mimetype2  )
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			else if ( !mimetype2 )
 				return 1;
 			else if ( !mimetype1 )
@@ -1214,7 +1214,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 				if(ret)
 					return ret;
 				else
-					return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+					return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			}
 		}
 		else if ( col == LISTVIEW_FILE_COL_VERSION )
@@ -1225,7 +1225,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			int ret = 0;
 
 			if ( !v1 && !v2  )
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			else if ( !v2 )
 				return 1;
 			else if ( !v1 )
@@ -1237,7 +1237,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 				if(ret)
 					return ret;
 				else
-					return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+					return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			}
 		}
 		else if ( col == LISTVIEW_FILE_COL_UID)
@@ -1249,7 +1249,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.file.uid < e2->un.file.uid )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_GID)
 		{
@@ -1260,7 +1260,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			else if ( e1->un.file.gid < e2->un.file.gid )
 				return -1;
 			else
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 		}
 		else if ( col == LISTVIEW_FILE_COL_MD5 )
 		{
@@ -1270,7 +1270,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 			int ret = 0;
 
 			if ( !v1 && !v2  )
-				return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+				return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			else if ( !v2 )
 				return 1;
 			else if ( !v1 )
@@ -1282,7 +1282,7 @@ static LONG compareEntries( struct Data * data, struct aline *e1, struct aline *
 				if(ret)
 					return ret;
 				else
-					return StrnCmp(locale, e1->name, e2->name, -1, SC_ASCII);
+					return StrnCmp(locale, e1->name, e2->name, -1, SC_COLLATE2);
 			}
 		}
 		else if ( col == LISTVIEW_FILE_COL_ICON )

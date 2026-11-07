@@ -10,7 +10,7 @@
 ;      Michal Wozniak.
 ;
 ;
-;  $Id: recognition.db,v 1.83 2026/05/18 11:23:40 piru Exp $
+;  $Id: recognition.db,v 1.83.2.3 2026/10/21 18:27:21 jacadcaps Exp $
 ;
 
 ;
@@ -216,21 +216,21 @@ Match
 	Match 2,s-lz?-
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
 Action
 	Name Extract
 	Event Menu
-	Command AMIGADOS MOSSYS:C/LhA -I x %sp
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
 	Flag cd source
 	End
 Action
 	Name Extract To...
 	Event Menu
-	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/LhAExtractTo %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
 	Flag cd destination
 	End
 End
@@ -253,24 +253,22 @@ Match
 	)
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
 Action
 	Name Extract
 	Event Menu
-	Command AMIGADOS MOSSYS:C/LhA -I x %sp
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
 	Flag cd source
 	End
 Action
 	Name Extract To...
 	Event Menu
-	Command AMIGADOS MOSSYS:C/LhA -I x %sp %Dp
-	; XXX: %D needs to have "/" at end if its not device root, else LhA is picky
-	;Command AMIGADOS MOSSYS:C/LhA -I x %sp %D
-	;Flag cd destination
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
 	End
 End
 
@@ -285,11 +283,11 @@ Match
 	Match $4C5A5800
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
 End
 
 
@@ -309,11 +307,23 @@ Match
 	; Match $504b0304
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -326,11 +336,23 @@ Match
 	Match $5A4F4F20
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -347,11 +369,23 @@ Match
 	ContentType Binary
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -364,16 +398,22 @@ Match
 	Match $526172211A0700
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
 Action
-	Name Extract with UnRAR...
+	Name Extract
 	Event Menu
-	Command AMIGADOS Run DETACH PRI -1 MOSSYS:C/UnRAR x %sp
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
 	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
 	End
 End
 
@@ -406,11 +446,23 @@ Match
 	Match $5374756666497420286329313939372D
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -423,11 +475,23 @@ Match
 	Match sStuffIt!
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -441,11 +505,23 @@ Match
 	Match $60EA
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -458,11 +534,23 @@ Match
 	Match $377ABCAF271C
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -475,11 +563,23 @@ Match
 	Match sMSCF
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -492,11 +592,23 @@ Match
 	Match $49536328
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -519,11 +631,23 @@ Match
 	Match 7,s**ACE**
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -561,11 +685,23 @@ Match
 	Match $EDABEEDB
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -634,11 +770,23 @@ Match
 	Match sAMPK
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -651,11 +799,23 @@ Match
 	Match sFORM????APUP
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -676,11 +836,23 @@ Match
 	Match s070707
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -718,11 +890,23 @@ Match
 	Match $4C684600
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -840,11 +1024,23 @@ Match
 	Match $1F8B
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -858,11 +1054,23 @@ Match
 	Match $1F8B
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -879,10 +1087,16 @@ Match
 	Match $425A68
 	End
 Action
-	Name UnCompress with Bz2
-	Event DoubleClick
-	Command AMIGADOS Run DETACH PRI -1 MOSSYS:C/Bz2 FROM %sp TO `MOSSYS:C/List %sp LFORMAT "*"%m*""` DECOMPRESS PM
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
 	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
 	End
 End
 
@@ -897,10 +1111,16 @@ Match
 	Match $425A68
 	End
 Action
-	Name UnCompress with Bz2
-	Event DoubleClick
-	Command AMIGADOS Run DETACH PRI -1 MOSSYS:C/Bz2 FROM %sp TO `MOSSYS:C/List %sp LFORMAT "*"%m*""` DECOMPRESS PM
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
 	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
 	End
 End
 
@@ -918,11 +1138,23 @@ Match
 	Match $FD377A585A00
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -936,11 +1168,23 @@ Match
 	Match $FD377A585A00
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1035,11 +1279,23 @@ Match
 	Match sMSHF
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1052,11 +1308,23 @@ Match
 	Match sXDS0
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1069,11 +1337,23 @@ Match
 	Match $44435300005452
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1098,11 +1378,23 @@ Match
 	Match $504B4411
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1114,11 +1406,23 @@ Match
 	Match sCDF0
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1131,11 +1435,23 @@ Match
 	Match $4449534B5041434B0001
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1148,11 +1464,23 @@ Match
 	Match sMDC
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1166,11 +1494,23 @@ Match
 	Match sFORM????SDHD
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1312,11 +1652,23 @@ Match
 	Match sZOM5
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1329,11 +1681,23 @@ Match
 	Match $425A30
 	End
 Action
-    Name Open
-    Event DoubleClick
-    Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
+	Name Open
+	Event DoubleClick
+	Command INTERNAL loaduri "vfs:///%sp?type=xad" VIEWID %Si
 	Flag unquoted
-    End
+	End
+Action
+	Name Extract
+	Event Menu
+	Command AMIGADOS MOSSYS:C/XADUnFile %sp ""
+	Flag cd source
+	End
+Action
+	Name Extract To...
+	Event Menu
+	Command AMIGADOS Execute MOSSYS:Ambient/Scripts/ActionExtractTo COMMAND "MOSSYS:C/XADUnFile " %sp TITLE "${Select Destination...}" POSITIVE "${Extract}"
+	Flag cd destination
+	End
 End
 
 
@@ -1991,6 +2355,22 @@ End
 
 AMTD
 1
+Name CellBasics Document
+Type application/vnd.cellbasics
+Priority 10
+Match
+	PatternHint #?.(cbx)
+	Name        #?.(cbx)
+	End
+Action
+	Name Open with CellBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/CellBasics %sp
+	End
+End
+
+AMTD
+1
 ;Name Portable Document Format Document
 Name PDF Document
 Type application/pdf
@@ -2266,6 +2646,11 @@ Match
 	AND
 	Match 30,smimetypeapplication/vnd.oasis.opendocument.text
 	End
+Action
+	Name Open with PageBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/PageBasics %sp
+	End
 End
 
 
@@ -2279,6 +2664,11 @@ Match
 	Match sPK
 	AND
 	Match 30,smimetypeapplication/vnd.oasis.opendocument.spreadsheet
+	End
+Action
+	Name Open with CellBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/CellBasics %sp
 	End
 End
 
@@ -2697,6 +3087,11 @@ Match
 	AND
 	Match $504B0304
 	End
+Action
+	Name Open with PageBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/PageBasics %sp
+	End
 End
 
 
@@ -2748,6 +3143,11 @@ Match
 	Name #?.xlsx
 	AND
 	Match $504B0304
+	End
+Action
+	Name Open with CellBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/CellBasics %sp
 	End
 End
 
@@ -6867,6 +7267,11 @@ Match
 	PatternHint #?.(rtf|rtx|doc)
 	Match s{\rtf
 	End
+Action
+	Name Open with PageBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/PageBasics %sp
+	End
 End
 
 
@@ -7320,7 +7725,7 @@ Match
 	ContentType Text 
 	End
 End
-            
+	        
 
 AMTD
 1
@@ -7532,6 +7937,11 @@ Match
 	Name #?.csv
 	AND
 	File
+	End
+Action
+	Name Open with CellBasics...
+	Event DoubleClick
+	Command AMIGADOS Run <>NIL: SYS:Applications/BasicWorks/CellBasics %sp
 	End
 End
 

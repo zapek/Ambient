@@ -2,7 +2,7 @@
 #define AMBIENT_CLASSES_H
 
 /*
- * $Id: classes.h,v 1.73 2026/03/21 20:36:34 jacadcaps Exp $
+ * $Id: classes.h,v 1.73.2.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include <utility/tagitem.h>
@@ -2756,6 +2756,7 @@ struct MP_Prefswin_Panels_UpdatePanels {
 #define MF_View_Refresh_Fonts      (1 << 0UL) /* font changed (size, space or color) */
 #define MF_View_Refresh_Size       (1 << 1UL) /* size of contained objects changed (eg. icons). XXX: change the name or so.. */
 #define MF_View_Refresh_Background (1 << 2UL) /* background changed */
+#define MF_View_Refresh_BackgroundFrame (1 << 3UL) /* only the pixels of the current background changed (transition frame) */
 
 /* View Select */
 #define MV_View_Select_All      1UL

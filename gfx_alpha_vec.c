@@ -18,7 +18,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: gfx_alpha_vec.c,v 1.5 2017/08/02 16:38:55 piru Exp $
+ * $Id: gfx_alpha_vec.c,v 1.5.12.1 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -35,6 +35,7 @@
 #include "gfx_alpha.h"
 #include "gfx_alpha_vec.h"
 #include "gfx_bitmap.h"
+#include "align_vec.h"
 
 void gfx_alpha_set_vec(APTR bm, ULONG x, ULONG y, ULONG width, ULONG height, UBYTE val)
 {
@@ -137,6 +138,70 @@ void gfx_alpha_compose_vec(APTR bm, ULONG x, ULONG y, ULONG width, ULONG height,
 				j++;
 			}
 		}
+	}
+}
+
+
+/*
+ * dst = a + (b - a) * level / 255, per byte. Doesn't care about the pixel
+ * layout so it works for any 8 bits per component format. a and b can have
+ * any alignment, dst is written with aligned stores after a scalar head.
+ */
+static inline UBYTE mix_byte(UBYTE a, UBYTE b, ULONG level)
+{
+	ULONG t = a * (255 - level) + b * level + 128;
+
+	return (t + (t >> 8)) >> 8;
+}
+
+void gfx_alpha_mix_vec(UBYTE *dst, ULONG dbpr, CONST UBYTE *a, ULONG abpr, CONST UBYTE *b, ULONG bbpr, ULONG bytes, ULONG height, UBYTE level)
+{
+	union {
+		VECTOR_UWORD v;
+		UWORD w[8];
+	} lv, iv;
+	VECTOR_UBYTE vzero = vec_splat_u8(0);
+	VECTOR_UWORD v8 = vec_splat_u16(8);
+	VECTOR_UWORD vround = vec_sl(vec_splat_u16(1), vec_splat_u16(7)); /* 128 */
+	VECTOR_UWORD vlevel, vinv;
+	ULONG y;
+
+	lv.w[0] = level;
+	iv.w[0] = 255 - level;
+	vlevel = vec_splat(lv.v, 0);
+	vinv = vec_splat(iv.v, 0);
+
+	for (y = 0; y < height; y++)
+	{
+		UBYTE *d = dst + y * dbpr;
+		CONST UBYTE *pa = a + y * abpr;
+		CONST UBYTE *pb = b + y * bbpr;
+		ULONG i = 0;
+
+		for (; i < bytes && ((ULONG)(d + i) & 15); i++)
+			d[i] = mix_byte(pa[i], pb[i], level);
+
+		for (; i + 16 <= bytes; i += 16)
+		{
+			VECTOR_UBYTE va = (VECTOR_UBYTE)vec_ld_align(pa + i);
+			VECTOR_UBYTE vb = (VECTOR_UBYTE)vec_ld_align(pb + i);
+			VECTOR_UWORD hi, lo;
+
+			/* widen to 16 bits: a * (255 - level) + b * level + 128 fits */
+			hi = vec_mladd((VECTOR_UWORD)vec_mergeh(vzero, vb), vlevel,
+				vec_mladd((VECTOR_UWORD)vec_mergeh(vzero, va), vinv, vround));
+			lo = vec_mladd((VECTOR_UWORD)vec_mergel(vzero, vb), vlevel,
+				vec_mladd((VECTOR_UWORD)vec_mergel(vzero, va), vinv, vround));
+
+			/* exact rounded division by 255 */
+			hi = vec_sr(vec_add(hi, vec_sr(hi, v8)), v8);
+			lo = vec_sr(vec_add(lo, vec_sr(lo, v8)), v8);
+
+			vec_st(vec_packsu(hi, lo), 0, d + i);
+		}
+
+		for (; i < bytes; i++)
+			d[i] = mix_byte(pa[i], pb[i], level);
 	}
 }
 

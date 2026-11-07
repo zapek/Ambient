@@ -19,7 +19,7 @@
  * along with this program; if not, write to the Free Software
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
  *
- * $Id: iconviewclass.c,v 1.89 2026/01/25 17:36:24 kronos Exp $
+ * $Id: iconviewclass.c,v 1.89.2.2 2026/09/23 00:59:36 jacadcaps Exp $
  */
 
 #include "ambient.h"
@@ -47,6 +47,7 @@
 #include "mimeuri.h"
 #include "mui_func.h"
 #include "gfx_bitmap.h"
+#include "background.h"
 #include "gfx_blit.h"
 #include "gfx_pen.h"
 #include "gfx_alpha.h"
@@ -4520,6 +4521,9 @@ DEFSMETHOD(View_Refresh)
 {
 	GETDATA;
 
+	if (IsRootOrExtra && !(msg->flags & MF_View_Refresh_BackgroundFrame))
+		BGLOG("Iconview %p: View_Refresh flags 0x%lx dtp %p renderinfo %p\n", obj, msg->flags, msg->dtp, muiRenderInfo(obj));
+
 	initializenoflicker( obj, data );
 
 	if (msg->flags & (MF_View_Refresh_Background | MF_View_Refresh_Fonts | MF_View_Refresh_Size))
@@ -4554,7 +4558,7 @@ DEFSMETHOD(View_Refresh)
 
 		if (msg->flags & MF_View_Refresh_Background)
 		{
-			if (data->isroot && msg->dtp)
+			if (IsRootOrExtra && msg->dtp)
 			{		
 				DoMethod(app, MM_Application_CenterBackground, getv(obj, MA_View_BgPen));
 			}
@@ -4578,6 +4582,18 @@ DEFSMETHOD(View_Refresh)
 		DoMethod(obj, MUIM_Group_ExitChange);
 		data->lasso_ctx = lasso;
 	}
+	else if (msg->flags & MF_View_Refresh_BackgroundFrame)
+	{
+		/*
+		 * Same background, new pixels. No relayout needed, just let the
+		 * icons grab their background again and repaint.
+		 */
+		if (muiRenderInfo(obj))
+		{
+			DoMethod(obj, MM_Icon_UpdateBitMapBuffer); /* broadcast */
+			MUI_Redraw(obj, MADF_DRAWOBJECT);
+		}
+	}
 
 	finalizenoflicker( obj, data );
 
@@ -4586,7 +4602,7 @@ DEFSMETHOD(View_Refresh)
 
 static int cmp_name( STRPTR *n1, STRPTR *n2)
 {
-	return StrnCmp(locale, FilePart(*n1), FilePart(*n2), -1, SC_ASCII);
+	return StrnCmp(locale, FilePart(*n1), FilePart(*n2), -1, SC_COLLATE2);
 }
 
 DEFTMETHOD(Iconview_DoLayout)

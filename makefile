@@ -5,7 +5,7 @@
 #
 # All Rights Reserved
 #
-# $Id: makefile,v 1.74 2026/05/16 17:39:58 geit Exp $
+# $Id: makefile,v 1.74.2.1 2026/05/30 17:33:34 geit Exp $
 #
 # Useful targets:
 # --------------
@@ -534,7 +534,7 @@ endif
 	$(ECHO) "COPY scripts -> $(RELEASEDIR)scripts"
 	$(OUT)$(MKDIR) $(RELEASEDIR)scripts
 	$(OUT)$(COPY) distribution/scripts/openshellindir $(RELEASEDIR)scripts
-	$(OUT)$(COPY) distribution/scripts/LhAExtractTo $(RELEASEDIR)scripts
+	$(OUT)$(COPY) distribution/scripts/ActionExtractTo $(RELEASEDIR)scripts
 # Rexx scripts ###
 	$(ECHO) "COPY arexx scripts -> $(RELEASEDIR)arexx"
 	$(OUT)$(MKDIR) $(RELEASEDIR)arexx
@@ -618,7 +618,7 @@ endif
 	$(ECHO) "COPY scripts -> $(INSTALLDIR)MorphOS/Ambient/scripts"
 	$(OUT)$(MKDIR) $(INSTALLDIR)MorphOS/Ambient/scripts
 	$(OUT)$(COPY) distribution/scripts/openshellindir $(INSTALLDIR)MorphOS/Ambient/scripts
-	$(OUT)$(COPY) distribution/scripts/LhAExtractTo $(INSTALLDIR)MorphOS/Ambient/scripts
+	$(OUT)$(COPY) distribution/scripts/ActionExtractTo $(INSTALLDIR)MorphOS/Ambient/scripts
 	$(OUT)$(MKDIR) $(INSTALLDIR)MorphOS/Ambient/arexx
 	$(OUT)$(COPY) distribution/arexx/*.rexx $(INSTALLDIR)MorphOS/Ambient/arexx
 
